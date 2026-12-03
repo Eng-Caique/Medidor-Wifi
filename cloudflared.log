@@ -1,0 +1,977 @@
+2026-11-25T18:48:25Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-25T18:48:25Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-25T18:48:31Z INF +--------------------------------------------------------------------------------------------+
+2026-11-25T18:48:31Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-25T18:48:31Z INF |  https://lamb-extraction-anime-summaries.trycloudflare.com                                 |
+2026-11-25T18:48:31Z INF +--------------------------------------------------------------------------------------------+
+2026-11-25T18:48:31Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-25T18:48:31Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-25T18:48:31Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-25T18:48:31Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-25T18:48:31Z INF cloudflared will not automatically update on Windows systems.
+2026-11-25T18:48:31Z INF Generated Connector ID: d6603c97-5ff3-4549-a5d8-a841e4f8aefb
+2026-11-25T18:48:31Z INF Initial protocol quic
+2026-11-25T18:48:31Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-25T18:48:31Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-25T18:48:31Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-25T18:48:31Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-25T18:48:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.37
+2026-11-25T18:48:31Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-25T18:48:31Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-25T18:48:31Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T18:48:31Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-25T18:48:31Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T18:48:31Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-25T18:48:31Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-25T18:48:31Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-25T18:48:31Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-25T18:48:31Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-25T18:48:31Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-25T18:48:31Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-25T18:48:31Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-25T18:48:31Z INF |                                                                                     |
+2026-11-25T18:48:31Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-25T18:48:31Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T18:48:31Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=f78cc67a-5d48-4cbe-b0de-7f0a0189495c status=pass target=region1.v2.argotunnel.com
+2026-11-25T18:48:31Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=f78cc67a-5d48-4cbe-b0de-7f0a0189495c status=pass target=region2.v2.argotunnel.com
+2026-11-25T18:48:31Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=f78cc67a-5d48-4cbe-b0de-7f0a0189495c status=pass target=region1.v2.argotunnel.com
+2026-11-25T18:48:31Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=f78cc67a-5d48-4cbe-b0de-7f0a0189495c status=pass target=region2.v2.argotunnel.com
+2026-11-25T18:48:31Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=f78cc67a-5d48-4cbe-b0de-7f0a0189495c status=pass target=region1.v2.argotunnel.com
+2026-11-25T18:48:31Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=f78cc67a-5d48-4cbe-b0de-7f0a0189495c status=pass target=region2.v2.argotunnel.com
+2026-11-25T18:48:31Z INF precheck component="Cloudflare API" details="API is reachable" run_id=f78cc67a-5d48-4cbe-b0de-7f0a0189495c status=pass target=api.cloudflare.com:443
+2026-11-25T18:48:31Z INF precheck complete hard_fail=false run_id=f78cc67a-5d48-4cbe-b0de-7f0a0189495c suggested_protocol=quic
+2026-11-25T18:48:32Z INF Registered tunnel connection connIndex=0 connection=2adfbd12-4ea0-4936-bbfd-849e8aa8a46a event=0 ip=198.41.192.37 location=gru20 protocol=quic
+2026-11-25T20:03:57Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-25T20:03:57Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-25T20:04:02Z INF +--------------------------------------------------------------------------------------------+
+2026-11-25T20:04:02Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-25T20:04:02Z INF |  https://cowboy-tension-lie-feed.trycloudflare.com                                         |
+2026-11-25T20:04:02Z INF +--------------------------------------------------------------------------------------------+
+2026-11-25T20:04:02Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-25T20:04:02Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-25T20:04:02Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-25T20:04:02Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-25T20:04:02Z INF cloudflared will not automatically update on Windows systems.
+2026-11-25T20:04:02Z INF Generated Connector ID: f34ba08b-45d7-4c0c-a36d-9cd7c4f3bd6e
+2026-11-25T20:04:02Z INF Initial protocol quic
+2026-11-25T20:04:02Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-25T20:04:02Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-25T20:04:02Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-25T20:04:02Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-25T20:04:02Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.227
+2026-11-25T20:04:02Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-25T20:04:02Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-25T20:04:02Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:04:02Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-25T20:04:02Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:04:02Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-25T20:04:02Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-25T20:04:02Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-25T20:04:02Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-25T20:04:02Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-25T20:04:02Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-25T20:04:02Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-25T20:04:02Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-25T20:04:02Z INF |                                                                                     |
+2026-11-25T20:04:02Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-25T20:04:02Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:04:02Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=d039675d-32b6-445f-8ef6-08f6346c01b8 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:04:02Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=d039675d-32b6-445f-8ef6-08f6346c01b8 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:04:02Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=d039675d-32b6-445f-8ef6-08f6346c01b8 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:04:02Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=d039675d-32b6-445f-8ef6-08f6346c01b8 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:04:02Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=d039675d-32b6-445f-8ef6-08f6346c01b8 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:04:02Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=d039675d-32b6-445f-8ef6-08f6346c01b8 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:04:02Z INF precheck component="Cloudflare API" details="API is reachable" run_id=d039675d-32b6-445f-8ef6-08f6346c01b8 status=pass target=api.cloudflare.com:443
+2026-11-25T20:04:02Z INF precheck complete hard_fail=false run_id=d039675d-32b6-445f-8ef6-08f6346c01b8 suggested_protocol=quic
+2026-11-25T20:04:03Z INF Registered tunnel connection connIndex=0 connection=75e81efb-4476-42fd-b802-98595853a8b1 event=0 ip=198.41.192.227 location=gru13 protocol=quic
+2026-11-25T20:06:56Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-25T20:06:56Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-25T20:07:00Z INF +--------------------------------------------------------------------------------------------+
+2026-11-25T20:07:00Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-25T20:07:00Z INF |  https://drinks-shapes-solomon-newfoundland.trycloudflare.com                              |
+2026-11-25T20:07:00Z INF +--------------------------------------------------------------------------------------------+
+2026-11-25T20:07:00Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-25T20:07:00Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-25T20:07:00Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-25T20:07:00Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-25T20:07:00Z INF cloudflared will not automatically update on Windows systems.
+2026-11-25T20:07:00Z INF Generated Connector ID: 420c6566-e415-4c3e-b063-a32d42900ebb
+2026-11-25T20:07:00Z INF Initial protocol quic
+2026-11-25T20:07:00Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-25T20:07:00Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-25T20:07:00Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-25T20:07:00Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-25T20:07:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.57
+2026-11-25T20:07:00Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-25T20:07:00Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-25T20:07:00Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:07:00Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-25T20:07:00Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:07:00Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-25T20:07:00Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-25T20:07:00Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-25T20:07:00Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-25T20:07:00Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-25T20:07:00Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-25T20:07:00Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-25T20:07:00Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-25T20:07:00Z INF |                                                                                     |
+2026-11-25T20:07:00Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-25T20:07:00Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:07:00Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=3701b8a7-5abe-4caf-8531-5f598c03f0a3 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:07:00Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=3701b8a7-5abe-4caf-8531-5f598c03f0a3 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:07:00Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=3701b8a7-5abe-4caf-8531-5f598c03f0a3 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:07:00Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=3701b8a7-5abe-4caf-8531-5f598c03f0a3 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:07:00Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=3701b8a7-5abe-4caf-8531-5f598c03f0a3 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:07:00Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=3701b8a7-5abe-4caf-8531-5f598c03f0a3 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:07:00Z INF precheck component="Cloudflare API" details="API is reachable" run_id=3701b8a7-5abe-4caf-8531-5f598c03f0a3 status=pass target=api.cloudflare.com:443
+2026-11-25T20:07:00Z INF precheck complete hard_fail=false run_id=3701b8a7-5abe-4caf-8531-5f598c03f0a3 suggested_protocol=quic
+2026-11-25T20:07:00Z INF Registered tunnel connection connIndex=0 connection=eddd4893-40ee-4e9b-be51-80af650581e0 event=0 ip=198.41.192.57 location=gru20 protocol=quic
+2026-11-25T20:10:13Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-25T20:10:13Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-25T20:10:19Z INF +--------------------------------------------------------------------------------------------+
+2026-11-25T20:10:19Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-25T20:10:19Z INF |  https://prints-tuesday-marie-edward.trycloudflare.com                                     |
+2026-11-25T20:10:19Z INF +--------------------------------------------------------------------------------------------+
+2026-11-25T20:10:19Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-25T20:10:19Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-25T20:10:19Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-25T20:10:19Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-25T20:10:19Z INF cloudflared will not automatically update on Windows systems.
+2026-11-25T20:10:19Z INF Generated Connector ID: 00b46095-8363-4b73-b005-eda70c57a412
+2026-11-25T20:10:19Z INF Initial protocol quic
+2026-11-25T20:10:19Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-25T20:10:19Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-25T20:10:19Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-25T20:10:19Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-25T20:10:19Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.33
+2026-11-25T20:10:19Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-25T20:10:19Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-25T20:10:19Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:10:19Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-25T20:10:19Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:10:19Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-25T20:10:19Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-25T20:10:19Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-25T20:10:19Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-25T20:10:19Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-25T20:10:19Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-25T20:10:19Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-25T20:10:19Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-25T20:10:19Z INF |                                                                                     |
+2026-11-25T20:10:19Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-25T20:10:19Z INF +-------------------------------------------------------------------------------------+
+2026-11-25T20:10:19Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=53574156-0d17-474d-99b4-a262242777a1 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:10:19Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=53574156-0d17-474d-99b4-a262242777a1 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:10:19Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=53574156-0d17-474d-99b4-a262242777a1 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:10:19Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=53574156-0d17-474d-99b4-a262242777a1 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:10:19Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=53574156-0d17-474d-99b4-a262242777a1 status=pass target=region1.v2.argotunnel.com
+2026-11-25T20:10:19Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=53574156-0d17-474d-99b4-a262242777a1 status=pass target=region2.v2.argotunnel.com
+2026-11-25T20:10:19Z INF precheck component="Cloudflare API" details="API is reachable" run_id=53574156-0d17-474d-99b4-a262242777a1 status=pass target=api.cloudflare.com:443
+2026-11-25T20:10:19Z INF precheck complete hard_fail=false run_id=53574156-0d17-474d-99b4-a262242777a1 suggested_protocol=quic
+2026-11-25T20:10:20Z INF Registered tunnel connection connIndex=0 connection=16b5454e-f06e-43e7-b343-0e805b29e411 event=0 ip=198.41.200.33 location=gru08 protocol=quic
+2026-11-26T04:05:07Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-26T04:05:07Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.33
+2026-11-26T04:05:07Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.33
+2026-11-26T04:05:09Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:09Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:09Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:12Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:12Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:12Z INF Retrying connection in up to 8s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:16Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:16Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:16Z INF Retrying connection in up to 16s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:24Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T04:05:24Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T05:06:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T05:06:45Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T05:06:45Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:04:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:04:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:04:44Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:17Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:33Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:33Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:33Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:05:44Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:15Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:35Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:35Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:35Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:44Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:51Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:51Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:06:51Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:15Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:31Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:31Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:07:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:08:01Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:08:01Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T08:08:01Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:04Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:04Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:09Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-26T10:16:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:22Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:22Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:16:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:11Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:11Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:11Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:12Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:12Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:12Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:42Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:58Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:17:58Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.47
+2026-11-26T10:18:24Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-26T10:18:24Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-26T10:18:30Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T10:18:30Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-26T10:18:30Z INF |  https://romance-enjoy-documentation-cathedral.trycloudflare.com                           |
+2026-11-26T10:18:30Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T10:18:30Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-26T10:18:30Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-26T10:18:30Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-26T10:18:30Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-26T10:18:30Z INF cloudflared will not automatically update on Windows systems.
+2026-11-26T10:18:30Z INF Generated Connector ID: 70a79a0d-cc66-4bab-97b9-1a3e79741955
+2026-11-26T10:18:30Z INF Initial protocol quic
+2026-11-26T10:18:30Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T10:18:30Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T10:18:30Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-26T10:18:30Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T10:18:30Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.193
+2026-11-26T10:18:30Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T10:18:30Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-26T10:18:30Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:18:30Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-26T10:18:30Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:18:30Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-26T10:18:30Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T10:18:30Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T10:18:30Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T10:18:30Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T10:18:30Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T10:18:30Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T10:18:30Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-26T10:18:30Z INF |                                                                                     |
+2026-11-26T10:18:30Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-26T10:18:30Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:18:30Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=dc062a7d-9fff-4ab8-8f7a-8816761485ca status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:18:30Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=dc062a7d-9fff-4ab8-8f7a-8816761485ca status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:18:30Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=dc062a7d-9fff-4ab8-8f7a-8816761485ca status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:18:30Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=dc062a7d-9fff-4ab8-8f7a-8816761485ca status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:18:30Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=dc062a7d-9fff-4ab8-8f7a-8816761485ca status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:18:30Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=dc062a7d-9fff-4ab8-8f7a-8816761485ca status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:18:30Z INF precheck component="Cloudflare API" details="API is reachable" run_id=dc062a7d-9fff-4ab8-8f7a-8816761485ca status=pass target=api.cloudflare.com:443
+2026-11-26T10:18:30Z INF precheck complete hard_fail=false run_id=dc062a7d-9fff-4ab8-8f7a-8816761485ca suggested_protocol=quic
+2026-11-26T10:18:31Z INF Registered tunnel connection connIndex=0 connection=acb6af71-ad61-4a37-a656-223c11b2fed4 event=0 ip=198.41.200.193 location=gru19 protocol=quic
+2026-11-26T10:20:43Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-26T10:20:43Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-26T10:20:48Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T10:20:48Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-26T10:20:48Z INF |  https://directed-max-worcester-migration.trycloudflare.com                                |
+2026-11-26T10:20:48Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T10:20:48Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-26T10:20:48Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-26T10:20:48Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-26T10:20:48Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-26T10:20:48Z INF cloudflared will not automatically update on Windows systems.
+2026-11-26T10:20:48Z INF Generated Connector ID: 7b6c3bdf-a0a3-4b99-bd32-3d856f3f1974
+2026-11-26T10:20:48Z INF Initial protocol quic
+2026-11-26T10:20:48Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T10:20:48Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T10:20:48Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-26T10:20:48Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T10:20:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.113
+2026-11-26T10:20:48Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T10:20:48Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-26T10:20:48Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:20:48Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-26T10:20:48Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:20:48Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-26T10:20:48Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T10:20:48Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T10:20:48Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T10:20:48Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T10:20:48Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T10:20:48Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T10:20:48Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-26T10:20:48Z INF |                                                                                     |
+2026-11-26T10:20:48Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-26T10:20:48Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:20:48Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=79e3bb3d-987c-470c-96a4-76c181de0c81 status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:20:48Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=79e3bb3d-987c-470c-96a4-76c181de0c81 status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:20:48Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=79e3bb3d-987c-470c-96a4-76c181de0c81 status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:20:48Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=79e3bb3d-987c-470c-96a4-76c181de0c81 status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:20:48Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=79e3bb3d-987c-470c-96a4-76c181de0c81 status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:20:48Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=79e3bb3d-987c-470c-96a4-76c181de0c81 status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:20:48Z INF precheck component="Cloudflare API" details="API is reachable" run_id=79e3bb3d-987c-470c-96a4-76c181de0c81 status=pass target=api.cloudflare.com:443
+2026-11-26T10:20:48Z INF precheck complete hard_fail=false run_id=79e3bb3d-987c-470c-96a4-76c181de0c81 suggested_protocol=quic
+2026-11-26T10:20:49Z INF Registered tunnel connection connIndex=0 connection=bd993a2c-c569-4bf4-9182-33a1273ee17c event=0 ip=198.41.200.113 location=gru08 protocol=quic
+2026-11-26T10:36:33Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:5000
+2026-11-26T10:36:33Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 dest=https://directed-max-worcester-migration.trycloudflare.com/socket.io/?EIO=4&transport=polling&t=Q8NRQaM event=0 ip=198.41.200.113 type=http
+2026-11-26T10:36:36Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:5000
+2026-11-26T10:36:36Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 dest=https://directed-max-worcester-migration.trycloudflare.com/socket.io/?EIO=4&transport=polling&t=Q8NRRYu event=0 ip=198.41.200.113 type=http
+2026-11-26T10:37:04Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-26T10:37:04Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-26T10:37:09Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T10:37:09Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-26T10:37:09Z INF |  https://park-approaches-city-insulation.trycloudflare.com                                 |
+2026-11-26T10:37:09Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T10:37:09Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-26T10:37:09Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-26T10:37:09Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-26T10:37:09Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-26T10:37:09Z INF cloudflared will not automatically update on Windows systems.
+2026-11-26T10:37:09Z INF Generated Connector ID: 845e54d3-060d-4256-bb7b-2933e2bd843b
+2026-11-26T10:37:09Z INF Initial protocol quic
+2026-11-26T10:37:09Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T10:37:09Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T10:37:10Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-26T10:37:10Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T10:37:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.193
+2026-11-26T10:37:10Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T10:37:10Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-26T10:37:10Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:37:10Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-26T10:37:10Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:37:10Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-26T10:37:10Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T10:37:10Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T10:37:10Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T10:37:10Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T10:37:10Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T10:37:10Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T10:37:10Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-26T10:37:10Z INF |                                                                                     |
+2026-11-26T10:37:10Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-26T10:37:10Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:37:10Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=de458222-2945-4847-ac5d-176ee47c8a26 status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:37:10Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=de458222-2945-4847-ac5d-176ee47c8a26 status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:37:10Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=de458222-2945-4847-ac5d-176ee47c8a26 status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:37:10Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=de458222-2945-4847-ac5d-176ee47c8a26 status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:37:10Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=de458222-2945-4847-ac5d-176ee47c8a26 status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:37:10Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=de458222-2945-4847-ac5d-176ee47c8a26 status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:37:10Z INF precheck component="Cloudflare API" details="API is reachable" run_id=de458222-2945-4847-ac5d-176ee47c8a26 status=pass target=api.cloudflare.com:443
+2026-11-26T10:37:10Z INF precheck complete hard_fail=false run_id=de458222-2945-4847-ac5d-176ee47c8a26 suggested_protocol=quic
+2026-11-26T10:37:10Z INF Registered tunnel connection connIndex=0 connection=9b7a7e57-d594-43c1-ad16-f5c6bc04253b event=0 ip=198.41.200.193 location=gru02 protocol=quic
+2026-11-26T10:38:34Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-26T10:38:34Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-26T10:38:40Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T10:38:40Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-26T10:38:40Z INF |  https://doe-payroll-trinity-pmid.trycloudflare.com                                        |
+2026-11-26T10:38:40Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T10:38:40Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-26T10:38:40Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-26T10:38:40Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-26T10:38:40Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-26T10:38:40Z INF cloudflared will not automatically update on Windows systems.
+2026-11-26T10:38:40Z INF Generated Connector ID: 1c8d10d4-925a-4d47-a476-26cc66255c8b
+2026-11-26T10:38:40Z INF Initial protocol quic
+2026-11-26T10:38:40Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T10:38:40Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T10:38:40Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-26T10:38:40Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T10:38:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.37
+2026-11-26T10:38:40Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T10:38:40Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-26T10:38:40Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:38:40Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-26T10:38:40Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:38:40Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-26T10:38:40Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T10:38:40Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T10:38:40Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T10:38:40Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T10:38:40Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T10:38:40Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T10:38:40Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-26T10:38:40Z INF |                                                                                     |
+2026-11-26T10:38:40Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-26T10:38:40Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T10:38:40Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=76d4e84d-42f6-47ff-8f4f-c57cbdf6b11a status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:38:40Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=76d4e84d-42f6-47ff-8f4f-c57cbdf6b11a status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:38:40Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=76d4e84d-42f6-47ff-8f4f-c57cbdf6b11a status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:38:40Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=76d4e84d-42f6-47ff-8f4f-c57cbdf6b11a status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:38:40Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=76d4e84d-42f6-47ff-8f4f-c57cbdf6b11a status=pass target=region1.v2.argotunnel.com
+2026-11-26T10:38:40Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=76d4e84d-42f6-47ff-8f4f-c57cbdf6b11a status=pass target=region2.v2.argotunnel.com
+2026-11-26T10:38:40Z INF precheck component="Cloudflare API" details="API is reachable" run_id=76d4e84d-42f6-47ff-8f4f-c57cbdf6b11a status=pass target=api.cloudflare.com:443
+2026-11-26T10:38:40Z INF precheck complete hard_fail=false run_id=76d4e84d-42f6-47ff-8f4f-c57cbdf6b11a suggested_protocol=quic
+2026-11-26T10:38:41Z INF Registered tunnel connection connIndex=0 connection=433d7720-623e-44dc-aeb6-5c7731dc1ad5 event=0 ip=198.41.192.37 location=gru11 protocol=quic
+2026-11-26T14:34:16Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:5000
+2026-11-26T14:34:16Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 dest=https://doe-payroll-trinity-pmid.trycloudflare.com/socket.io/?EIO=4&transport=polling&t=Q8OHr5F event=0 ip=198.41.192.37 type=http
+2026-11-26T14:34:18Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:5000
+2026-11-26T14:34:18Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 dest=https://doe-payroll-trinity-pmid.trycloudflare.com/socket.io/?EIO=4&transport=polling&t=Q8OHrRa event=0 ip=198.41.192.37 type=http
+2026-11-26T14:34:21Z ERR  error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:5000
+2026-11-26T14:34:21Z ERR Request failed error="Unable to reach the origin service. The service may be down or it may not be responding to traffic from cloudflared: dial tcp 127.0.0.1:5000: connectex: No connection could be made because the target machine actively refused it." connIndex=0 dest=https://doe-payroll-trinity-pmid.trycloudflare.com/socket.io/?EIO=4&transport=polling&t=Q8OHsHZ event=0 ip=198.41.192.37 type=http
+2026-11-26T15:17:02Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-26T15:17:02Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-26T15:17:07Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T15:17:07Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-26T15:17:07Z INF |  https://annotated-oils-chairman-commitment.trycloudflare.com                              |
+2026-11-26T15:17:07Z INF +--------------------------------------------------------------------------------------------+
+2026-11-26T15:17:07Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-26T15:17:07Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-26T15:17:07Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-26T15:17:07Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-26T15:17:07Z INF cloudflared will not automatically update on Windows systems.
+2026-11-26T15:17:08Z INF Generated Connector ID: 41cdd3bb-1d23-4fcd-80b5-10258929fa93
+2026-11-26T15:17:08Z INF Initial protocol quic
+2026-11-26T15:17:08Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T15:17:08Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T15:17:08Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-26T15:17:08Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-26T15:17:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-26T15:17:08Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-26T15:17:08Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-26T15:17:08Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T15:17:08Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-26T15:17:08Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T15:17:08Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-26T15:17:08Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T15:17:08Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-26T15:17:08Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T15:17:08Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-26T15:17:08Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T15:17:08Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-26T15:17:08Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-26T15:17:08Z INF |                                                                                     |
+2026-11-26T15:17:08Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-26T15:17:08Z INF +-------------------------------------------------------------------------------------+
+2026-11-26T15:17:08Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=9754bbd3-06f7-4d0b-886c-ef5a50aa9ee6 status=pass target=region1.v2.argotunnel.com
+2026-11-26T15:17:08Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=9754bbd3-06f7-4d0b-886c-ef5a50aa9ee6 status=pass target=region2.v2.argotunnel.com
+2026-11-26T15:17:08Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=9754bbd3-06f7-4d0b-886c-ef5a50aa9ee6 status=pass target=region1.v2.argotunnel.com
+2026-11-26T15:17:08Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=9754bbd3-06f7-4d0b-886c-ef5a50aa9ee6 status=pass target=region2.v2.argotunnel.com
+2026-11-26T15:17:08Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=9754bbd3-06f7-4d0b-886c-ef5a50aa9ee6 status=pass target=region1.v2.argotunnel.com
+2026-11-26T15:17:08Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=9754bbd3-06f7-4d0b-886c-ef5a50aa9ee6 status=pass target=region2.v2.argotunnel.com
+2026-11-26T15:17:08Z INF precheck component="Cloudflare API" details="API is reachable" run_id=9754bbd3-06f7-4d0b-886c-ef5a50aa9ee6 status=pass target=api.cloudflare.com:443
+2026-11-26T15:17:08Z INF precheck complete hard_fail=false run_id=9754bbd3-06f7-4d0b-886c-ef5a50aa9ee6 suggested_protocol=quic
+2026-11-26T15:17:08Z INF Registered tunnel connection connIndex=0 connection=859b8a36-fdac-401a-a0ae-03f765498ebc event=0 ip=198.41.192.27 location=gru13 protocol=quic
+2026-11-27T00:01:01Z ERR Serve tunnel error error="datagram manager error: write udp [::]:63537->198.41.192.27:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T00:01:01Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T00:01:03Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T00:01:03Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:63537->198.41.192.27:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T00:01:03Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T00:01:05Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.193
+2026-11-27T00:01:05Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:63537->198.41.200.193:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=198.41.200.193
+2026-11-27T00:01:05Z INF Retrying connection in up to 8s connIndex=0 event=0 ip=198.41.200.193
+2026-11-27T10:22:19Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.33
+2026-11-27T10:22:19Z ERR Failed to refresh feature selector error="lookup cfd-features.argotunnel.com: dnsquery: A socket operation was attempted to an unreachable host."
+2026-11-27T10:22:19Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:63537->198.41.200.33:7844: wsasendto: A socket operation was attempted to an unreachable host." connIndex=0 event=0 ip=198.41.200.33
+2026-11-27T10:22:19Z INF Retrying connection in up to 16s connIndex=0 event=0 ip=198.41.200.33
+2026-11-27T10:22:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:24Z ERR Failed to refresh DNS local resolver error="lookup region1.v2.argotunnel.com: i/o timeout"
+2026-11-27T10:22:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:38Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:38Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:43Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:43Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:43Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:59Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:22:59Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:11Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:11Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:11Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:13Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:13Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:23:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:14Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:14Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:14Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:22Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:22Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:31Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:31Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:35Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:35Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:35Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:52Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:52Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:52Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:55Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:55Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:24:55Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:15Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:15Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:15Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:42Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:57Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:57Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:25:57Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:26:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:26:13Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:26:13Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:26:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:26:29Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:26:29Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:01Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:01Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:10Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:10Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:30Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:30Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:27:30Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:09Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:09Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:09Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:17Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:35Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:35Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:35Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:50Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:28:50Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:13Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:13Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:13Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:34Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:41Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:29:41Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:07Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:07Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:24Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:25Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:25Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:28Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:28Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:28Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:31Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:31Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:39Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:39Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:30:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:31:19Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:31:19Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:31:19Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:31:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:31:48Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:31:48Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:17Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:34Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:34Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:34Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:42Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:46Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:46Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:46Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:54Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:32:54Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:05Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:05Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:05Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:20Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:20Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:20Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:49Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:49Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:33:49Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:21Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:21Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:21Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:44Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:44Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:34:44Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:14Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:14Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:14Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:39Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:39Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:39Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:56Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:35:56Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:18Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:18Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:18Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:50Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:50Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:58Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:58Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:36:58Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:00Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:00Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:30Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:30Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:30Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:36Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:37:36Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:07Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:07Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:07Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:23Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:23Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:52Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:52Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:52Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:55Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:55Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:55Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:56Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:38:56Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:39:27Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:39:27Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:39:27Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:39:33Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:39:33Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:39:33Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:04Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:04Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:04Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:25Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:26Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:26Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:56Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:56Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:40:56Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:17Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:17Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:17Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:40Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:40Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:40Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:42Z ERR Register tunnel error from server side error="Unauthorized: Tunnel not found" connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:41:42Z INF Retrying connection in up to 32s connIndex=0 event=0 ip=198.41.192.27
+2026-11-27T10:42:02Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-27T10:42:02Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-27T10:42:08Z INF +--------------------------------------------------------------------------------------------+
+2026-11-27T10:42:08Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-27T10:42:08Z INF |  https://prerequisite-guardian-gas-motherboard.trycloudflare.com                           |
+2026-11-27T10:42:08Z INF +--------------------------------------------------------------------------------------------+
+2026-11-27T10:42:08Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-27T10:42:08Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-27T10:42:08Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-27T10:42:08Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-27T10:42:08Z INF cloudflared will not automatically update on Windows systems.
+2026-11-27T10:42:08Z INF Generated Connector ID: 76df429b-64fb-4ed1-b250-19d70249ee2a
+2026-11-27T10:42:08Z INF Initial protocol quic
+2026-11-27T10:42:08Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-27T10:42:08Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-27T10:42:08Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-27T10:42:08Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-27T10:42:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.13
+2026-11-27T10:42:08Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-27T10:42:08Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-27T10:42:08Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:42:08Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-27T10:42:08Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:42:08Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-27T10:42:08Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-27T10:42:08Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-27T10:42:08Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-27T10:42:08Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-27T10:42:08Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-27T10:42:08Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-27T10:42:08Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-27T10:42:08Z INF |                                                                                     |
+2026-11-27T10:42:08Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-27T10:42:08Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:42:08Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=e287f64d-4c13-4a58-b50b-8d54eb0f900d status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:42:08Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=e287f64d-4c13-4a58-b50b-8d54eb0f900d status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:42:08Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=e287f64d-4c13-4a58-b50b-8d54eb0f900d status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:42:08Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=e287f64d-4c13-4a58-b50b-8d54eb0f900d status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:42:08Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=e287f64d-4c13-4a58-b50b-8d54eb0f900d status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:42:08Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=e287f64d-4c13-4a58-b50b-8d54eb0f900d status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:42:08Z INF precheck component="Cloudflare API" details="API is reachable" run_id=e287f64d-4c13-4a58-b50b-8d54eb0f900d status=pass target=api.cloudflare.com:443
+2026-11-27T10:42:08Z INF precheck complete hard_fail=false run_id=e287f64d-4c13-4a58-b50b-8d54eb0f900d suggested_protocol=quic
+2026-11-27T10:42:08Z INF Registered tunnel connection connIndex=0 connection=4660f99e-446a-407f-a6de-f60ff22191e1 event=0 ip=198.41.200.13 location=gru19 protocol=quic
+2026-11-27T10:53:48Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-27T10:53:48Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-27T10:53:54Z INF +--------------------------------------------------------------------------------------------+
+2026-11-27T10:53:54Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-27T10:53:54Z INF |  https://status-substance-newsletters-electron.trycloudflare.com                           |
+2026-11-27T10:53:54Z INF +--------------------------------------------------------------------------------------------+
+2026-11-27T10:53:54Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-27T10:53:54Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-27T10:53:54Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-27T10:53:54Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-27T10:53:54Z INF cloudflared will not automatically update on Windows systems.
+2026-11-27T10:53:54Z INF Generated Connector ID: a51b42a6-4039-43ac-a4dd-a792c285f384
+2026-11-27T10:53:54Z INF Initial protocol quic
+2026-11-27T10:53:54Z INF ICMP proxy will use 192.168.1.149 as source for IPv4
+2026-11-27T10:53:54Z INF ICMP proxy will use 2803:9810:40c9:1008:9819:bc7:63d8:dc51 in zone Wi-Fi 2 as source for IPv6
+2026-11-27T10:53:54Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-27T10:53:54Z INF ICMP proxy will use 192.168.1.149 as source for IPv4
+2026-11-27T10:53:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=2606:4700:a0::4
+2026-11-27T10:53:54Z INF ICMP proxy will use 2803:9810:40c9:1008:9819:bc7:63d8:dc51 in zone Wi-Fi 2 as source for IPv6
+2026-11-27T10:53:54Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-27T10:53:55Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:53:55Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-27T10:53:55Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:53:55Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-27T10:53:55Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-27T10:53:55Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-27T10:53:55Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-27T10:53:55Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-27T10:53:55Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-27T10:53:55Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-27T10:53:55Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-27T10:53:55Z INF |                                                                                     |
+2026-11-27T10:53:55Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-27T10:53:55Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:53:55Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=78df973f-b52f-4dee-ba77-52c57a512419 status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:53:55Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=78df973f-b52f-4dee-ba77-52c57a512419 status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:53:55Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=78df973f-b52f-4dee-ba77-52c57a512419 status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:53:55Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=78df973f-b52f-4dee-ba77-52c57a512419 status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:53:55Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=78df973f-b52f-4dee-ba77-52c57a512419 status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:53:55Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=78df973f-b52f-4dee-ba77-52c57a512419 status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:53:55Z INF precheck component="Cloudflare API" details="API is reachable" run_id=78df973f-b52f-4dee-ba77-52c57a512419 status=pass target=api.cloudflare.com:443
+2026-11-27T10:53:55Z INF precheck complete hard_fail=false run_id=78df973f-b52f-4dee-ba77-52c57a512419 suggested_protocol=quic
+2026-11-27T10:53:55Z INF Registered tunnel connection connIndex=0 connection=0538c4c1-a409-4546-93c7-2a49d27a2493 event=0 ip=2606:4700:a0::4 location=gru11 protocol=quic
+2026-11-27T10:56:00Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-27T10:56:00Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-27T10:56:06Z INF +--------------------------------------------------------------------------------------------+
+2026-11-27T10:56:06Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-27T10:56:06Z INF |  https://bob-harmony-happens-lindsay.trycloudflare.com                                     |
+2026-11-27T10:56:06Z INF +--------------------------------------------------------------------------------------------+
+2026-11-27T10:56:06Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-27T10:56:06Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-27T10:56:06Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-27T10:56:06Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-27T10:56:06Z INF cloudflared will not automatically update on Windows systems.
+2026-11-27T10:56:06Z INF Generated Connector ID: d4c84002-6017-448a-b34c-53bb226fc294
+2026-11-27T10:56:06Z INF Initial protocol quic
+2026-11-27T10:56:06Z INF ICMP proxy will use 192.168.1.149 as source for IPv4
+2026-11-27T10:56:06Z INF ICMP proxy will use 2803:9810:40c9:1008:9819:bc7:63d8:dc51 in zone Wi-Fi 2 as source for IPv6
+2026-11-27T10:56:06Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-27T10:56:06Z INF ICMP proxy will use 192.168.1.149 as source for IPv4
+2026-11-27T10:56:06Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=2606:4700:a0::8
+2026-11-27T10:56:06Z INF ICMP proxy will use 2803:9810:40c9:1008:9819:bc7:63d8:dc51 in zone Wi-Fi 2 as source for IPv6
+2026-11-27T10:56:06Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-27T10:56:06Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:56:06Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-27T10:56:06Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:56:06Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-27T10:56:06Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-27T10:56:06Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-27T10:56:06Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-27T10:56:06Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-27T10:56:06Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-27T10:56:06Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-27T10:56:06Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-27T10:56:06Z INF |                                                                                     |
+2026-11-27T10:56:06Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-27T10:56:06Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T10:56:06Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=272dfb6c-20f0-4360-9909-1c1ffe4c2a01 status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:56:06Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=272dfb6c-20f0-4360-9909-1c1ffe4c2a01 status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:56:06Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=272dfb6c-20f0-4360-9909-1c1ffe4c2a01 status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:56:06Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=272dfb6c-20f0-4360-9909-1c1ffe4c2a01 status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:56:06Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=272dfb6c-20f0-4360-9909-1c1ffe4c2a01 status=pass target=region1.v2.argotunnel.com
+2026-11-27T10:56:06Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=272dfb6c-20f0-4360-9909-1c1ffe4c2a01 status=pass target=region2.v2.argotunnel.com
+2026-11-27T10:56:06Z INF precheck component="Cloudflare API" details="API is reachable" run_id=272dfb6c-20f0-4360-9909-1c1ffe4c2a01 status=pass target=api.cloudflare.com:443
+2026-11-27T10:56:06Z INF precheck complete hard_fail=false run_id=272dfb6c-20f0-4360-9909-1c1ffe4c2a01 suggested_protocol=quic
+2026-11-27T10:56:06Z INF Registered tunnel connection connIndex=0 connection=534458bd-3ea0-4eac-a487-c93434bc4083 event=0 ip=2606:4700:a0::8 location=gru13 protocol=quic
+2026-11-27T10:57:08Z ERR Serve tunnel error error="datagram manager error: write udp [::]:52005->[2606:4700:a0::8]:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=2606:4700:a0::8
+2026-11-27T10:57:08Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=2606:4700:a0::8
+2026-11-27T10:57:09Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=2606:4700:a0::8
+2026-11-27T10:57:09Z ERR Failed to dial a quic connection error="failed to dial to edge with quic: write udp [::]:52005->[2606:4700:a0::8]:7844: wsasendto: A socket operation was attempted to an unreachable network." connIndex=0 event=0 ip=2606:4700:a0::8
+2026-11-27T10:57:09Z INF Retrying connection in up to 4s connIndex=0 event=0 ip=2606:4700:a0::8
+2026-11-27T10:57:10Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.37
+2026-11-27T10:57:11Z INF Registered tunnel connection connIndex=0 connection=bf6a92fa-92ea-4a18-a387-6d4c537d5357 event=0 ip=198.41.192.37 location=gru07 protocol=quic
+2026-11-27T11:00:16Z INF Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+2026-11-27T11:00:16Z INF Requesting new quick Tunnel on trycloudflare.com...
+2026-11-27T11:00:22Z INF +--------------------------------------------------------------------------------------------+
+2026-11-27T11:00:22Z INF |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+2026-11-27T11:00:22Z INF |  https://circumstances-perspectives-basketball-wildlife.trycloudflare.com                  |
+2026-11-27T11:00:22Z INF +--------------------------------------------------------------------------------------------+
+2026-11-27T11:00:22Z INF Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]
+2026-11-27T11:00:22Z INF Version 2026.11.2 (Checksum 555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113)
+2026-11-27T11:00:22Z INF GOOS: windows, GOVersion: go1.27.4, GoArch: amd64
+2026-11-27T11:00:22Z INF Settings: map[ha-connections:1 url:http://127.0.0.1:5000]
+2026-11-27T11:00:22Z INF cloudflared will not automatically update on Windows systems.
+2026-11-27T11:00:22Z INF Generated Connector ID: 4f46a7e6-ce7f-4220-8158-72eb7f818d74
+2026-11-27T11:00:22Z INF Initial protocol quic
+2026-11-27T11:00:22Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-27T11:00:22Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-27T11:00:22Z INF cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool
+2026-11-27T11:00:22Z INF ICMP proxy will use 172.16.1.55 as source for IPv4
+2026-11-27T11:00:22Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.47
+2026-11-27T11:00:22Z INF ICMP proxy will use fe80::f1eb:bea2:53a4:7fa3 in zone Wi-Fi 2 as source for IPv6
+2026-11-27T11:00:22Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2026-11-27T11:00:22Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T11:00:22Z INF |                               CONNECTIVITY PRE-CHECKS                               |
+2026-11-27T11:00:22Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T11:00:22Z INF |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+2026-11-27T11:00:22Z INF |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-27T11:00:22Z INF |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+2026-11-27T11:00:22Z INF |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-27T11:00:22Z INF |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+2026-11-27T11:00:22Z INF |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-27T11:00:22Z INF |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+2026-11-27T11:00:22Z INF |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+2026-11-27T11:00:22Z INF |                                                                                     |
+2026-11-27T11:00:22Z INF |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+2026-11-27T11:00:22Z INF +-------------------------------------------------------------------------------------+
+2026-11-27T11:00:22Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=ad6d62d9-d35a-4bad-9c85-9eb07cc009ff status=pass target=region1.v2.argotunnel.com
+2026-11-27T11:00:22Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=ad6d62d9-d35a-4bad-9c85-9eb07cc009ff status=pass target=region2.v2.argotunnel.com
+2026-11-27T11:00:22Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=ad6d62d9-d35a-4bad-9c85-9eb07cc009ff status=pass target=region1.v2.argotunnel.com
+2026-11-27T11:00:22Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=ad6d62d9-d35a-4bad-9c85-9eb07cc009ff status=pass target=region2.v2.argotunnel.com
+2026-11-27T11:00:22Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=ad6d62d9-d35a-4bad-9c85-9eb07cc009ff status=pass target=region1.v2.argotunnel.com
+2026-11-27T11:00:22Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=ad6d62d9-d35a-4bad-9c85-9eb07cc009ff status=pass target=region2.v2.argotunnel.com
+2026-11-27T11:00:22Z INF precheck component="Cloudflare API" details="API is reachable" run_id=ad6d62d9-d35a-4bad-9c85-9eb07cc009ff status=pass target=api.cloudflare.com:443
+2026-11-27T11:00:22Z INF precheck complete hard_fail=false run_id=ad6d62d9-d35a-4bad-9c85-9eb07cc009ff suggested_protocol=quic
+2026-11-27T11:00:22Z INF Registered tunnel connection connIndex=0 connection=0a44968c-e146-431d-b239-cd4024aeceed event=0 ip=198.41.192.47 location=gru13 protocol=quic
+2026-11-28T04:56:53Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.47
+2026-11-28T04:56:53Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.47
+2026-11-28T04:56:54Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.63
+2026-11-28T04:56:55Z INF Registered tunnel connection connIndex=0 connection=470e6c57-6169-4d76-8b1c-de948a06716a event=0 ip=198.41.200.63 location=gru17 protocol=quic
+2026-11-28T04:57:01Z ERR Serve tunnel error error="datagram manager error: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.63
+2026-11-28T04:57:01Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.63
+2026-11-28T04:57:02Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.33
+2026-11-28T04:57:03Z INF Registered tunnel connection connIndex=0 connection=c46b0574-e491-467b-aa67-a047d8e2d1e6 event=0 ip=198.41.200.33 location=gru08 protocol=quic
+2026-11-28T10:46:46Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.33
+2026-11-28T10:46:46Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.33
+2026-11-28T10:46:47Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.113
+2026-11-28T10:46:49Z INF Registered tunnel connection connIndex=0 connection=f73984c2-27ca-4eaa-8e62-ec9506bb088c event=0 ip=198.41.200.113 location=gru22 protocol=quic
+2026-11-28T10:51:07Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.113
+2026-11-28T10:51:07Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.113
+2026-11-28T10:51:08Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.33
+2026-11-28T10:51:08Z INF Registered tunnel connection connIndex=0 connection=01b35bc0-5e3d-4427-b1e4-37addae4df06 event=0 ip=198.41.200.33 location=gru08 protocol=quic
+2026-11-29T04:56:47Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.33
+2026-11-29T04:56:47Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.33
+2026-11-29T04:56:48Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.57
+2026-11-29T04:56:48Z INF Registered tunnel connection connIndex=0 connection=a90830b0-a349-44c7-a118-42845106c831 event=0 ip=198.41.192.57 location=gru13 protocol=quic
+2026-11-30T04:56:42Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.57
+2026-11-30T04:56:42Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.57
+2026-11-30T04:56:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.13
+2026-11-30T04:56:43Z INF Registered tunnel connection connIndex=0 connection=979e23b0-6ae5-4775-a7ed-606526124ce3 event=0 ip=198.41.200.13 location=gru22 protocol=quic
+2026-11-30T04:56:49Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.13
+2026-11-30T04:56:49Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.13
+2026-11-30T04:56:50Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.37
+2026-11-30T04:56:50Z INF Registered tunnel connection connIndex=0 connection=31ef9c6c-1b67-411a-bbbe-1ba9619136ef event=0 ip=198.41.192.37 location=gru20 protocol=quic
+2026-11-30T18:11:33Z ERR  error="Incoming request ended abruptly: context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:5000
+2026-11-30T18:11:33Z ERR Request failed error="Incoming request ended abruptly: context canceled" connIndex=0 dest=https://circumstances-perspectives-basketball-wildlife.trycloudflare.com/socket.io/?EIO=4&transport=polling&t=Q8jfwnq&sid=iN4YrERQqDV97pzDAABf event=0 ip=198.41.192.37 type=http
+2026-11-30T18:11:33Z ERR  error="Incoming request ended abruptly: context canceled" connIndex=0 event=1 ingressRule=0 originService=http://127.0.0.1:5000
+2026-11-30T18:11:33Z ERR Request failed error="Incoming request ended abruptly: context canceled" connIndex=0 dest=https://circumstances-perspectives-basketball-wildlife.trycloudflare.com/socket.io/?EIO=4&transport=polling&t=Q8jfwno&sid=iN4YrERQqDV97pzDAABf event=0 ip=198.41.192.37 type=http
+2026-12-01T04:56:37Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.37
+2026-12-01T04:56:37Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.37
+2026-12-01T04:56:38Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.57
+2026-12-01T04:56:39Z INF Registered tunnel connection connIndex=0 connection=d2a95c05-078b-4ec2-93cc-b701fb995393 event=0 ip=198.41.192.57 location=gru11 protocol=quic
+2026-12-01T04:56:45Z ERR Serve tunnel error error="datagram manager error: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.57
+2026-12-01T04:56:45Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.57
+2026-12-01T04:56:46Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.33
+2026-12-01T04:56:47Z INF Registered tunnel connection connIndex=0 connection=bf78e70c-9c97-4cb4-8abb-c376daff1075 event=0 ip=198.41.200.33 location=gru08 protocol=quic
+2026-12-01T18:04:22Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.33
+2026-12-01T18:04:22Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.33
+2026-12-01T18:04:23Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2026-12-01T18:04:24Z INF Registered tunnel connection connIndex=0 connection=c8345db1-adb0-4870-a16c-f26a6db96490 event=0 ip=198.41.200.23 location=gru19 protocol=quic
+2026-12-02T04:10:01Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.23
+2026-12-02T04:10:01Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.23
+2026-12-02T04:10:01Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.33
+2026-12-02T04:10:01Z INF Registered tunnel connection connIndex=0 connection=d54ba98d-8be8-4869-94e8-923f3b6897a8 event=0 ip=198.41.200.33 location=gru08 protocol=quic
+2026-12-02T04:37:59Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.33
+2026-12-02T04:37:59Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.33
+2026-12-02T04:38:00Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.113
+2026-12-02T04:38:00Z INF Registered tunnel connection connIndex=0 connection=bdbb163a-7b27-482a-917c-198f1b5d980c event=0 ip=198.41.200.113 location=gru22 protocol=quic
+2026-12-02T04:56:33Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.113
+2026-12-02T04:56:33Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.113
+2026-12-02T04:56:33Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.227
+2026-12-02T04:56:34Z INF Registered tunnel connection connIndex=0 connection=5c59f9d6-5af6-4eb6-8de1-0322c9d5040d event=0 ip=198.41.192.227 location=gru11 protocol=quic
+2026-12-02T04:56:40Z ERR Serve tunnel error error="datagram manager error: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.227
+2026-12-02T04:56:40Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.227
+2026-12-02T04:56:42Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.77
+2026-12-02T04:56:43Z INF Registered tunnel connection connIndex=0 connection=90e1c93d-db7d-4a1c-b6bb-9eb50ead6139 event=0 ip=198.41.192.77 location=gru11 protocol=quic
+2026-12-03T04:56:28Z ERR Serve tunnel error error="datagram manager error: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.192.77
+2026-12-03T04:56:28Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.77
+2026-12-03T04:56:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.200.33
+2026-12-03T04:56:29Z INF Registered tunnel connection connIndex=0 connection=376bc51c-2c48-4f8b-af4c-a065568de056 event=0 ip=198.41.200.33 location=gru22 protocol=quic
+2026-12-03T04:56:35Z ERR Serve tunnel error error="accept stream listener error: failed to accept QUIC stream: timeout: no recent network activity" connIndex=0 event=0 ip=198.41.200.33
+2026-12-03T04:56:35Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.200.33
+2026-12-03T04:56:36Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.37
+2026-12-03T04:56:36Z INF Registered tunnel connection connIndex=0 connection=8ea5603d-95f2-4f47-8328-4e82f019f49a event=0 ip=198.41.192.37 location=gru20 protocol=quic
+2026-12-03T11:04:39Z ERR Serve tunnel error error="datagram manager error: Application error 0x0 (remote)" connIndex=0 event=0 ip=198.41.192.37
+2026-12-03T11:04:39Z INF Retrying connection in up to 2s connIndex=0 event=0 ip=198.41.192.37
+2026-12-03T11:04:41Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] connIndex=0 event=0 ip=198.41.192.37
+2026-12-03T11:04:44Z INF Registered tunnel connection connIndex=0 connection=986b5ed6-a777-4295-8554-2df7b568b6db event=0 ip=198.41.192.37 location=gru20 protocol=quic

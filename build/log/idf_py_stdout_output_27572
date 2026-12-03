@@ -1,0 +1,3031 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0981ch ( 38940) map[0m
+[0;32mI (85) esp_image: segment 1: paddr=00019844 vaddr=3ffb0000 size=02b2ch ( 11052) load[0m
+[0;32mI (89) esp_image: segment 2: paddr=0001c378 vaddr=40080000 size=03ca0h ( 15520) load[0m
+[0;32mI (96) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=0f054h ( 61524) map[0m
+[0;32mI (118) esp_image: segment 4: paddr=0002f07c vaddr=40083ca0 size=06fdch ( 28636) load[0m
+[0;32mI (130) esp_image: segment 5: paddr=00036060 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (136) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (136) boot: Disabling RNG early entropy source...[0m
+[0;32mI (148) cpu_start: Multicore app[0m
+[0;32mI (156) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (157) cpu_start: Pro cpu start user code[0m
+[0;32mI (157) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (159) app_init: Application information:[0m
+[0;32mI (162) app_init: Project name:     app-template[0m
+[0;32mI (167) app_init: App version:      1[0m
+[0;32mI (170) app_init: Compile time:     Nov 24 2026 16:44:00[0m
+[0;32mI (175) app_init: ELF file SHA256:  f416c2958...[0m
+[0;32mI (180) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (183) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (187) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (191) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (195) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (201) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (206) heap_init: At 3FFB3588 len 0002CA78 (178 KiB): DRAM[0m
+[0;32mI (211) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (217) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (222) heap_init: At 4008AC7C len 00015384 (84 KiB): IRAM[0m
+[0;32mI (229) spi_flash: detected chip: generic[0m
+[0;32mI (231) spi_flash: flash io: dio[0m
+[0;33mW (234) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (248) main_task: Started on CPU0[0m
+[0;32mI (248) main_task: Calling app_main()[0m
+[0;32mI (248) MAIN: ================================[0m
+[0;32mI (248) MAIN:    MEDIDOR 4-20 mA - ESP32[0m
+[0;32mI (258) MAIN: ================================[0m
+[0;32mI (258) ADC: Inicializando ADC...[0m
+[0;32mI (268) ADC: Calibracao ADC ativada![0m
+[0;32mI (268) ADC: ADC inicializado![0m
+[0;32mI (268) ADC: Canal 1: GPIO34[0m
+[0;32mI (268) ADC: Canal 2: GPIO35[0m
+[0;32mI (278) MAIN: -------------------------------[0m
+[0;32mI (278) MAIN: SENSOR 1[0m
+[0;32mI (278) MAIN: RAW: 105[0m
+[0;32mI (278) MAIN: Tensao: 228 mV[0m
+[0;32mI (288) MAIN: Corrente: 1.55 mA[0m
+[0;32mI (288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (288) MAIN: -------------------------------[0m
+[0;32mI (298) MAIN: SENSOR 2[0m
+[0;32mI (298) MAIN: RAW: 0[0m
+[0;32mI (298) MAIN: Tensao: 142 mV[0m
+[0;32mI (298) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (308) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (1308) MAIN: -------------------------------[0m
+[0;32mI (1308) MAIN: SENSOR 1[0m
+[0;32mI (1308) MAIN: RAW: 92[0m
+[0;32mI (1308) MAIN: Tensao: 218 mV[0m
+[0;32mI (1308) MAIN: Corrente: 1.49 mA[0m
+[0;32mI (1308) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (1308) MAIN: -------------------------------[0m
+[0;32mI (1318) MAIN: SENSOR 2[0m
+[0;32mI (1318) MAIN: RAW: 0[0m
+[0;32mI (1318) MAIN: Tensao: 142 mV[0m
+[0;32mI (1318) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (1328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (2328) MAIN: -------------------------------[0m
+[0;32mI (2328) MAIN: SENSOR 1[0m
+[0;32mI (2328) MAIN: RAW: 127[0m
+[0;32mI (2328) MAIN: Tensao: 246 mV[0m
+[0;32mI (2328) MAIN: Corrente: 1.68 mA[0m
+[0;32mI (2328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (2328) MAIN: -------------------------------[0m
+[0;32mI (2338) MAIN: SENSOR 2[0m
+[0;32mI (2338) MAIN: RAW: 0[0m
+[0;32mI (2338) MAIN: Tensao: 142 mV[0m
+[0;32mI (2338) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (2348) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (3348) MAIN: -------------------------------[0m
+[0;32mI (3348) MAIN: SENSOR 1[0m
+[0;32mI (3348) MAIN: RAW: 170[0m
+[0;32mI (3348) MAIN: Tensao: 282 mV[0m
+[0;32mI (3348) MAIN: Corrente: 1.92 mA[0m
+[0;32mI (3348) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (3348) MAIN: -------------------------------[0m
+[0;32mI (3358) MAIN: SENSOR 2[0m
+[0;32mI (3358) MAIN: RAW: 0[0m
+[0;32mI (3358) MAIN: Tensao: 142 mV[0m
+[0;32mI (3358) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (3368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (4368) MAIN: -------------------------------[0m
+[0;32mI (4368) MAIN: SENSOR 1[0m
+[0;32mI (4368) MAIN: RAW: 136[0m
+[0;32mI (4368) MAIN: Tensao: 254 mV[0m
+[0;32mI (4368) MAIN: Corrente: 1.73 mA[0m
+[0;32mI (4368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (4368) MAIN: -------------------------------[0m
+[0;32mI (4378) MAIN: SENSOR 2[0m
+[0;32mI (4378) MAIN: RAW: 0[0m
+[0;32mI (4378) MAIN: Tensao: 142 mV[0m
+[0;32mI (4378) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (4388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (5388) MAIN: -------------------------------[0m
+[0;32mI (5388) MAIN: SENSOR 1[0m
+[0;32mI (5388) MAIN: RAW: 110[0m
+[0;32mI (5388) MAIN: Tensao: 232 mV[0m
+[0;32mI (5388) MAIN: Corrente: 1.58 mA[0m
+[0;32mI (5388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (5388) MAIN: -------------------------------[0m
+[0;32mI (5398) MAIN: SENSOR 2[0m
+[0;32mI (5398) MAIN: RAW: 0[0m
+[0;32mI (5398) MAIN: Tensao: 142 mV[0m
+[0;32mI (5398) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (5408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (6408) MAIN: -------------------------------[0m
+[0;32mI (6408) MAIN: SENSOR 1[0m
+[0;32mI (6408) MAIN: RAW: 123[0m
+[0;32mI (6408) MAIN: Tensao: 243 mV[0m
+[0;32mI (6408) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (6408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (6408) MAIN: -------------------------------[0m
+[0;32mI (6418) MAIN: SENSOR 2[0m
+[0;32mI (6418) MAIN: RAW: 0[0m
+[0;32mI (6418) MAIN: Tensao: 142 mV[0m
+[0;32mI (6418) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (6428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (7428) MAIN: -------------------------------[0m
+[0;32mI (7428) MAIN: SENSOR 1[0m
+[0;32mI (7428) MAIN: RAW: 166[0m
+[0;32mI (7428) MAIN: Tensao: 278 mV[0m
+[0;32mI (7428) MAIN: Corrente: 1.90 mA[0m
+[0;32mI (7428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (7428) MAIN: -------------------------------[0m
+[0;32mI (7438) MAIN: SENSOR 2[0m
+[0;32mI (7438) MAIN: RAW: 0[0m
+[0;32mI (7438) MAIN: Tensao: 142 mV[0m
+[0;32mI (7438) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (7448) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (8448) MAIN: -------------------------------[0m
+[0;32mI (8448) MAIN: SENSOR 1[0m
+[0;32mI (8448) MAIN: RAW: 127[0m
+[0;32mI (8448) MAIN: Tensao: 246 mV[0m
+[0;32mI (8448) MAIN: Corrente: 1.68 mA[0m
+[0;32mI (8448) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (8448) MAIN: -------------------------------[0m
+[0;32mI (8458) MAIN: SENSOR 2[0m
+[0;32mI (8458) MAIN: RAW: 0[0m
+[0;32mI (8458) MAIN: Tensao: 142 mV[0m
+[0;32mI (8458) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (8468) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (9468) MAIN: -------------------------------[0m
+[0;32mI (9468) MAIN: SENSOR 1[0m
+[0;32mI (9468) MAIN: RAW: 85[0m
+[0;32mI (9468) MAIN: Tensao: 212 mV[0m
+[0;32mI (9468) MAIN: Corrente: 1.45 mA[0m
+[0;32mI (9468) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (9468) MAIN: -------------------------------[0m
+[0;32mI (9478) MAIN: SENSOR 2[0m
+[0;32mI (9478) MAIN: RAW: 0[0m
+[0;32mI (9478) MAIN: Tensao: 142 mV[0m
+[0;32mI (9478) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (9488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (10488) MAIN: -------------------------------[0m
+[0;32mI (10488) MAIN: SENSOR 1[0m
+[0;32mI (10488) MAIN: RAW: 151[0m
+[0;32mI (10488) MAIN: Tensao: 266 mV[0m
+[0;32mI (10488) MAIN: Corrente: 1.81 mA[0m
+[0;32mI (10488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (10488) MAIN: -------------------------------[0m
+[0;32mI (10498) MAIN: SENSOR 2[0m
+[0;32mI (10498) MAIN: RAW: 0[0m
+[0;32mI (10498) MAIN: Tensao: 142 mV[0m
+[0;32mI (10508) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (10508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (11508) MAIN: -------------------------------[0m
+[0;32mI (11508) MAIN: SENSOR 1[0m
+[0;32mI (11508) MAIN: RAW: 132[0m
+[0;32mI (11508) MAIN: Tensao: 250 mV[0m
+[0;32mI (11508) MAIN: Corrente: 1.70 mA[0m
+[0;32mI (11508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (11508) MAIN: -------------------------------[0m
+[0;32mI (11518) MAIN: SENSOR 2[0m
+[0;32mI (11518) MAIN: RAW: 0[0m
+[0;32mI (11518) MAIN: Tensao: 142 mV[0m
+[0;32mI (11528) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (11528) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (12528) MAIN: -------------------------------[0m
+[0;32mI (12528) MAIN: SENSOR 1[0m
+[0;32mI (12528) MAIN: RAW: 157[0m
+[0;32mI (12528) MAIN: Tensao: 271 mV[0m
+[0;32mI (12528) MAIN: Corrente: 1.85 mA[0m
+[0;32mI (12528) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (12528) MAIN: -------------------------------[0m
+[0;32mI (12538) MAIN: SENSOR 2[0m
+[0;32mI (12538) MAIN: RAW: 0[0m
+[0;32mI (12538) MAIN: Tensao: 142 mV[0m
+[0;32mI (12548) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (12548) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (13548) MAIN: -------------------------------[0m
+[0;32mI (13548) MAIN: SENSOR 1[0m
+[0;32mI (13548) MAIN: RAW: 140[0m
+[0;32mI (13548) MAIN: Tensao: 257 mV[0m
+[0;32mI (13548) MAIN: Corrente: 1.75 mA[0m
+[0;32mI (13548) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (13548) MAIN: -------------------------------[0m
+[0;32mI (13558) MAIN: SENSOR 2[0m
+[0;32mI (13558) MAIN: RAW: 0[0m
+[0;32mI (13558) MAIN: Tensao: 142 mV[0m
+[0;32mI (13568) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (13568) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (14568) MAIN: -------------------------------[0m
+[0;32mI (14568) MAIN: SENSOR 1[0m
+[0;32mI (14568) MAIN: RAW: 101[0m
+[0;32mI (14568) MAIN: Tensao: 225 mV[0m
+[0;32mI (14568) MAIN: Corrente: 1.53 mA[0m
+[0;32mI (14568) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (14568) MAIN: -------------------------------[0m
+[0;32mI (14578) MAIN: SENSOR 2[0m
+[0;32mI (14578) MAIN: RAW: 0[0m
+[0;32mI (14578) MAIN: Tensao: 142 mV[0m
+[0;32mI (14588) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (14588) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (15588) MAIN: -------------------------------[0m
+[0;32mI (15588) MAIN: SENSOR 1[0m
+[0;32mI (15588) MAIN: RAW: 106[0m
+[0;32mI (15588) MAIN: Tensao: 229 mV[0m
+[0;32mI (15588) MAIN: Corrente: 1.56 mA[0m
+[0;32mI (15588) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (15588) MAIN: -------------------------------[0m
+[0;32mI (15598) MAIN: SENSOR 2[0m
+[0;32mI (15598) MAIN: RAW: 0[0m
+[0;32mI (15598) MAIN: Tensao: 142 mV[0m
+[0;32mI (15608) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (15608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (16608) MAIN: -------------------------------[0m
+[0;32mI (16608) MAIN: SENSOR 1[0m
+[0;32mI (16608) MAIN: RAW: 165[0m
+[0;32mI (16608) MAIN: Tensao: 277 mV[0m
+[0;32mI (16608) MAIN: Corrente: 1.89 mA[0m
+[0;32mI (16608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (16608) MAIN: -------------------------------[0m
+[0;32mI (16618) MAIN: SENSOR 2[0m
+[0;32mI (16618) MAIN: RAW: 0[0m
+[0;32mI (16618) MAIN: Tensao: 142 mV[0m
+[0;32mI (16628) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (16628) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (17628) MAIN: -------------------------------[0m
+[0;32mI (17628) MAIN: SENSOR 1[0m
+[0;32mI (17628) MAIN: RAW: 123[0m
+[0;32mI (17628) MAIN: Tensao: 243 mV[0m
+[0;32mI (17628) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (17628) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (17628) MAIN: -------------------------------[0m
+[0;32mI (17638) MAIN: SENSOR 2[0m
+[0;32mI (17638) MAIN: RAW: 0[0m
+[0;32mI (17638) MAIN: Tensao: 142 mV[0m
+[0;32mI (17648) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (17648) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (18648) MAIN: -------------------------------[0m
+[0;32mI (18648) MAIN: SENSOR 1[0m
+[0;32mI (18648) MAIN: RAW: 94[0m
+[0;32mI (18648) MAIN: Tensao: 219 mV[0m
+[0;32mI (18648) MAIN: Corrente: 1.49 mA[0m
+[0;32mI (18648) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (18648) MAIN: -------------------------------[0m
+[0;32mI (18658) MAIN: SENSOR 2[0m
+[0;32mI (18658) MAIN: RAW: 0[0m
+[0;32mI (18658) MAIN: Tensao: 142 mV[0m
+[0;32mI (18668) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (18668) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (19668) MAIN: -------------------------------[0m
+[0;32mI (19668) MAIN: SENSOR 1[0m
+[0;32mI (19668) MAIN: RAW: 107[0m
+[0;32mI (19668) MAIN: Tensao: 230 mV[0m
+[0;32mI (19668) MAIN: Corrente: 1.57 mA[0m
+[0;32mI (19668) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (19668) MAIN: -------------------------------[0m
+[0;32mI (19678) MAIN: SENSOR 2[0m
+[0;32mI (19678) MAIN: RAW: 0[0m
+[0;32mI (19678) MAIN: Tensao: 142 mV[0m
+[0;32mI (19688) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (19688) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (20688) MAIN: -------------------------------[0m
+[0;32mI (20688) MAIN: SENSOR 1[0m
+[0;32mI (20688) MAIN: RAW: 137[0m
+[0;32mI (20688) MAIN: Tensao: 254 mV[0m
+[0;32mI (20688) MAIN: Corrente: 1.73 mA[0m
+[0;32mI (20688) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (20688) MAIN: -------------------------------[0m
+[0;32mI (20698) MAIN: SENSOR 2[0m
+[0;32mI (20698) MAIN: RAW: 0[0m
+[0;32mI (20698) MAIN: Tensao: 142 mV[0m
+[0;32mI (20708) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (20708) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (21708) MAIN: -------------------------------[0m
+[0;32mI (21708) MAIN: SENSOR 1[0m
+[0;32mI (21708) MAIN: RAW: 129[0m
+[0;32mI (21708) MAIN: Tensao: 248 mV[0m
+[0;32mI (21708) MAIN: Corrente: 1.69 mA[0m
+[0;32mI (21708) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (21708) MAIN: -------------------------------[0m
+[0;32mI (21718) MAIN: SENSOR 2[0m
+[0;32mI (21718) MAIN: RAW: 0[0m
+[0;32mI (21718) MAIN: Tensao: 142 mV[0m
+[0;32mI (21728) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (21728) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (22728) MAIN: -------------------------------[0m
+[0;32mI (22728) MAIN: SENSOR 1[0m
+[0;32mI (22728) MAIN: RAW: 92[0m
+[0;32mI (22728) MAIN: Tensao: 218 mV[0m
+[0;32mI (22728) MAIN: Corrente: 1.49 mA[0m
+[0;32mI (22728) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (22728) MAIN: -------------------------------[0m
+[0;32mI (22738) MAIN: SENSOR 2[0m
+[0;32mI (22738) MAIN: RAW: 0[0m
+[0;32mI (22738) MAIN: Tensao: 142 mV[0m
+[0;32mI (22748) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (22748) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (23748) MAIN: -------------------------------[0m
+[0;32mI (23748) MAIN: SENSOR 1[0m
+[0;32mI (23748) MAIN: RAW: 90[0m
+[0;32mI (23748) MAIN: Tensao: 216 mV[0m
+[0;32mI (23748) MAIN: Corrente: 1.47 mA[0m
+[0;32mI (23748) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (23748) MAIN: -------------------------------[0m
+[0;32mI (23758) MAIN: SENSOR 2[0m
+[0;32mI (23758) MAIN: RAW: 0[0m
+[0;32mI (23758) MAIN: Tensao: 142 mV[0m
+[0;32mI (23768) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (23768) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (24768) MAIN: -------------------------------[0m
+[0;32mI (24768) MAIN: SENSOR 1[0m
+[0;32mI (24768) MAIN: RAW: 112[0m
+[0;32mI (24768) MAIN: Tensao: 234 mV[0m
+[0;32mI (24768) MAIN: Corrente: 1.60 mA[0m
+[0;32mI (24768) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (24768) MAIN: -------------------------------[0m
+[0;32mI (24778) MAIN: SENSOR 2[0m
+[0;32mI (24778) MAIN: RAW: 0[0m
+[0;32mI (24778) MAIN: Tensao: 142 mV[0m
+[0;32mI (24788) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (24788) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (25788) MAIN: -------------------------------[0m
+[0;32mI (25788) MAIN: SENSOR 1[0m
+[0;32mI (25788) MAIN: RAW: 135[0m
+[0;32mI (25788) MAIN: Tensao: 253 mV[0m
+[0;32mI (25788) MAIN: Corrente: 1.72 mA[0m
+[0;32mI (25788) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (25788) MAIN: -------------------------------[0m
+[0;32mI (25798) MAIN: SENSOR 2[0m
+[0;32mI (25798) MAIN: RAW: 0[0m
+[0;32mI (25798) MAIN: Tensao: 142 mV[0m
+[0;32mI (25808) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (25808) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (26808) MAIN: -------------------------------[0m
+[0;32mI (26808) MAIN: SENSOR 1[0m
+[0;32mI (26808) MAIN: RAW: 104[0m
+[0;32mI (26808) MAIN: Tensao: 227 mV[0m
+[0;32mI (26808) MAIN: Corrente: 1.55 mA[0m
+[0;32mI (26808) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (26808) MAIN: -------------------------------[0m
+[0;32mI (26818) MAIN: SENSOR 2[0m
+[0;32mI (26818) MAIN: RAW: 0[0m
+[0;32mI (26818) MAIN: Tensao: 142 mV[0m
+[0;32mI (26828) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (26828) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (27828) MAIN: -------------------------------[0m
+[0;32mI (27828) MAIN: SENSOR 1[0m
+[0;32mI (27828) MAIN: RAW: 97[0m
+[0;32mI (27828) MAIN: Tensao: 222 mV[0m
+[0;32mI (27828) MAIN: Corrente: 1.51 mA[0m
+[0;32mI (27828) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (27828) MAIN: -------------------------------[0m
+[0;32mI (27838) MAIN: SENSOR 2[0m
+[0;32mI (27838) MAIN: RAW: 0[0m
+[0;32mI (27838) MAIN: Tensao: 142 mV[0m
+[0;32mI (27848) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (27848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (28848) MAIN: -------------------------------[0m
+[0;32mI (28848) MAIN: SENSOR 1[0m
+[0;32mI (28848) MAIN: RAW: 95[0m
+[0;32mI (28848) MAIN: Tensao: 220 mV[0m
+[0;32mI (28848) MAIN: Corrente: 1.50 mA[0m
+[0;32mI (28848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (28848) MAIN: -------------------------------[0m
+[0;32mI (28858) MAIN: SENSOR 2[0m
+[0;32mI (28858) MAIN: RAW: 0[0m
+[0;32mI (28858) MAIN: Tensao: 142 mV[0m
+[0;32mI (28868) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (28868) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (29868) MAIN: -------------------------------[0m
+[0;32mI (29868) MAIN: SENSOR 1[0m
+[0;32mI (29868) MAIN: RAW: 140[0m
+[0;32mI (29868) MAIN: Tensao: 257 mV[0m
+[0;32mI (29868) MAIN: Corrente: 1.75 mA[0m
+[0;32mI (29868) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (29868) MAIN: -------------------------------[0m
+[0;32mI (29878) MAIN: SENSOR 2[0m
+[0;32mI (29878) MAIN: RAW: 0[0m
+[0;32mI (29878) MAIN: Tensao: 142 mV[0m
+[0;32mI (29888) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (29888) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (30888) MAIN: -------------------------------[0m
+[0;32mI (30888) MAIN: SENSOR 1[0m
+[0;32mI (30888) MAIN: RAW: 107[0m
+[0;32mI (30888) MAIN: Tensao: 230 mV[0m
+[0;32mI (30888) MAIN: Corrente: 1.57 mA[0m
+[0;32mI (30888) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (30888) MAIN: -------------------------------[0m
+[0;32mI (30898) MAIN: SENSOR 2[0m
+[0;32mI (30898) MAIN: RAW: 0[0m
+[0;32mI (30898) MAIN: Tensao: 142 mV[0m
+[0;32mI (30908) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (30908) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (31908) MAIN: -------------------------------[0m
+[0;32mI (31908) MAIN: SENSOR 1[0m
+[0;32mI (31908) MAIN: RAW: 84[0m
+[0;32mI (31908) MAIN: Tensao: 211 mV[0m
+[0;32mI (31908) MAIN: Corrente: 1.44 mA[0m
+[0;32mI (31908) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (31908) MAIN: -------------------------------[0m
+[0;32mI (31918) MAIN: SENSOR 2[0m
+[0;32mI (31918) MAIN: RAW: 0[0m
+[0;32mI (31918) MAIN: Tensao: 142 mV[0m
+[0;32mI (31928) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (31928) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (32928) MAIN: -------------------------------[0m
+[0;32mI (32928) MAIN: SENSOR 1[0m
+[0;32mI (32928) MAIN: RAW: 85[0m
+[0;32mI (32928) MAIN: Tensao: 212 mV[0m
+[0;32mI (32928) MAIN: Corrente: 1.45 mA[0m
+[0;32mI (32928) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (32928) MAIN: -------------------------------[0m
+[0;32mI (32938) MAIN: SENSOR 2[0m
+[0;32mI (32938) MAIN: RAW: 0[0m
+[0;32mI (32938) MAIN: Tensao: 142 mV[0m
+[0;32mI (32948) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (32948) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (33948) MAIN: -------------------------------[0m
+[0;32mI (33948) MAIN: SENSOR 1[0m
+[0;32mI (33948) MAIN: RAW: 128[0m
+[0;32mI (33948) MAIN: Tensao: 247 mV[0m
+[0;32mI (33948) MAIN: Corrente: 1.68 mA[0m
+[0;32mI (33948) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (33948) MAIN: -------------------------------[0m
+[0;32mI (33958) MAIN: SENSOR 2[0m
+[0;32mI (33958) MAIN: RAW: 0[0m
+[0;32mI (33958) MAIN: Tensao: 142 mV[0m
+[0;32mI (33968) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (33968) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (34968) MAIN: -------------------------------[0m
+[0;32mI (34968) MAIN: SENSOR 1[0m
+[0;32mI (34968) MAIN: RAW: 108[0m
+[0;32mI (34968) MAIN: Tensao: 231 mV[0m
+[0;32mI (34968) MAIN: Corrente: 1.58 mA[0m
+[0;32mI (34968) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (34968) MAIN: -------------------------------[0m
+[0;32mI (34978) MAIN: SENSOR 2[0m
+[0;32mI (34978) MAIN: RAW: 0[0m
+[0;32mI (34978) MAIN: Tensao: 142 mV[0m
+[0;32mI (34988) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (34988) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (35988) MAIN: -------------------------------[0m
+[0;32mI (35988) MAIN: SENSOR 1[0m
+[0;32mI (35988) MAIN: RAW: 75[0m
+[0;32mI (35988) MAIN: Tensao: 204 mV[0m
+[0;32mI (35988) MAIN: Corrente: 1.39 mA[0m
+[0;32mI (35988) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (35988) MAIN: -------------------------------[0m
+[0;32mI (35998) MAIN: SENSOR 2[0m
+[0;32mI (35998) MAIN: RAW: 0[0m
+[0;32mI (35998) MAIN: Tensao: 142 mV[0m
+[0;32mI (36008) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (36008) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (37008) MAIN: -------------------------------[0m
+[0;32mI (37008) MAIN: SENSOR 1[0m
+[0;32mI (37008) MAIN: RAW: 85[0m
+[0;32mI (37008) MAIN: Tensao: 212 mV[0m
+[0;32mI (37008) MAIN: Corrente: 1.45 mA[0m
+[0;32mI (37008) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (37008) MAIN: -------------------------------[0m
+[0;32mI (37018) MAIN: SENSOR 2[0m
+[0;32mI (37018) MAIN: RAW: 0[0m
+[0;32mI (37018) MAIN: Tensao: 142 mV[0m
+[0;32mI (37028) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (37028) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (38028) MAIN: -------------------------------[0m
+[0;32mI (38028) MAIN: SENSOR 1[0m
+[0;32mI (38028) MAIN: RAW: 131[0m
+[0;32mI (38028) MAIN: Tensao: 250 mV[0m
+[0;32mI (38028) MAIN: Corrente: 1.70 mA[0m
+[0;32mI (38028) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (38028) MAIN: -------------------------------[0m
+[0;32mI (38038) MAIN: SENSOR 2[0m
+[0;32mI (38038) MAIN: RAW: 0[0m
+[0;32mI (38038) MAIN: Tensao: 142 mV[0m
+[0;32mI (38048) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (38048) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (39048) MAIN: -------------------------------[0m
+[0;32mI (39048) MAIN: SENSOR 1[0m
+[0;32mI (39048) MAIN: RAW: 109[0m
+[0;32mI (39048) MAIN: Tensao: 231 mV[0m
+[0;32mI (39048) MAIN: Corrente: 1.58 mA[0m
+[0;32mI (39048) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (39048) MAIN: -------------------------------[0m
+[0;32mI (39058) MAIN: SENSOR 2[0m
+[0;32mI (39058) MAIN: RAW: 0[0m
+[0;32mI (39058) MAIN: Tensao: 142 mV[0m
+[0;32mI (39068) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (39068) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (40068) MAIN: -------------------------------[0m
+[0;32mI (40068) MAIN: SENSOR 1[0m
+[0;32mI (40068) MAIN: RAW: 81[0m
+[0;32mI (40068) MAIN: Tensao: 209 mV[0m
+[0;32mI (40068) MAIN: Corrente: 1.43 mA[0m
+[0;32mI (40068) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (40068) MAIN: -------------------------------[0m
+[0;32mI (40078) MAIN: SENSOR 2[0m
+[0;32mI (40078) MAIN: RAW: 0[0m
+[0;32mI (40078) MAIN: Tensao: 142 mV[0m
+[0;32mI (40088) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (40088) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (41088) MAIN: -------------------------------[0m
+[0;32mI (41088) MAIN: SENSOR 1[0m
+[0;32mI (41088) MAIN: RAW: 72[0m
+[0;32mI (41088) MAIN: Tensao: 201 mV[0m
+[0;32mI (41088) MAIN: Corrente: 1.37 mA[0m
+[0;32mI (41088) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (41088) MAIN: -------------------------------[0m
+[0;32mI (41098) MAIN: SENSOR 2[0m
+[0;32mI (41098) MAIN: RAW: 0[0m
+[0;32mI (41098) MAIN: Tensao: 142 mV[0m
+[0;32mI (41108) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (41108) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (42108) MAIN: -------------------------------[0m
+[0;32mI (42108) MAIN: SENSOR 1[0m
+[0;32mI (42108) MAIN: RAW: 88[0m
+[0;32mI (42108) MAIN: Tensao: 214 mV[0m
+[0;32mI (42108) MAIN: Corrente: 1.46 mA[0m
+[0;32mI (42108) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (42108) MAIN: -------------------------------[0m
+[0;32mI (42118) MAIN: SENSOR 2[0m
+[0;32mI (42118) MAIN: RAW: 0[0m
+[0;32mI (42118) MAIN: Tensao: 142 mV[0m
+[0;32mI (42128) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (42128) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (43128) MAIN: -------------------------------[0m
+[0;32mI (43128) MAIN: SENSOR 1[0m
+[0;32mI (43128) MAIN: RAW: 122[0m
+[0;32mI (43128) MAIN: Tensao: 242 mV[0m
+[0;32mI (43128) MAIN: Corrente: 1.65 mA[0m
+[0;32mI (43128) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (43128) MAIN: -------------------------------[0m
+[0;32mI (43138) MAIN: SENSOR 2[0m
+[0;32mI (43138) MAIN: RAW: 0[0m
+[0;32mI (43138) MAIN: Tensao: 142 mV[0m
+[0;32mI (43148) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (43148) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (44148) MAIN: -------------------------------[0m
+[0;32mI (44148) MAIN: SENSOR 1[0m
+[0;32mI (44148) MAIN: RAW: 92[0m
+[0;32mI (44148) MAIN: Tensao: 218 mV[0m
+[0;32mI (44148) MAIN: Corrente: 1.49 mA[0m
+[0;32mI (44148) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (44148) MAIN: -------------------------------[0m
+[0;32mI (44158) MAIN: SENSOR 2[0m
+[0;32mI (44158) MAIN: RAW: 0[0m
+[0;32mI (44158) MAIN: Tensao: 142 mV[0m
+[0;32mI (44168) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (44168) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (45168) MAIN: -------------------------------[0m
+[0;32mI (45168) MAIN: SENSOR 1[0m
+[0;32mI (45168) MAIN: RAW: 64[0m
+[0;32mI (45168) MAIN: Tensao: 195 mV[0m
+[0;32mI (45168) MAIN: Corrente: 1.33 mA[0m
+[0;32mI (45168) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (45168) MAIN: -------------------------------[0m
+[0;32mI (45178) MAIN: SENSOR 2[0m
+[0;32mI (45178) MAIN: RAW: 0[0m
+[0;32mI (45178) MAIN: Tensao: 142 mV[0m
+[0;32mI (45188) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (45188) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (46188) MAIN: -------------------------------[0m
+[0;32mI (46188) MAIN: SENSOR 1[0m
+[0;32mI (46188) MAIN: RAW: 78[0m
+[0;32mI (46188) MAIN: Tensao: 206 mV[0m
+[0;32mI (46188) MAIN: Corrente: 1.40 mA[0m
+[0;32mI (46188) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (46188) MAIN: -------------------------------[0m
+[0;32mI (46198) MAIN: SENSOR 2[0m
+[0;32mI (46198) MAIN: RAW: 0[0m
+[0;32mI (46198) MAIN: Tensao: 142 mV[0m
+[0;32mI (46208) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (46208) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (47208) MAIN: -------------------------------[0m
+[0;32mI (47208) MAIN: SENSOR 1[0m
+[0;32mI (47208) MAIN: RAW: 126[0m
+[0;32mI (47208) MAIN: Tensao: 245 mV[0m
+[0;32mI (47208) MAIN: Corrente: 1.67 mA[0m
+[0;32mI (47208) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (47208) MAIN: -------------------------------[0m
+[0;32mI (47218) MAIN: SENSOR 2[0m
+[0;32mI (47218) MAIN: RAW: 0[0m
+[0;32mI (47218) MAIN: Tensao: 142 mV[0m
+[0;32mI (47228) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (47228) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (48228) MAIN: -------------------------------[0m
+[0;32mI (48228) MAIN: SENSOR 1[0m
+[0;32mI (48228) MAIN: RAW: 135[0m
+[0;32mI (48228) MAIN: Tensao: 253 mV[0m
+[0;32mI (48228) MAIN: Corrente: 1.72 mA[0m
+[0;32mI (48228) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (48228) MAIN: -------------------------------[0m
+[0;32mI (48238) MAIN: SENSOR 2[0m
+[0;32mI (48238) MAIN: RAW: 0[0m
+[0;32mI (48238) MAIN: Tensao: 142 mV[0m
+[0;32mI (48248) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (48248) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (49248) MAIN: -------------------------------[0m
+[0;32mI (49248) MAIN: SENSOR 1[0m
+[0;32mI (49248) MAIN: RAW: 79[0m
+[0;32mI (49248) MAIN: Tensao: 207 mV[0m
+[0;32mI (49248) MAIN: Corrente: 1.41 mA[0m
+[0;32mI (49248) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (49248) MAIN: -------------------------------[0m
+[0;32mI (49258) MAIN: SENSOR 2[0m
+[0;32mI (49258) MAIN: RAW: 0[0m
+[0;32mI (49258) MAIN: Tensao: 142 mV[0m
+[0;32mI (49268) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (49268) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (50268) MAIN: -------------------------------[0m
+[0;32mI (50268) MAIN: SENSOR 1[0m
+[0;32mI (50268) MAIN: RAW: 78[0m
+[0;32mI (50268) MAIN: Tensao: 206 mV[0m
+[0;32mI (50268) MAIN: Corrente: 1.40 mA[0m
+[0;32mI (50268) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (50268) MAIN: -------------------------------[0m
+[0;32mI (50278) MAIN: SENSOR 2[0m
+[0;32mI (50278) MAIN: RAW: 0[0m
+[0;32mI (50278) MAIN: Tensao: 142 mV[0m
+[0;32mI (50288) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (50288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (51288) MAIN: -------------------------------[0m
+[0;32mI (51288) MAIN: SENSOR 1[0m
+[0;32mI (51288) MAIN: RAW: 75[0m
+[0;32mI (51288) MAIN: Tensao: 204 mV[0m
+[0;32mI (51288) MAIN: Corrente: 1.39 mA[0m
+[0;32mI (51288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (51288) MAIN: -------------------------------[0m
+[0;32mI (51298) MAIN: SENSOR 2[0m
+[0;32mI (51298) MAIN: RAW: 0[0m
+[0;32mI (51298) MAIN: Tensao: 142 mV[0m
+[0;32mI (51308) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (51308) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (52308) MAIN: -------------------------------[0m
+[0;32mI (52308) MAIN: SENSOR 1[0m
+[0;32mI (52308) MAIN: RAW: 131[0m
+[0;32mI (52308) MAIN: Tensao: 250 mV[0m
+[0;32mI (52308) MAIN: Corrente: 1.70 mA[0m
+[0;32mI (52308) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (52308) MAIN: -------------------------------[0m
+[0;32mI (52318) MAIN: SENSOR 2[0m
+[0;32mI (52318) MAIN: RAW: 0[0m
+[0;32mI (52318) MAIN: Tensao: 142 mV[0m
+[0;32mI (52328) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (52328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (53328) MAIN: -------------------------------[0m
+[0;32mI (53328) MAIN: SENSOR 1[0m
+[0;32mI (53328) MAIN: RAW: 98[0m
+[0;32mI (53328) MAIN: Tensao: 222 mV[0m
+[0;32mI (53328) MAIN: Corrente: 1.51 mA[0m
+[0;32mI (53328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (53328) MAIN: -------------------------------[0m
+[0;32mI (53338) MAIN: SENSOR 2[0m
+[0;32mI (53338) MAIN: RAW: 0[0m
+[0;32mI (53338) MAIN: Tensao: 142 mV[0m
+[0;32mI (53348) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (53348) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (54348) MAIN: -------------------------------[0m
+[0;32mI (54348) MAIN: SENSOR 1[0m
+[0;32mI (54348) MAIN: RAW: 61[0m
+[0;32mI (54348) MAIN: Tensao: 192 mV[0m
+[0;32mI (54348) MAIN: Corrente: 1.31 mA[0m
+[0;32mI (54348) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (54348) MAIN: -------------------------------[0m
+[0;32mI (54358) MAIN: SENSOR 2[0m
+[0;32mI (54358) MAIN: RAW: 0[0m
+[0;32mI (54358) MAIN: Tensao: 142 mV[0m
+[0;32mI (54368) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (54368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (55368) MAIN: -------------------------------[0m
+[0;32mI (55368) MAIN: SENSOR 1[0m
+[0;32mI (55368) MAIN: RAW: 75[0m
+[0;32mI (55368) MAIN: Tensao: 204 mV[0m
+[0;32mI (55368) MAIN: Corrente: 1.39 mA[0m
+[0;32mI (55368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (55368) MAIN: -------------------------------[0m
+[0;32mI (55378) MAIN: SENSOR 2[0m
+[0;32mI (55378) MAIN: RAW: 0[0m
+[0;32mI (55378) MAIN: Tensao: 142 mV[0m
+[0;32mI (55388) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (55388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (56388) MAIN: -------------------------------[0m
+[0;32mI (56388) MAIN: SENSOR 1[0m
+[0;32mI (56388) MAIN: RAW: 133[0m
+[0;32mI (56388) MAIN: Tensao: 251 mV[0m
+[0;32mI (56388) MAIN: Corrente: 1.71 mA[0m
+[0;32mI (56388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (56388) MAIN: -------------------------------[0m
+[0;32mI (56398) MAIN: SENSOR 2[0m
+[0;32mI (56398) MAIN: RAW: 0[0m
+[0;32mI (56398) MAIN: Tensao: 142 mV[0m
+[0;32mI (56408) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (56408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (57408) MAIN: -------------------------------[0m
+[0;32mI (57408) MAIN: SENSOR 1[0m
+[0;32mI (57408) MAIN: RAW: 97[0m
+[0;32mI (57408) MAIN: Tensao: 222 mV[0m
+[0;32mI (57408) MAIN: Corrente: 1.51 mA[0m
+[0;32mI (57408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (57408) MAIN: -------------------------------[0m
+[0;32mI (57418) MAIN: SENSOR 2[0m
+[0;32mI (57418) MAIN: RAW: 0[0m
+[0;32mI (57418) MAIN: Tensao: 142 mV[0m
+[0;32mI (57428) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (57428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (58428) MAIN: -------------------------------[0m
+[0;32mI (58428) MAIN: SENSOR 1[0m
+[0;32mI (58428) MAIN: RAW: 64[0m
+[0;32mI (58428) MAIN: Tensao: 195 mV[0m
+[0;32mI (58428) MAIN: Corrente: 1.33 mA[0m
+[0;32mI (58428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (58428) MAIN: -------------------------------[0m
+[0;32mI (58438) MAIN: SENSOR 2[0m
+[0;32mI (58438) MAIN: RAW: 0[0m
+[0;32mI (58438) MAIN: Tensao: 142 mV[0m
+[0;32mI (58448) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (58448) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (59448) MAIN: -------------------------------[0m
+[0;32mI (59448) MAIN: SENSOR 1[0m
+[0;32mI (59448) MAIN: RAW: 75[0m
+[0;32mI (59448) MAIN: Tensao: 204 mV[0m
+[0;32mI (59448) MAIN: Corrente: 1.39 mA[0m
+[0;32mI (59448) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (59448) MAIN: -------------------------------[0m
+[0;32mI (59458) MAIN: SENSOR 2[0m
+[0;32mI (59458) MAIN: RAW: 0[0m
+[0;32mI (59458) MAIN: Tensao: 142 mV[0m
+[0;32mI (59468) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (59468) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (60468) MAIN: -------------------------------[0m
+[0;32mI (60468) MAIN: SENSOR 1[0m
+[0;32mI (60468) MAIN: RAW: 126[0m
+[0;32mI (60468) MAIN: Tensao: 245 mV[0m
+[0;32mI (60468) MAIN: Corrente: 1.67 mA[0m
+[0;32mI (60468) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (60468) MAIN: -------------------------------[0m
+[0;32mI (60478) MAIN: SENSOR 2[0m
+[0;32mI (60478) MAIN: RAW: 0[0m
+[0;32mI (60478) MAIN: Tensao: 142 mV[0m
+[0;32mI (60488) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (60488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (61488) MAIN: -------------------------------[0m
+[0;32mI (61488) MAIN: SENSOR 1[0m
+[0;32mI (61488) MAIN: RAW: 86[0m
+[0;32mI (61488) MAIN: Tensao: 213 mV[0m
+[0;32mI (61488) MAIN: Corrente: 1.45 mA[0m
+[0;32mI (61488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (61488) MAIN: -------------------------------[0m
+[0;32mI (61498) MAIN: SENSOR 2[0m
+[0;32mI (61498) MAIN: RAW: 0[0m
+[0;32mI (61498) MAIN: Tensao: 142 mV[0m
+[0;32mI (61508) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (61508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (62508) MAIN: -------------------------------[0m
+[0;32mI (62508) MAIN: SENSOR 1[0m
+[0;32mI (62508) MAIN: RAW: 47[0m
+[0;32mI (62508) MAIN: Tensao: 181 mV[0m
+[0;32mI (62508) MAIN: Corrente: 1.23 mA[0m
+[0;32mI (62508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (62508) MAIN: -------------------------------[0m
+[0;32mI (62518) MAIN: SENSOR 2[0m
+[0;32mI (62518) MAIN: RAW: 0[0m
+[0;32mI (62518) MAIN: Tensao: 142 mV[0m
+[0;32mI (62528) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (62528) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (63528) MAIN: -------------------------------[0m
+[0;32mI (63528) MAIN: SENSOR 1[0m
+[0;32mI (63528) MAIN: RAW: 71[0m
+[0;32mI (63528) MAIN: Tensao: 200 mV[0m
+[0;32mI (63528) MAIN: Corrente: 1.36 mA[0m
+[0;32mI (63528) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (63528) MAIN: -------------------------------[0m
+[0;32mI (63538) MAIN: SENSOR 2[0m
+[0;32mI (63538) MAIN: RAW: 0[0m
+[0;32mI (63538) MAIN: Tensao: 142 mV[0m
+[0;32mI (63548) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (63548) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (64548) MAIN: -------------------------------[0m
+[0;32mI (64548) MAIN: SENSOR 1[0m
+[0;32mI (64548) MAIN: RAW: 135[0m
+[0;32mI (64548) MAIN: Tensao: 253 mV[0m
+[0;32mI (64548) MAIN: Corrente: 1.72 mA[0m
+[0;32mI (64548) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (64548) MAIN: -------------------------------[0m
+[0;32mI (64558) MAIN: SENSOR 2[0m
+[0;32mI (64558) MAIN: RAW: 0[0m
+[0;32mI (64558) MAIN: Tensao: 142 mV[0m
+[0;32mI (64568) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (64568) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (65568) MAIN: -------------------------------[0m
+[0;32mI (65568) MAIN: SENSOR 1[0m
+[0;32mI (65568) MAIN: RAW: 88[0m
+[0;32mI (65568) MAIN: Tensao: 214 mV[0m
+[0;32mI (65568) MAIN: Corrente: 1.46 mA[0m
+[0;32mI (65568) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (65568) MAIN: -------------------------------[0m
+[0;32mI (65578) MAIN: SENSOR 2[0m
+[0;32mI (65578) MAIN: RAW: 0[0m
+[0;32mI (65578) MAIN: Tensao: 142 mV[0m
+[0;32mI (65588) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (65588) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (66588) MAIN: -------------------------------[0m
+[0;32mI (66588) MAIN: SENSOR 1[0m
+[0;32mI (66588) MAIN: RAW: 64[0m
+[0;32mI (66588) MAIN: Tensao: 195 mV[0m
+[0;32mI (66588) MAIN: Corrente: 1.33 mA[0m
+[0;32mI (66588) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (66588) MAIN: -------------------------------[0m
+[0;32mI (66598) MAIN: SENSOR 2[0m
+[0;32mI (66598) MAIN: RAW: 0[0m
+[0;32mI (66598) MAIN: Tensao: 142 mV[0m
+[0;32mI (66608) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (66608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (67608) MAIN: -------------------------------[0m
+[0;32mI (67608) MAIN: SENSOR 1[0m
+[0;32mI (67608) MAIN: RAW: 85[0m
+[0;32mI (67608) MAIN: Tensao: 212 mV[0m
+[0;32mI (67608) MAIN: Corrente: 1.45 mA[0m
+[0;32mI (67608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (67608) MAIN: -------------------------------[0m
+[0;32mI (67618) MAIN: SENSOR 2[0m
+[0;32mI (67618) MAIN: RAW: 0[0m
+[0;32mI (67618) MAIN: Tensao: 142 mV[0m
+[0;32mI (67628) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (67628) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (68628) MAIN: -------------------------------[0m
+[0;32mI (68628) MAIN: SENSOR 1[0m
+[0;32mI (68628) MAIN: RAW: 123[0m
+[0;32mI (68628) MAIN: Tensao: 243 mV[0m
+[0;32mI (68628) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (68628) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (68628) MAIN: -------------------------------[0m
+[0;32mI (68638) MAIN: SENSOR 2[0m
+[0;32mI (68638) MAIN: RAW: 0[0m
+[0;32mI (68638) MAIN: Tensao: 142 mV[0m
+[0;32mI (68648) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (68648) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (69648) MAIN: -------------------------------[0m
+[0;32mI (69648) MAIN: SENSOR 1[0m
+[0;32mI (69648) MAIN: RAW: 84[0m
+[0;32mI (69648) MAIN: Tensao: 211 mV[0m
+[0;32mI (69648) MAIN: Corrente: 1.44 mA[0m
+[0;32mI (69648) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (69648) MAIN: -------------------------------[0m
+[0;32mI (69658) MAIN: SENSOR 2[0m
+[0;32mI (69658) MAIN: RAW: 0[0m
+[0;32mI (69658) MAIN: Tensao: 142 mV[0m
+[0;32mI (69668) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (69668) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (70668) MAIN: -------------------------------[0m
+[0;32mI (70668) MAIN: SENSOR 1[0m
+[0;32mI (70668) MAIN: RAW: 58[0m
+[0;32mI (70668) MAIN: Tensao: 190 mV[0m
+[0;32mI (70668) MAIN: Corrente: 1.30 mA[0m
+[0;32mI (70668) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (70668) MAIN: -------------------------------[0m
+[0;32mI (70678) MAIN: SENSOR 2[0m
+[0;32mI (70678) MAIN: RAW: 0[0m
+[0;32mI (70678) MAIN: Tensao: 142 mV[0m
+[0;32mI (70688) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (70688) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (71688) MAIN: -------------------------------[0m
+[0;32mI (71688) MAIN: SENSOR 1[0m
+[0;32mI (71688) MAIN: RAW: 124[0m
+[0;32mI (71688) MAIN: Tensao: 244 mV[0m
+[0;32mI (71688) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (71688) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (71688) MAIN: -------------------------------[0m
+[0;32mI (71698) MAIN: SENSOR 2[0m
+[0;32mI (71698) MAIN: RAW: 0[0m
+[0;32mI (71698) MAIN: Tensao: 142 mV[0m
+[0;32mI (71708) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (71708) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (72708) MAIN: -------------------------------[0m
+[0;32mI (72708) MAIN: SENSOR 1[0m
+[0;32mI (72708) MAIN: RAW: 107[0m
+[0;32mI (72708) MAIN: Tensao: 230 mV[0m
+[0;32mI (72708) MAIN: Corrente: 1.57 mA[0m
+[0;32mI (72708) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (72708) MAIN: -------------------------------[0m
+[0;32mI (72718) MAIN: SENSOR 2[0m
+[0;32mI (72718) MAIN: RAW: 0[0m
+[0;32mI (72718) MAIN: Tensao: 142 mV[0m
+[0;32mI (72728) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (72728) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (73728) MAIN: -------------------------------[0m
+[0;32mI (73728) MAIN: SENSOR 1[0m
+[0;32mI (73728) MAIN: RAW: 130[0m
+[0;32mI (73728) MAIN: Tensao: 249 mV[0m
+[0;32mI (73728) MAIN: Corrente: 1.70 mA[0m
+[0;32mI (73728) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (73728) MAIN: -------------------------------[0m
+[0;32mI (73738) MAIN: SENSOR 2[0m
+[0;32mI (73738) MAIN: RAW: 0[0m
+[0;32mI (73738) MAIN: Tensao: 142 mV[0m
+[0;32mI (73748) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (73748) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (74748) MAIN: -------------------------------[0m
+[0;32mI (74748) MAIN: SENSOR 1[0m
+[0;32mI (74748) MAIN: RAW: 51[0m
+[0;32mI (74748) MAIN: Tensao: 184 mV[0m
+[0;32mI (74748) MAIN: Corrente: 1.25 mA[0m
+[0;32mI (74748) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (74748) MAIN: -------------------------------[0m
+[0;32mI (74758) MAIN: SENSOR 2[0m
+[0;32mI (74758) MAIN: RAW: 0[0m
+[0;32mI (74758) MAIN: Tensao: 142 mV[0m
+[0;32mI (74768) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (74768) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (75768) MAIN: -------------------------------[0m
+[0;32mI (75768) MAIN: SENSOR 1[0m
+[0;32mI (75768) MAIN: RAW: 68[0m
+[0;32mI (75768) MAIN: Tensao: 198 mV[0m
+[0;32mI (75768) MAIN: Corrente: 1.35 mA[0m
+[0;32mI (75768) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (75768) MAIN: -------------------------------[0m
+[0;32mI (75778) MAIN: SENSOR 2[0m
+[0;32mI (75778) MAIN: RAW: 0[0m
+[0;32mI (75778) MAIN: Tensao: 142 mV[0m
+[0;32mI (75788) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (75788) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (76788) MAIN: -------------------------------[0m
+[0;32mI (76788) MAIN: SENSOR 1[0m
+[0;32mI (76788) MAIN: RAW: 88[0m
+[0;32mI (76788) MAIN: Tensao: 214 mV[0m
+[0;32mI (76788) MAIN: Corrente: 1.46 mA[0m
+[0;32mI (76788) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (76788) MAIN: -------------------------------[0m
+[0;32mI (76798) MAIN: SENSOR 2[0m
+[0;32mI (76798) MAIN: RAW: 0[0m
+[0;32mI (76798) MAIN: Tensao: 142 mV[0m
+[0;32mI (76808) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (76808) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (77808) MAIN: -------------------------------[0m
+[0;32mI (77808) MAIN: SENSOR 1[0m
+[0;32mI (77808) MAIN: RAW: 109[0m
+[0;32mI (77808) MAIN: Tensao: 231 mV[0m
+[0;32mI (77808) MAIN: Corrente: 1.58 mA[0m
+[0;32mI (77808) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (77808) MAIN: -------------------------------[0m
+[0;32mI (77818) MAIN: SENSOR 2[0m
+[0;32mI (77818) MAIN: RAW: 0[0m
+[0;32mI (77818) MAIN: Tensao: 142 mV[0m
+[0;32mI (77828) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (77828) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (78828) MAIN: -------------------------------[0m
+[0;32mI (78828) MAIN: SENSOR 1[0m
+[0;32mI (78828) MAIN: RAW: 80[0m
+[0;32mI (78828) MAIN: Tensao: 208 mV[0m
+[0;32mI (78828) MAIN: Corrente: 1.42 mA[0m
+[0;32mI (78828) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (78828) MAIN: -------------------------------[0m
+[0;32mI (78838) MAIN: SENSOR 2[0m
+[0;32mI (78838) MAIN: RAW: 0[0m
+[0;32mI (78838) MAIN: Tensao: 142 mV[0m
+[0;32mI (78848) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (78848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (79848) MAIN: -------------------------------[0m
+[0;32mI (79848) MAIN: SENSOR 1[0m
+[0;32mI (79848) MAIN: RAW: 58[0m
+[0;32mI (79848) MAIN: Tensao: 190 mV[0m
+[0;32mI (79848) MAIN: Corrente: 1.30 mA[0m
+[0;32mI (79848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (79848) MAIN: -------------------------------[0m
+[0;32mI (79858) MAIN: SENSOR 2[0m
+[0;32mI (79858) MAIN: RAW: 0[0m
+[0;32mI (79858) MAIN: Tensao: 142 mV[0m
+[0;32mI (79868) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (79868) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (80868) MAIN: -------------------------------[0m
+[0;32mI (80868) MAIN: SENSOR 1[0m
+[0;32mI (80868) MAIN: RAW: 73[0m
+[0;32mI (80868) MAIN: Tensao: 202 mV[0m
+[0;32mI (80868) MAIN: Corrente: 1.38 mA[0m
+[0;32mI (80868) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (80868) MAIN: -------------------------------[0m
+[0;32mI (80878) MAIN: SENSOR 2[0m
+[0;32mI (80878) MAIN: RAW: 0[0m
+[0;32mI (80878) MAIN: Tensao: 142 mV[0m
+[0;32mI (80888) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (80888) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (81888) MAIN: -------------------------------[0m
+[0;32mI (81888) MAIN: SENSOR 1[0m
+[0;32mI (81888) MAIN: RAW: 101[0m
+[0;32mI (81888) MAIN: Tensao: 225 mV[0m
+[0;32mI (81888) MAIN: Corrente: 1.53 mA[0m
+[0;32mI (81888) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (81888) MAIN: -------------------------------[0m
+[0;32mI (81898) MAIN: SENSOR 2[0m
+[0;32mI (81898) MAIN: RAW: 0[0m
+[0;32mI (81898) MAIN: Tensao: 142 mV[0m
+[0;32mI (81908) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (81908) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (82908) MAIN: -------------------------------[0m
+[0;32mI (82908) MAIN: SENSOR 1[0m
+[0;32mI (82908) MAIN: RAW: 118[0m
+[0;32mI (82908) MAIN: Tensao: 239 mV[0m
+[0;32mI (82908) MAIN: Corrente: 1.63 mA[0m
+[0;32mI (82908) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (82908) MAIN: -------------------------------[0m
+[0;32mI (82918) MAIN: SENSOR 2[0m
+[0;32mI (82918) MAIN: RAW: 0[0m
+[0;32mI (82918) MAIN: Tensao: 142 mV[0m
+[0;32mI (82928) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (82928) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (83928) MAIN: -------------------------------[0m
+[0;32mI (83928) MAIN: SENSOR 1[0m
+[0;32mI (83928) MAIN: RAW: 84[0m
+[0;32mI (83928) MAIN: Tensao: 211 mV[0m
+[0;32mI (83928) MAIN: Corrente: 1.44 mA[0m
+[0;32mI (83928) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (83928) MAIN: -------------------------------[0m
+[0;32mI (83938) MAIN: SENSOR 2[0m
+[0;32mI (83938) MAIN: RAW: 0[0m
+[0;32mI (83938) MAIN: Tensao: 142 mV[0m
+[0;32mI (83948) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (83948) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (84948) MAIN: -------------------------------[0m
+[0;32mI (84948) MAIN: SENSOR 1[0m
+[0;32mI (84948) MAIN: RAW: 41[0m
+[0;32mI (84948) MAIN: Tensao: 176 mV[0m
+[0;32mI (84948) MAIN: Corrente: 1.20 mA[0m
+[0;32mI (84948) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (84948) MAIN: -------------------------------[0m
+[0;32mI (84958) MAIN: SENSOR 2[0m
+[0;32mI (84958) MAIN: RAW: 0[0m
+[0;32mI (84958) MAIN: Tensao: 142 mV[0m
+[0;32mI (84968) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (84968) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (85968) MAIN: -------------------------------[0m
+[0;32mI (85968) MAIN: SENSOR 1[0m
+[0;32mI (85968) MAIN: RAW: 101[0m
+[0;32mI (85968) MAIN: Tensao: 225 mV[0m
+[0;32mI (85968) MAIN: Corrente: 1.53 mA[0m
+[0;32mI (85968) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (85968) MAIN: -------------------------------[0m
+[0;32mI (85978) MAIN: SENSOR 2[0m
+[0;32mI (85978) MAIN: RAW: 123[0m
+[0;32mI (85978) MAIN: Tensao: 243 mV[0m
+[0;32mI (85988) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (85988) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (86988) MAIN: -------------------------------[0m
+[0;32mI (86988) MAIN: SENSOR 1[0m
+[0;32mI (86988) MAIN: RAW: 112[0m
+[0;32mI (86988) MAIN: Tensao: 234 mV[0m
+[0;32mI (86988) MAIN: Corrente: 1.60 mA[0m
+[0;32mI (86988) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (86988) MAIN: -------------------------------[0m
+[0;32mI (86998) MAIN: SENSOR 2[0m
+[0;32mI (86998) MAIN: RAW: 19[0m
+[0;32mI (86998) MAIN: Tensao: 158 mV[0m
+[0;32mI (87008) MAIN: Corrente: 1.08 mA[0m
+[0;32mI (87008) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (88008) MAIN: -------------------------------[0m
+[0;32mI (88008) MAIN: SENSOR 1[0m
+[0;32mI (88008) MAIN: RAW: 81[0m
+[0;32mI (88008) MAIN: Tensao: 209 mV[0m
+[0;32mI (88008) MAIN: Corrente: 1.43 mA[0m
+[0;32mI (88008) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (88008) MAIN: -------------------------------[0m
+[0;32mI (88018) MAIN: SENSOR 2[0m
+[0;32mI (88018) MAIN: RAW: 0[0m
+[0;32mI (88018) MAIN: Tensao: 142 mV[0m
+[0;32mI (88028) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (88028) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (89028) MAIN: -------------------------------[0m
+[0;32mI (89028) MAIN: SENSOR 1[0m
+[0;32mI (89028) MAIN: RAW: 52[0m
+[0;32mI (89028) MAIN: Tensao: 185 mV[0m
+[0;32mI (89028) MAIN: Corrente: 1.26 mA[0m
+[0;32mI (89028) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (89028) MAIN: -------------------------------[0m
+[0;32mI (89038) MAIN: SENSOR 2[0m
+[0;32mI (89038) MAIN: RAW: 0[0m
+[0;32mI (89038) MAIN: Tensao: 142 mV[0m
+[0;32mI (89048) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (89048) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (90048) MAIN: -------------------------------[0m
+[0;32mI (90048) MAIN: SENSOR 1[0m
+[0;32mI (90048) MAIN: RAW: 40[0m
+[0;32mI (90048) MAIN: Tensao: 175 mV[0m
+[0;32mI (90048) MAIN: Corrente: 1.19 mA[0m
+[0;32mI (90048) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (90048) MAIN: -------------------------------[0m
+[0;32mI (90058) MAIN: SENSOR 2[0m
+[0;32mI (90058) MAIN: RAW: 0[0m
+[0;32mI (90058) MAIN: Tensao: 142 mV[0m
+[0;32mI (90068) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (90068) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (91068) MAIN: -------------------------------[0m
+[0;32mI (91068) MAIN: SENSOR 1[0m
+[0;32mI (91068) MAIN: RAW: 79[0m
+[0;32mI (91068) MAIN: Tensao: 207 mV[0m
+[0;32mI (91068) MAIN: Corrente: 1.41 mA[0m
+[0;32mI (91068) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (91068) MAIN: -------------------------------[0m
+[0;32mI (91078) MAIN: SENSOR 2[0m
+[0;32mI (91078) MAIN: RAW: 3[0m
+[0;32mI (91078) MAIN: Tensao: 144 mV[0m
+[0;32mI (91088) MAIN: Corrente: 0.98 mA[0m
+[0;32mI (91088) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (92088) MAIN: -------------------------------[0m
+[0;32mI (92088) MAIN: SENSOR 1[0m
+[0;32mI (92088) MAIN: RAW: 93[0m
+[0;32mI (92088) MAIN: Tensao: 218 mV[0m
+[0;32mI (92088) MAIN: Corrente: 1.49 mA[0m
+[0;32mI (92088) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (92088) MAIN: -------------------------------[0m
+[0;32mI (92098) MAIN: SENSOR 2[0m
+[0;32mI (92098) MAIN: RAW: 3[0m
+[0;32mI (92098) MAIN: Tensao: 144 mV[0m
+[0;32mI (92108) MAIN: Corrente: 0.98 mA[0m
+[0;32mI (92108) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (93108) MAIN: -------------------------------[0m
+[0;32mI (93108) MAIN: SENSOR 1[0m
+[0;32mI (93108) MAIN: RAW: 97[0m
+[0;32mI (93108) MAIN: Tensao: 222 mV[0m
+[0;32mI (93108) MAIN: Corrente: 1.51 mA[0m
+[0;32mI (93108) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (93108) MAIN: -------------------------------[0m
+[0;32mI (93118) MAIN: SENSOR 2[0m
+[0;32mI (93118) MAIN: RAW: 0[0m
+[0;32mI (93118) MAIN: Tensao: 142 mV[0m
+[0;32mI (93128) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (93128) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (94128) MAIN: -------------------------------[0m
+[0;32mI (94128) MAIN: SENSOR 1[0m
+[0;32mI (94128) MAIN: RAW: 57[0m
+[0;32mI (94128) MAIN: Tensao: 189 mV[0m
+[0;32mI (94128) MAIN: Corrente: 1.29 mA[0m
+[0;32mI (94128) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (94128) MAIN: -------------------------------[0m
+[0;32mI (94138) MAIN: SENSOR 2[0m
+[0;32mI (94138) MAIN: RAW: 0[0m
+[0;32mI (94138) MAIN: Tensao: 142 mV[0m
+[0;32mI (94148) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (94148) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (95148) MAIN: -------------------------------[0m
+[0;32mI (95148) MAIN: SENSOR 1[0m
+[0;32mI (95148) MAIN: RAW: 46[0m
+[0;32mI (95148) MAIN: Tensao: 180 mV[0m
+[0;32mI (95148) MAIN: Corrente: 1.23 mA[0m
+[0;32mI (95148) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (95148) MAIN: -------------------------------[0m
+[0;32mI (95158) MAIN: SENSOR 2[0m
+[0;32mI (95158) MAIN: RAW: 0[0m
+[0;32mI (95158) MAIN: Tensao: 142 mV[0m
+[0;32mI (95168) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (95168) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (96168) MAIN: -------------------------------[0m
+[0;32mI (96168) MAIN: SENSOR 1[0m
+[0;32mI (96168) MAIN: RAW: 69[0m
+[0;32mI (96168) MAIN: Tensao: 199 mV[0m
+[0;32mI (96168) MAIN: Corrente: 1.36 mA[0m
+[0;32mI (96168) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (96168) MAIN: -------------------------------[0m
+[0;32mI (96178) MAIN: SENSOR 2[0m
+[0;32mI (96178) MAIN: RAW: 7[0m
+[0;32mI (96178) MAIN: Tensao: 148 mV[0m
+[0;32mI (96188) MAIN: Corrente: 1.01 mA[0m
+[0;32mI (96188) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (97188) MAIN: -------------------------------[0m
+[0;32mI (97188) MAIN: SENSOR 1[0m
+[0;32mI (97188) MAIN: RAW: 96[0m
+[0;32mI (97188) MAIN: Tensao: 221 mV[0m
+[0;32mI (97188) MAIN: Corrente: 1.51 mA[0m
+[0;32mI (97188) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (97188) MAIN: -------------------------------[0m
+[0;32mI (97198) MAIN: SENSOR 2[0m
+[0;32mI (97198) MAIN: RAW: 0[0m
+[0;32mI (97198) MAIN: Tensao: 142 mV[0m
+[0;32mI (97208) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (97208) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (98208) MAIN: -------------------------------[0m
+[0;32mI (98208) MAIN: SENSOR 1[0m
+[0;32mI (98208) MAIN: RAW: 127[0m
+[0;32mI (98208) MAIN: Tensao: 246 mV[0m
+[0;32mI (98208) MAIN: Corrente: 1.68 mA[0m
+[0;32mI (98208) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (98208) MAIN: -------------------------------[0m
+[0;32mI (98218) MAIN: SENSOR 2[0m
+[0;32mI (98218) MAIN: RAW: 0[0m
+[0;32mI (98218) MAIN: Tensao: 142 mV[0m
+[0;32mI (98228) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (98228) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (99228) MAIN: -------------------------------[0m
+[0;32mI (99228) MAIN: SENSOR 1[0m
+[0;32mI (99228) MAIN: RAW: 77[0m
+[0;32mI (99228) MAIN: Tensao: 205 mV[0m
+[0;32mI (99228) MAIN: Corrente: 1.40 mA[0m
+[0;32mI (99228) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (99228) MAIN: -------------------------------[0m
+[0;32mI (99238) MAIN: SENSOR 2[0m
+[0;32mI (99238) MAIN: RAW: 0[0m
+[0;32mI (99238) MAIN: Tensao: 142 mV[0m
+[0;32mI (99248) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (99248) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (100248) MAIN: -------------------------------[0m
+[0;32mI (100248) MAIN: SENSOR 1[0m
+[0;32mI (100248) MAIN: RAW: 35[0m
+[0;32mI (100248) MAIN: Tensao: 171 mV[0m
+[0;32mI (100248) MAIN: Corrente: 1.17 mA[0m
+[0;32mI (100248) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (100248) MAIN: -------------------------------[0m
+[0;32mI (100258) MAIN: SENSOR 2[0m
+[0;32mI (100258) MAIN: RAW: 0[0m
+[0;32mI (100258) MAIN: Tensao: 142 mV[0m
+[0;32mI (100268) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (100268) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (101268) MAIN: -------------------------------[0m
+[0;32mI (101268) MAIN: SENSOR 1[0m
+[0;32mI (101268) MAIN: RAW: 34[0m
+[0;32mI (101268) MAIN: Tensao: 170 mV[0m
+[0;32mI (101268) MAIN: Corrente: 1.16 mA[0m
+[0;32mI (101268) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (101268) MAIN: -------------------------------[0m
+[0;32mI (101278) MAIN: SENSOR 2[0m
+[0;32mI (101278) MAIN: RAW: 0[0m
+[0;32mI (101278) MAIN: Tensao: 142 mV[0m
+[0;32mI (101288) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (101288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (102288) MAIN: -------------------------------[0m
+[0;32mI (102288) MAIN: SENSOR 1[0m
+[0;32mI (102288) MAIN: RAW: 73[0m
+[0;32mI (102288) MAIN: Tensao: 202 mV[0m
+[0;32mI (102288) MAIN: Corrente: 1.38 mA[0m
+[0;32mI (102288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (102288) MAIN: -------------------------------[0m
+[0;32mI (102298) MAIN: SENSOR 2[0m
+[0;32mI (102298) MAIN: RAW: 0[0m
+[0;32mI (102298) MAIN: Tensao: 142 mV[0m
+[0;32mI (102308) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (102308) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (103308) MAIN: -------------------------------[0m
+[0;32mI (103308) MAIN: SENSOR 1[0m
+[0;32mI (103308) MAIN: RAW: 122[0m
+[0;32mI (103308) MAIN: Tensao: 242 mV[0m
+[0;32mI (103308) MAIN: Corrente: 1.65 mA[0m
+[0;32mI (103308) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (103308) MAIN: -------------------------------[0m
+[0;32mI (103318) MAIN: SENSOR 2[0m
+[0;32mI (103318) MAIN: RAW: 0[0m
+[0;32mI (103318) MAIN: Tensao: 142 mV[0m
+[0;32mI (103328) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (103328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (104328) MAIN: -------------------------------[0m
+[0;32mI (104328) MAIN: SENSOR 1[0m
+[0;32mI (104328) MAIN: RAW: 88[0m
+[0;32mI (104328) MAIN: Tensao: 214 mV[0m
+[0;32mI (104328) MAIN: Corrente: 1.46 mA[0m
+[0;32mI (104328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (104328) MAIN: -------------------------------[0m
+[0;32mI (104338) MAIN: SENSOR 2[0m
+[0;32mI (104338) MAIN: RAW: 0[0m
+[0;32mI (104338) MAIN: Tensao: 142 mV[0m
+[0;32mI (104348) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (104348) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (105348) MAIN: -------------------------------[0m
+[0;32mI (105348) MAIN: SENSOR 1[0m
+[0;32mI (105348) MAIN: RAW: 48[0m
+[0;32mI (105348) MAIN: Tensao: 181 mV[0m
+[0;32mI (105348) MAIN: Corrente: 1.23 mA[0m
+[0;32mI (105348) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (105348) MAIN: -------------------------------[0m
+[0;32mI (105358) MAIN: SENSOR 2[0m
+[0;32mI (105358) MAIN: RAW: 0[0m
+[0;32mI (105358) MAIN: Tensao: 142 mV[0m
+[0;32mI (105368) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (105368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (106368) MAIN: -------------------------------[0m
+[0;32mI (106368) MAIN: SENSOR 1[0m
+[0;32mI (106368) MAIN: RAW: 31[0m
+[0;32mI (106368) MAIN: Tensao: 167 mV[0m
+[0;32mI (106368) MAIN: Corrente: 1.14 mA[0m
+[0;32mI (106368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (106368) MAIN: -------------------------------[0m
+[0;32mI (106378) MAIN: SENSOR 2[0m
+[0;32mI (106378) MAIN: RAW: 0[0m
+[0;32mI (106378) MAIN: Tensao: 142 mV[0m
+[0;32mI (106388) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (106388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (107388) MAIN: -------------------------------[0m
+[0;32mI (107388) MAIN: SENSOR 1[0m
+[0;32mI (107388) MAIN: RAW: 71[0m
+[0;32mI (107388) MAIN: Tensao: 200 mV[0m
+[0;32mI (107388) MAIN: Corrente: 1.36 mA[0m
+[0;32mI (107388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (107388) MAIN: -------------------------------[0m
+[0;32mI (107398) MAIN: SENSOR 2[0m
+[0;32mI (107398) MAIN: RAW: 0[0m
+[0;32mI (107398) MAIN: Tensao: 142 mV[0m
+[0;32mI (107408) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (107408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (108408) MAIN: -------------------------------[0m
+[0;32mI (108408) MAIN: SENSOR 1[0m
+[0;32mI (108408) MAIN: RAW: 129[0m
+[0;32mI (108408) MAIN: Tensao: 248 mV[0m
+[0;32mI (108408) MAIN: Corrente: 1.69 mA[0m
+[0;32mI (108408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (108408) MAIN: -------------------------------[0m
+[0;32mI (108418) MAIN: SENSOR 2[0m
+[0;32mI (108418) MAIN: RAW: 0[0m
+[0;32mI (108418) MAIN: Tensao: 142 mV[0m
+[0;32mI (108428) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (108428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (109428) MAIN: -------------------------------[0m
+[0;32mI (109428) MAIN: SENSOR 1[0m
+[0;32mI (109428) MAIN: RAW: 111[0m
+[0;32mI (109428) MAIN: Tensao: 233 mV[0m
+[0;32mI (109428) MAIN: Corrente: 1.59 mA[0m
+[0;32mI (109428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (109428) MAIN: -------------------------------[0m
+[0;32mI (109438) MAIN: SENSOR 2[0m
+[0;32mI (109438) MAIN: RAW: 0[0m
+[0;32mI (109438) MAIN: Tensao: 142 mV[0m
+[0;32mI (109448) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (109448) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (110448) MAIN: -------------------------------[0m
+[0;32mI (110448) MAIN: SENSOR 1[0m
+[0;32mI (110448) MAIN: RAW: 55[0m
+[0;32mI (110448) MAIN: Tensao: 187 mV[0m
+[0;32mI (110448) MAIN: Corrente: 1.27 mA[0m
+[0;32mI (110448) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (110448) MAIN: -------------------------------[0m
+[0;32mI (110458) MAIN: SENSOR 2[0m
+[0;32mI (110458) MAIN: RAW: 0[0m
+[0;32mI (110458) MAIN: Tensao: 142 mV[0m
+[0;32mI (110468) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (110468) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (111468) MAIN: -------------------------------[0m
+[0;32mI (111468) MAIN: SENSOR 1[0m
+[0;32mI (111468) MAIN: RAW: 32[0m
+[0;32mI (111468) MAIN: Tensao: 168 mV[0m
+[0;32mI (111468) MAIN: Corrente: 1.15 mA[0m
+[0;32mI (111468) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (111468) MAIN: -------------------------------[0m
+[0;32mI (111478) MAIN: SENSOR 2[0m
+[0;32mI (111478) MAIN: RAW: 0[0m
+[0;32mI (111478) MAIN: Tensao: 142 mV[0m
+[0;32mI (111488) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (111488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (112488) MAIN: -------------------------------[0m
+[0;32mI (112488) MAIN: SENSOR 1[0m
+[0;32mI (112488) MAIN: RAW: 55[0m
+[0;32mI (112488) MAIN: Tensao: 187 mV[0m
+[0;32mI (112488) MAIN: Corrente: 1.27 mA[0m
+[0;32mI (112488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (112488) MAIN: -------------------------------[0m
+[0;32mI (112498) MAIN: SENSOR 2[0m
+[0;32mI (112498) MAIN: RAW: 0[0m
+[0;32mI (112498) MAIN: Tensao: 142 mV[0m
+[0;32mI (112508) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (112508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (113508) MAIN: -------------------------------[0m
+[0;32mI (113508) MAIN: SENSOR 1[0m
+[0;32mI (113508) MAIN: RAW: 105[0m
+[0;32mI (113508) MAIN: Tensao: 228 mV[0m
+[0;32mI (113508) MAIN: Corrente: 1.55 mA[0m
+[0;32mI (113508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (113508) MAIN: -------------------------------[0m
+[0;32mI (113518) MAIN: SENSOR 2[0m
+[0;32mI (113518) MAIN: RAW: 0[0m
+[0;32mI (113518) MAIN: Tensao: 142 mV[0m
+[0;32mI (113528) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (113528) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (114528) MAIN: -------------------------------[0m
+[0;32mI (114528) MAIN: SENSOR 1[0m
+[0;32mI (114528) MAIN: RAW: 133[0m
+[0;32mI (114528) MAIN: Tensao: 251 mV[0m
+[0;32mI (114528) MAIN: Corrente: 1.71 mA[0m
+[0;32mI (114528) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (114528) MAIN: -------------------------------[0m
+[0;32mI (114538) MAIN: SENSOR 2[0m
+[0;32mI (114538) MAIN: RAW: 0[0m
+[0;32mI (114538) MAIN: Tensao: 142 mV[0m
+[0;32mI (114548) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (114548) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (115548) MAIN: -------------------------------[0m
+[0;32mI (115548) MAIN: SENSOR 1[0m
+[0;32mI (115548) MAIN: RAW: 55[0m
+[0;32mI (115548) MAIN: Tensao: 187 mV[0m
+[0;32mI (115548) MAIN: Corrente: 1.27 mA[0m
+[0;32mI (115548) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (115548) MAIN: -------------------------------[0m
+[0;32mI (115558) MAIN: SENSOR 2[0m
+[0;32mI (115558) MAIN: RAW: 0[0m
+[0;32mI (115558) MAIN: Tensao: 142 mV[0m
+[0;32mI (115568) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (115568) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (116568) MAIN: -------------------------------[0m
+[0;32mI (116568) MAIN: SENSOR 1[0m
+[0;32mI (116568) MAIN: RAW: 24[0m
+[0;32mI (116568) MAIN: Tensao: 162 mV[0m
+[0;32mI (116568) MAIN: Corrente: 1.10 mA[0m
+[0;32mI (116568) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (116568) MAIN: -------------------------------[0m
+[0;32mI (116578) MAIN: SENSOR 2[0m
+[0;32mI (116578) MAIN: RAW: 0[0m
+[0;32mI (116578) MAIN: Tensao: 142 mV[0m
+[0;32mI (116588) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (116588) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (117588) MAIN: -------------------------------[0m
+[0;32mI (117588) MAIN: SENSOR 1[0m
+[0;32mI (117588) MAIN: RAW: 46[0m
+[0;32mI (117588) MAIN: Tensao: 180 mV[0m
+[0;32mI (117588) MAIN: Corrente: 1.23 mA[0m
+[0;32mI (117588) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (117588) MAIN: -------------------------------[0m
+[0;32mI (117598) MAIN: SENSOR 2[0m
+[0;32mI (117598) MAIN: RAW: 0[0m
+[0;32mI (117598) MAIN: Tensao: 142 mV[0m
+[0;32mI (117608) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (117608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (118608) MAIN: -------------------------------[0m
+[0;32mI (118608) MAIN: SENSOR 1[0m
+[0;32mI (118608) MAIN: RAW: 83[0m
+[0;32mI (118608) MAIN: Tensao: 210 mV[0m
+[0;32mI (118608) MAIN: Corrente: 1.43 mA[0m
+[0;32mI (118608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (118608) MAIN: -------------------------------[0m
+[0;32mI (118618) MAIN: SENSOR 2[0m
+[0;32mI (118618) MAIN: RAW: 0[0m
+[0;32mI (118618) MAIN: Tensao: 142 mV[0m
+[0;32mI (118628) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (118628) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (119628) MAIN: -------------------------------[0m
+[0;32mI (119628) MAIN: SENSOR 1[0m
+[0;32mI (119628) MAIN: RAW: 121[0m
+[0;32mI (119628) MAIN: Tensao: 241 mV[0m
+[0;32mI (119628) MAIN: Corrente: 1.64 mA[0m
+[0;32mI (119628) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (119628) MAIN: -------------------------------[0m
+[0;32mI (119638) MAIN: SENSOR 2[0m
+[0;32mI (119638) MAIN: RAW: 0[0m
+[0;32mI (119638) MAIN: Tensao: 142 mV[0m
+[0;32mI (119648) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (119648) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (120648) MAIN: -------------------------------[0m
+[0;32mI (120648) MAIN: SENSOR 1[0m
+[0;32mI (120648) MAIN: RAW: 69[0m
+[0;32mI (120648) MAIN: Tensao: 199 mV[0m
+[0;32mI (120648) MAIN: Corrente: 1.36 mA[0m
+[0;32mI (120648) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (120648) MAIN: -------------------------------[0m
+[0;32mI (120658) MAIN: SENSOR 2[0m
+[0;32mI (120658) MAIN: RAW: 0[0m
+[0;32mI (120658) MAIN: Tensao: 142 mV[0m
+[0;32mI (120668) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (120668) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (121668) MAIN: -------------------------------[0m
+[0;32mI (121668) MAIN: SENSOR 1[0m
+[0;32mI (121668) MAIN: RAW: 23[0m
+[0;32mI (121668) MAIN: Tensao: 161 mV[0m
+[0;32mI (121668) MAIN: Corrente: 1.10 mA[0m
+[0;32mI (121668) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (121668) MAIN: -------------------------------[0m
+[0;32mI (121678) MAIN: SENSOR 2[0m
+[0;32mI (121678) MAIN: RAW: 0[0m
+[0;32mI (121678) MAIN: Tensao: 142 mV[0m
+[0;32mI (121688) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (121688) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (122688) MAIN: -------------------------------[0m
+[0;32mI (122688) MAIN: SENSOR 1[0m
+[0;32mI (122688) MAIN: RAW: 30[0m
+[0;32mI (122688) MAIN: Tensao: 167 mV[0m
+[0;32mI (122688) MAIN: Corrente: 1.14 mA[0m
+[0;32mI (122688) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (122688) MAIN: -------------------------------[0m
+[0;32mI (122698) MAIN: SENSOR 2[0m
+[0;32mI (122698) MAIN: RAW: 0[0m
+[0;32mI (122698) MAIN: Tensao: 142 mV[0m
+[0;32mI (122708) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (122708) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (123708) MAIN: -------------------------------[0m
+[0;32mI (123708) MAIN: SENSOR 1[0m
+[0;32mI (123708) MAIN: RAW: 67[0m
+[0;32mI (123708) MAIN: Tensao: 197 mV[0m
+[0;32mI (123708) MAIN: Corrente: 1.34 mA[0m
+[0;32mI (123708) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (123708) MAIN: -------------------------------[0m
+[0;32mI (123718) MAIN: SENSOR 2[0m
+[0;32mI (123718) MAIN: RAW: 0[0m
+[0;32mI (123718) MAIN: Tensao: 142 mV[0m
+[0;32mI (123728) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (123728) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (124728) MAIN: -------------------------------[0m
+[0;32mI (124728) MAIN: SENSOR 1[0m
+[0;32mI (124728) MAIN: RAW: 132[0m
+[0;32mI (124728) MAIN: Tensao: 250 mV[0m
+[0;32mI (124728) MAIN: Corrente: 1.70 mA[0m
+[0;32mI (124728) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (124728) MAIN: -------------------------------[0m
+[0;32mI (124738) MAIN: SENSOR 2[0m
+[0;32mI (124738) MAIN: RAW: 0[0m
+[0;32mI (124738) MAIN: Tensao: 142 mV[0m
+[0;32mI (124748) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (124748) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (125748) MAIN: -------------------------------[0m
+[0;32mI (125748) MAIN: SENSOR 1[0m
+[0;32mI (125748) MAIN: RAW: 80[0m
+[0;32mI (125748) MAIN: Tensao: 208 mV[0m
+[0;32mI (125748) MAIN: Corrente: 1.42 mA[0m
+[0;32mI (125748) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (125748) MAIN: -------------------------------[0m
+[0;32mI (125758) MAIN: SENSOR 2[0m
+[0;32mI (125758) MAIN: RAW: 0[0m
+[0;32mI (125758) MAIN: Tensao: 142 mV[0m
+[0;32mI (125768) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (125768) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (126768) MAIN: -------------------------------[0m
+[0;32mI (126768) MAIN: SENSOR 1[0m
+[0;32mI (126768) MAIN: RAW: 35[0m
+[0;32mI (126768) MAIN: Tensao: 171 mV[0m
+[0;32mI (126768) MAIN: Corrente: 1.17 mA[0m
+[0;32mI (126768) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (126768) MAIN: -------------------------------[0m
+[0;32mI (126778) MAIN: SENSOR 2[0m
+[0;32mI (126778) MAIN: RAW: 0[0m
+[0;32mI (126778) MAIN: Tensao: 142 mV[0m
+[0;32mI (126788) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (126788) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (127788) MAIN: -------------------------------[0m
+[0;32mI (127788) MAIN: SENSOR 1[0m
+[0;32mI (127788) MAIN: RAW: 27[0m
+[0;32mI (127788) MAIN: Tensao: 164 mV[0m
+[0;32mI (127788) MAIN: Corrente: 1.12 mA[0m
+[0;32mI (127788) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (127788) MAIN: -------------------------------[0m
+[0;32mI (127798) MAIN: SENSOR 2[0m
+[0;32mI (127798) MAIN: RAW: 0[0m
+[0;32mI (127798) MAIN: Tensao: 142 mV[0m
+[0;32mI (127808) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (127808) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (128808) MAIN: -------------------------------[0m
+[0;32mI (128808) MAIN: SENSOR 1[0m
+[0;32mI (128808) MAIN: RAW: 62[0m
+[0;32mI (128808) MAIN: Tensao: 193 mV[0m
+[0;32mI (128808) MAIN: Corrente: 1.32 mA[0m
+[0;32mI (128808) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (128808) MAIN: -------------------------------[0m
+[0;32mI (128818) MAIN: SENSOR 2[0m
+[0;32mI (128818) MAIN: RAW: 0[0m
+[0;32mI (128818) MAIN: Tensao: 142 mV[0m
+[0;32mI (128828) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (128828) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (129828) MAIN: -------------------------------[0m
+[0;32mI (129828) MAIN: SENSOR 1[0m
+[0;32mI (129828) MAIN: RAW: 123[0m
+[0;32mI (129828) MAIN: Tensao: 243 mV[0m
+[0;32mI (129828) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (129828) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (129828) MAIN: -------------------------------[0m
+[0;32mI (129838) MAIN: SENSOR 2[0m
+[0;32mI (129838) MAIN: RAW: 0[0m
+[0;32mI (129838) MAIN: Tensao: 142 mV[0m
+[0;32mI (129848) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (129848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (130848) MAIN: -------------------------------[0m
+[0;32mI (130848) MAIN: SENSOR 1[0m
+[0;32mI (130848) MAIN: RAW: 90[0m
+[0;32mI (130848) MAIN: Tensao: 216 mV[0m
+[0;32mI (130848) MAIN: Corrente: 1.47 mA[0m
+[0;32mI (130848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (130848) MAIN: -------------------------------[0m
+[0;32mI (130858) MAIN: SENSOR 2[0m
+[0;32mI (130858) MAIN: RAW: 0[0m
+[0;32mI (130858) MAIN: Tensao: 142 mV[0m
+[0;32mI (130868) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (130868) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (131868) MAIN: -------------------------------[0m
+[0;32mI (131868) MAIN: SENSOR 1[0m
+[0;32mI (131868) MAIN: RAW: 44[0m
+[0;32mI (131868) MAIN: Tensao: 178 mV[0m
+[0;32mI (131868) MAIN: Corrente: 1.21 mA[0m
+[0;32mI (131868) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (131868) MAIN: -------------------------------[0m
+[0;32mI (131878) MAIN: SENSOR 2[0m
+[0;32mI (131878) MAIN: RAW: 0[0m
+[0;32mI (131878) MAIN: Tensao: 142 mV[0m
+[0;32mI (131888) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (131888) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (132888) MAIN: -------------------------------[0m
+[0;32mI (132888) MAIN: SENSOR 1[0m
+[0;32mI (132888) MAIN: RAW: 27[0m
+[0;32mI (132888) MAIN: Tensao: 164 mV[0m
+[0;32mI (132888) MAIN: Corrente: 1.12 mA[0m
+[0;32mI (132888) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (132888) MAIN: -------------------------------[0m
+[0;32mI (132898) MAIN: SENSOR 2[0m
+[0;32mI (132898) MAIN: RAW: 0[0m
+[0;32mI (132898) MAIN: Tensao: 142 mV[0m
+[0;32mI (132908) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (132908) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (133908) MAIN: -------------------------------[0m
+[0;32mI (133908) MAIN: SENSOR 1[0m
+[0;32mI (133908) MAIN: RAW: 73[0m
+[0;32mI (133908) MAIN: Tensao: 202 mV[0m
+[0;32mI (133908) MAIN: Corrente: 1.38 mA[0m
+[0;32mI (133908) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (133908) MAIN: -------------------------------[0m
+[0;32mI (133918) MAIN: SENSOR 2[0m
+[0;32mI (133918) MAIN: RAW: 0[0m
+[0;32mI (133918) MAIN: Tensao: 142 mV[0m
+[0;32mI (133928) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (133928) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (134928) MAIN: -------------------------------[0m
+[0;32mI (134928) MAIN: SENSOR 1[0m
+[0;32mI (134928) MAIN: RAW: 124[0m
+[0;32mI (134928) MAIN: Tensao: 244 mV[0m
+[0;32mI (134928) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (134928) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (134928) MAIN: -------------------------------[0m
+[0;32mI (134938) MAIN: SENSOR 2[0m
+[0;32mI (134938) MAIN: RAW: 1[0m
+[0;32mI (134938) MAIN: Tensao: 143 mV[0m
+[0;32mI (134948) MAIN: Corrente: 0.98 mA[0m
+[0;32mI (134948) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (135948) MAIN: -------------------------------[0m
+[0;32mI (135948) MAIN: SENSOR 1[0m
+[0;32mI (135948) MAIN: RAW: 96[0m
+[0;32mI (135948) MAIN: Tensao: 221 mV[0m
+[0;32mI (135948) MAIN: Corrente: 1.51 mA[0m
+[0;32mI (135948) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (135948) MAIN: -------------------------------[0m
+[0;32mI (135958) MAIN: SENSOR 2[0m
+[0;32mI (135958) MAIN: RAW: 0[0m
+[0;32mI (135958) MAIN: Tensao: 142 mV[0m
+[0;32mI (135968) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (135968) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (136968) MAIN: -------------------------------[0m
+[0;32mI (136968) MAIN: SENSOR 1[0m
+[0;32mI (136968) MAIN: RAW: 64[0m
+[0;32mI (136968) MAIN: Tensao: 195 mV[0m
+[0;32mI (136968) MAIN: Corrente: 1.33 mA[0m
+[0;32mI (136968) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (136968) MAIN: -------------------------------[0m
+[0;32mI (136978) MAIN: SENSOR 2[0m
+[0;32mI (136978) MAIN: RAW: 0[0m
+[0;32mI (136978) MAIN: Tensao: 142 mV[0m
+[0;32mI (136988) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (136988) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (137988) MAIN: -------------------------------[0m
+[0;32mI (137988) MAIN: SENSOR 1[0m
+[0;32mI (137988) MAIN: RAW: 28[0m
+[0;32mI (137988) MAIN: Tensao: 165 mV[0m
+[0;32mI (137988) MAIN: Corrente: 1.13 mA[0m
+[0;32mI (137988) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (137988) MAIN: -------------------------------[0m
+[0;32mI (137998) MAIN: SENSOR 2[0m
+[0;32mI (137998) MAIN: RAW: 0[0m
+[0;32mI (137998) MAIN: Tensao: 142 mV[0m
+[0;32mI (138008) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (138008) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (139008) MAIN: -------------------------------[0m
+[0;32mI (139008) MAIN: SENSOR 1[0m
+[0;32mI (139008) MAIN: RAW: 53[0m
+[0;32mI (139008) MAIN: Tensao: 186 mV[0m
+[0;32mI (139008) MAIN: Corrente: 1.27 mA[0m
+[0;32mI (139008) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (139008) MAIN: -------------------------------[0m
+[0;32mI (139018) MAIN: SENSOR 2[0m
+[0;32mI (139018) MAIN: RAW: 0[0m
+[0;32mI (139018) MAIN: Tensao: 142 mV[0m
+[0;32mI (139028) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (139028) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (140028) MAIN: -------------------------------[0m
+[0;32mI (140028) MAIN: SENSOR 1[0m
+[0;32mI (140028) MAIN: RAW: 113[0m
+[0;32mI (140028) MAIN: Tensao: 235 mV[0m
+[0;32mI (140028) MAIN: Corrente: 1.60 mA[0m
+[0;32mI (140028) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (140028) MAIN: -------------------------------[0m
+[0;32mI (140038) MAIN: SENSOR 2[0m
+[0;32mI (140038) MAIN: RAW: 3[0m
+[0;32mI (140038) MAIN: Tensao: 144 mV[0m
+[0;32mI (140048) MAIN: Corrente: 0.98 mA[0m
+[0;32mI (140048) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (141048) MAIN: -------------------------------[0m
+[0;32mI (141048) MAIN: SENSOR 1[0m
+[0;32mI (141048) MAIN: RAW: 124[0m
+[0;32mI (141048) MAIN: Tensao: 244 mV[0m
+[0;32mI (141048) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (141048) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (141048) MAIN: -------------------------------[0m
+[0;32mI (141058) MAIN: SENSOR 2[0m
+[0;32mI (141058) MAIN: RAW: 0[0m
+[0;32mI (141058) MAIN: Tensao: 142 mV[0m
+[0;32mI (141068) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (141068) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (142068) MAIN: -------------------------------[0m
+[0;32mI (142068) MAIN: SENSOR 1[0m
+[0;32mI (142068) MAIN: RAW: 58[0m
+[0;32mI (142068) MAIN: Tensao: 190 mV[0m
+[0;32mI (142068) MAIN: Corrente: 1.30 mA[0m
+[0;32mI (142068) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (142068) MAIN: -------------------------------[0m
+[0;32mI (142078) MAIN: SENSOR 2[0m
+[0;32mI (142078) MAIN: RAW: 0[0m
+[0;32mI (142078) MAIN: Tensao: 142 mV[0m
+[0;32mI (142088) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (142088) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (143088) MAIN: -------------------------------[0m
+[0;32mI (143088) MAIN: SENSOR 1[0m
+[0;32mI (143088) MAIN: RAW: 16[0m
+[0;32mI (143088) MAIN: Tensao: 155 mV[0m
+[0;32mI (143088) MAIN: Corrente: 1.06 mA[0m
+[0;32mI (143088) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (143088) MAIN: -------------------------------[0m
+[0;32mI (143098) MAIN: SENSOR 2[0m
+[0;32mI (143098) MAIN: RAW: 0[0m
+[0;32mI (143098) MAIN: Tensao: 142 mV[0m
+[0;32mI (143108) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (143108) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (144108) MAIN: -------------------------------[0m
+[0;32mI (144108) MAIN: SENSOR 1[0m
+[0;32mI (144108) MAIN: RAW: 35[0m
+[0;32mI (144108) MAIN: Tensao: 171 mV[0m
+[0;32mI (144108) MAIN: Corrente: 1.17 mA[0m
+[0;32mI (144108) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (144108) MAIN: -------------------------------[0m
+[0;32mI (144118) MAIN: SENSOR 2[0m
+[0;32mI (144118) MAIN: RAW: 0[0m
+[0;32mI (144118) MAIN: Tensao: 142 mV[0m
+[0;32mI (144128) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (144128) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (145128) MAIN: -------------------------------[0m
+[0;32mI (145128) MAIN: SENSOR 1[0m
+[0;32mI (145128) MAIN: RAW: 88[0m
+[0;32mI (145128) MAIN: Tensao: 214 mV[0m
+[0;32mI (145128) MAIN: Corrente: 1.46 mA[0m
+[0;32mI (145128) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (145128) MAIN: -------------------------------[0m
+[0;32mI (145138) MAIN: SENSOR 2[0m
+[0;32mI (145138) MAIN: RAW: 11[0m
+[0;32mI (145138) MAIN: Tensao: 151 mV[0m
+[0;32mI (145148) MAIN: Corrente: 1.03 mA[0m
+[0;32mI (145148) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (146148) MAIN: -------------------------------[0m
+[0;32mI (146148) MAIN: SENSOR 1[0m
+[0;32mI (146148) MAIN: RAW: 131[0m
+[0;32mI (146148) MAIN: Tensao: 250 mV[0m
+[0;32mI (146148) MAIN: Corrente: 1.70 mA[0m
+[0;32mI (146148) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (146148) MAIN: -------------------------------[0m
+[0;32mI (146158) MAIN: SENSOR 2[0m
+[0;32mI (146158) MAIN: RAW: 0[0m
+[0;32mI (146158) MAIN: Tensao: 142 mV[0m
+[0;32mI (146168) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (146168) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (147168) MAIN: -------------------------------[0m
+[0;32mI (147168) MAIN: SENSOR 1[0m
+[0;32mI (147168) MAIN: RAW: 63[0m
+[0;32mI (147168) MAIN: Tensao: 194 mV[0m
+[0;32mI (147168) MAIN: Corrente: 1.32 mA[0m
+[0;32mI (147168) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (147168) MAIN: -------------------------------[0m
+[0;32mI (147178) MAIN: SENSOR 2[0m
+[0;32mI (147178) MAIN: RAW: 0[0m
+[0;32mI (147178) MAIN: Tensao: 142 mV[0m
+[0;32mI (147188) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (147188) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (148188) MAIN: -------------------------------[0m
+[0;32mI (148188) MAIN: SENSOR 1[0m
+[0;32mI (148188) MAIN: RAW: 16[0m
+[0;32mI (148188) MAIN: Tensao: 155 mV[0m
+[0;32mI (148188) MAIN: Corrente: 1.06 mA[0m
+[0;32mI (148188) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (148188) MAIN: -------------------------------[0m
+[0;32mI (148198) MAIN: SENSOR 2[0m
+[0;32mI (148198) MAIN: RAW: 0[0m
+[0;32mI (148198) MAIN: Tensao: 142 mV[0m
+[0;32mI (148208) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (148208) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (149208) MAIN: -------------------------------[0m
+[0;32mI (149208) MAIN: SENSOR 1[0m
+[0;32mI (149208) MAIN: RAW: 24[0m
+[0;32mI (149208) MAIN: Tensao: 162 mV[0m
+[0;32mI (149208) MAIN: Corrente: 1.10 mA[0m
+[0;32mI (149208) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (149208) MAIN: -------------------------------[0m
+[0;32mI (149218) MAIN: SENSOR 2[0m
+[0;32mI (149218) MAIN: RAW: 0[0m
+[0;32mI (149218) MAIN: Tensao: 142 mV[0m
+[0;32mI (149228) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (149228) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (150228) MAIN: -------------------------------[0m
+[0;32mI (150228) MAIN: SENSOR 1[0m
+[0;32mI (150228) MAIN: RAW: 95[0m
+[0;32mI (150228) MAIN: Tensao: 220 mV[0m
+[0;32mI (150228) MAIN: Corrente: 1.50 mA[0m
+[0;32mI (150228) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (150228) MAIN: -------------------------------[0m
+[0;32mI (150238) MAIN: SENSOR 2[0m
+[0;32mI (150238) MAIN: RAW: 99[0m
+[0;32mI (150238) MAIN: Tensao: 223 mV[0m
+[0;32mI (150248) MAIN: Corrente: 1.52 mA[0m
+[0;32mI (150248) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (151248) MAIN: -------------------------------[0m
+[0;32mI (151248) MAIN: SENSOR 1[0m
+[0;32mI (151248) MAIN: RAW: 142[0m
+[0;32mI (151248) MAIN: Tensao: 259 mV[0m
+[0;32mI (151248) MAIN: Corrente: 1.77 mA[0m
+[0;32mI (151248) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (151248) MAIN: -------------------------------[0m
+[0;32mI (151258) MAIN: SENSOR 2[0m
+[0;32mI (151258) MAIN: RAW: 0[0m
+[0;32mI (151258) MAIN: Tensao: 142 mV[0m
+[0;32mI (151268) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (151268) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (152268) MAIN: -------------------------------[0m
+[0;32mI (152268) MAIN: SENSOR 1[0m
+[0;32mI (152268) MAIN: RAW: 70[0m
+[0;32mI (152268) MAIN: Tensao: 199 mV[0m
+[0;32mI (152268) MAIN: Corrente: 1.36 mA[0m
+[0;32mI (152268) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (152268) MAIN: -------------------------------[0m
+[0;32mI (152278) MAIN: SENSOR 2[0m
+[0;32mI (152278) MAIN: RAW: 0[0m
+[0;32mI (152278) MAIN: Tensao: 142 mV[0m
+[0;32mI (152288) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (152288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (153288) MAIN: -------------------------------[0m
+[0;32mI (153288) MAIN: SENSOR 1[0m
+[0;32mI (153288) MAIN: RAW: 23[0m
+[0;32mI (153288) MAIN: Tensao: 161 mV[0m
+[0;32mI (153288) MAIN: Corrente: 1.10 mA[0m
+[0;32mI (153288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (153288) MAIN: -------------------------------[0m
+[0;32mI (153298) MAIN: SENSOR 2[0m
+[0;32mI (153298) MAIN: RAW: 0[0m
+[0;32mI (153298) MAIN: Tensao: 142 mV[0m
+[0;32mI (153308) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (153308) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (154308) MAIN: -------------------------------[0m
+[0;32mI (154308) MAIN: SENSOR 1[0m
+[0;32mI (154308) MAIN: RAW: 98[0m
+[0;32mI (154308) MAIN: Tensao: 222 mV[0m
+[0;32mI (154308) MAIN: Corrente: 1.51 mA[0m
+[0;32mI (154308) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (154308) MAIN: -------------------------------[0m
+[0;32mI (154318) MAIN: SENSOR 2[0m
+[0;32mI (154318) MAIN: RAW: 446[0m
+[0;32mI (154318) MAIN: Tensao: 508 mV[0m
+[0;32mI (154328) MAIN: Corrente: 3.46 mA[0m
+[0;32mI (154328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (155328) MAIN: -------------------------------[0m
+[0;32mI (155328) MAIN: SENSOR 1[0m
+[0;32mI (155328) MAIN: RAW: 77[0m
+[0;32mI (155328) MAIN: Tensao: 205 mV[0m
+[0;32mI (155328) MAIN: Corrente: 1.40 mA[0m
+[0;32mI (155328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (155328) MAIN: -------------------------------[0m
+[0;32mI (155338) MAIN: SENSOR 2[0m
+[0;32mI (155338) MAIN: RAW: 0[0m
+[0;32mI (155338) MAIN: Tensao: 142 mV[0m
+[0;32mI (155348) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (155348) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (156348) MAIN: -------------------------------[0m
+[0;32mI (156348) MAIN: SENSOR 1[0m
+[0;32mI (156348) MAIN: RAW: 151[0m
+[0;32mI (156348) MAIN: Tensao: 266 mV[0m
+[0;32mI (156348) MAIN: Corrente: 1.81 mA[0m
+[0;32mI (156348) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (156348) MAIN: -------------------------------[0m
+[0;32mI (156358) MAIN: SENSOR 2[0m
+[0;32mI (156358) MAIN: RAW: 0[0m
+[0;32mI (156358) MAIN: Tensao: 142 mV[0m
+[0;32mI (156368) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (156368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (157368) MAIN: -------------------------------[0m
+[0;32mI (157368) MAIN: SENSOR 1[0m
+[0;32mI (157368) MAIN: RAW: 35[0m
+[0;32mI (157368) MAIN: Tensao: 171 mV[0m
+[0;32mI (157368) MAIN: Corrente: 1.17 mA[0m
+[0;32mI (157368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (157368) MAIN: -------------------------------[0m
+[0;32mI (157378) MAIN: SENSOR 2[0m
+[0;32mI (157378) MAIN: RAW: 0[0m
+[0;32mI (157378) MAIN: Tensao: 142 mV[0m
+[0;32mI (157388) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (157388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (158388) MAIN: -------------------------------[0m
+[0;32mI (158388) MAIN: SENSOR 1[0m
+[0;32mI (158388) MAIN: RAW: 27[0m
+[0;32mI (158388) MAIN: Tensao: 164 mV[0m
+[0;32mI (158388) MAIN: Corrente: 1.12 mA[0m
+[0;32mI (158388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (158388) MAIN: -------------------------------[0m
+[0;32mI (158398) MAIN: SENSOR 2[0m
+[0;32mI (158398) MAIN: RAW: 0[0m
+[0;32mI (158398) MAIN: Tensao: 142 mV[0m
+[0;32mI (158408) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (158408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (159408) MAIN: -------------------------------[0m
+[0;32mI (159408) MAIN: SENSOR 1[0m
+[0;32mI (159408) MAIN: RAW: 47[0m
+[0;32mI (159408) MAIN: Tensao: 181 mV[0m
+[0;32mI (159408) MAIN: Corrente: 1.23 mA[0m
+[0;32mI (159408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (159408) MAIN: -------------------------------[0m
+[0;32mI (159418) MAIN: SENSOR 2[0m
+[0;32mI (159418) MAIN: RAW: 29[0m
+[0;32mI (159418) MAIN: Tensao: 166 mV[0m
+[0;32mI (159428) MAIN: Corrente: 1.13 mA[0m
+[0;32mI (159428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (160428) MAIN: -------------------------------[0m
+[0;32mI (160428) MAIN: SENSOR 1[0m
+[0;32mI (160428) MAIN: RAW: 106[0m
+[0;32mI (160428) MAIN: Tensao: 229 mV[0m
+[0;32mI (160428) MAIN: Corrente: 1.56 mA[0m
+[0;32mI (160428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (160428) MAIN: -------------------------------[0m
+[0;32mI (160438) MAIN: SENSOR 2[0m
+[0;32mI (160438) MAIN: RAW: 38[0m
+[0;32mI (160438) MAIN: Tensao: 173 mV[0m
+[0;32mI (160448) MAIN: Corrente: 1.18 mA[0m
+[0;32mI (160448) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (161448) MAIN: -------------------------------[0m
+[0;32mI (161448) MAIN: SENSOR 1[0m
+[0;32mI (161448) MAIN: RAW: 69[0m
+[0;32mI (161448) MAIN: Tensao: 199 mV[0m
+[0;32mI (161448) MAIN: Corrente: 1.36 mA[0m
+[0;32mI (161448) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (161448) MAIN: -------------------------------[0m
+[0;32mI (161458) MAIN: SENSOR 2[0m
+[0;32mI (161458) MAIN: RAW: 0[0m
+[0;32mI (161458) MAIN: Tensao: 142 mV[0m
+[0;32mI (161468) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (161468) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (162468) MAIN: -------------------------------[0m
+[0;32mI (162468) MAIN: SENSOR 1[0m
+[0;32mI (162468) MAIN: RAW: 33[0m
+[0;32mI (162468) MAIN: Tensao: 169 mV[0m
+[0;32mI (162468) MAIN: Corrente: 1.15 mA[0m
+[0;32mI (162468) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (162468) MAIN: -------------------------------[0m
+[0;32mI (162478) MAIN: SENSOR 2[0m
+[0;32mI (162478) MAIN: RAW: 0[0m
+[0;32mI (162478) MAIN: Tensao: 142 mV[0m
+[0;32mI (162488) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (162488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (163488) MAIN: -------------------------------[0m
+[0;32mI (163488) MAIN: SENSOR 1[0m
+[0;32mI (163488) MAIN: RAW: 32[0m
+[0;32mI (163488) MAIN: Tensao: 168 mV[0m
+[0;32mI (163488) MAIN: Corrente: 1.15 mA[0m
+[0;32mI (163488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (163488) MAIN: -------------------------------[0m
+[0;32mI (163498) MAIN: SENSOR 2[0m
+[0;32mI (163498) MAIN: RAW: 0[0m
+[0;32mI (163498) MAIN: Tensao: 142 mV[0m
+[0;32mI (163508) MAIN: Corrente: 0.97 mA[0m
+[0;32mI (163508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (164508) MAIN: -------------------------------[0m
+[0;32mI (164508) MAIN: SENSOR 1[0m
+[0;32mI (164508) MAIN: RAW: 34[0m
+[0;32mI (164508) MAIN: Tensao: 170 mV[0m
+[0;32mI (164508) MAIN: Corrente: 1.16 mA[0m
+[0;32mI (164508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (164508) MAIN: -------------------------------[0m
+[0;32mI (164518) MAIN: SENSOR 2[0m
+[0;32mI (164518) MAIN: RAW: 45[0m
+[0;32mI (164518) MAIN: Tensao: 179 mV[0m
+[0;32mI (164528) MAIN: Corrente: 1.22 mA[0m
+[0;32mI (164528) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (165528) MAIN: -------------------------------[0m
+[0;32mI (165528) MAIN: SENSOR 1[0m
+[0;32mI (165528) MAIN: RAW: 4080[0m
+[0;32mI (165528) MAIN: Tensao: 3143 mV[0m
+[0;32mI (165528) MAIN: Corrente: 21.43 mA[0m
+[0;32mI (165528) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (165538) MAIN: -------------------------------[0m
+[0;32mI (165538) MAIN: SENSOR 2[0m
+[0;32mI (165538) MAIN: RAW: 2577[0m
+[0;32mI (165538) MAIN: Tensao: 2258 mV[0m
+[0;32mI (165548) MAIN: Corrente: 15.40 mA[0m
+[0;32mI (165548) MAIN: Porcentagem: 71.2 %[0m
+[0;32mI (166548) MAIN: -------------------------------[0m
+[0;32mI (166548) MAIN: SENSOR 1[0m
+[0;32mI (166548) MAIN: RAW: 1660[0m
+[0;32mI (166548) MAIN: Tensao: 1505 mV[0m
+[0;32mI (166548) MAIN: Corrente: 10.26 mA[0m
+[0;32mI (166548) MAIN: Porcentagem: 39.1 %[0m
+[0;32mI (166558) MAIN: -------------------------------[0m
+[0;32mI (166558) MAIN: SENSOR 2[0m
+[0;32mI (166558) MAIN: RAW: 3051[0m
+[0;32mI (166558) MAIN: Tensao: 2618 mV[0m
+[0;32mI (166568) MAIN: Corrente: 17.85 mA[0m
+[0;32mI (166568) MAIN: Porcentagem: 86.6 %[0m
+[0;32mI (167568) MAIN: -------------------------------[0m
+[0;32mI (167568) MAIN: SENSOR 1[0m
+[0;32mI (167568) MAIN: RAW: 3659[0m
+[0;32mI (167568) MAIN: Tensao: 2958 mV[0m
+[0;32mI (167568) MAIN: Corrente: 20.17 mA[0m
+[0;32mI (167568) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (167578) MAIN: -------------------------------[0m
+[0;32mI (167578) MAIN: SENSOR 2[0m
+[0;32mI (167578) MAIN: RAW: 983[0m
+[0;32mI (167578) MAIN: Tensao: 949 mV[0m
+[0;32mI (167588) MAIN: Corrente: 6.47 mA[0m
+[0;32mI (167588) MAIN: Porcentagem: 15.4 %[0m
+[0;32mI (168588) MAIN: -------------------------------[0m
+[0;32mI (168588) MAIN: SENSOR 1[0m
+[0;32mI (168588) MAIN: RAW: 132[0m
+[0;32mI (168588) MAIN: Tensao: 250 mV[0m
+[0;32mI (168588) MAIN: Corrente: 1.70 mA[0m
+[0;32mI (168588) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (168588) MAIN: -------------------------------[0m
+[0;32mI (168598) MAIN: SENSOR 2[0m
+[0;32mI (168598) MAIN: RAW: 1228[0m
+[0;32mI (168598) MAIN: Tensao: 1150 mV[0m
+[0;32mI (168608) MAIN: Corrente: 7.84 mA[0m
+[0;32mI (168608) MAIN: Porcentagem: 24.0 %[0m
+[0;32mI (169608) MAIN: -------------------------------[0m
+[0;32mI (169608) MAIN: SENSOR 1[0m
+[0;32mI (169608) MAIN: RAW: 41[0m
+[0;32mI (169608) MAIN: Tensao: 176 mV[0m
+[0;32mI (169608) MAIN: Corrente: 1.20 mA[0m
+[0;32mI (169608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (169608) MAIN: -------------------------------[0m
+[0;32mI (169618) MAIN: SENSOR 2[0m
+[0;32mI (169618) MAIN: RAW: 891[0m
+[0;32mI (169618) MAIN: Tensao: 874 mV[0m
+[0;32mI (169628) MAIN: Corrente: 5.96 mA[0m
+[0;32mI (169628) MAIN: Porcentagem: 12.2 %[0m
+[0;32mI (170628) MAIN: -------------------------------[0m
+[0;32mI (170628) MAIN: SENSOR 1[0m
+[0;32mI (170628) MAIN: RAW: 2686[0m
+[0;32mI (170628) MAIN: Tensao: 2347 mV[0m
+[0;32mI (170628) MAIN: Corrente: 16.00 mA[0m
+[0;32mI (170628) MAIN: Porcentagem: 75.0 %[0m
+[0;32mI (170638) MAIN: -------------------------------[0m
+[0;32mI (170638) MAIN: SENSOR 2[0m
+[0;32mI (170638) MAIN: RAW: 3321[0m
+[0;32mI (170638) MAIN: Tensao: 2784 mV[0m
+[0;32mI (170648) MAIN: Corrente: 18.98 mA[0m
+[0;32mI (170648) MAIN: Porcentagem: 93.6 %[0m
+[0;32mI (171648) MAIN: -------------------------------[0m
+[0;32mI (171648) MAIN: SENSOR 1[0m
+[0;32mI (171648) MAIN: RAW: 185[0m
+[0;32mI (171648) MAIN: Tensao: 294 mV[0m
+[0;32mI (171648) MAIN: Corrente: 2.00 mA[0m
+[0;32mI (171648) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (171648) MAIN: -------------------------------[0m
+[0;32mI (171658) MAIN: SENSOR 2[0m
+[0;32mI (171658) MAIN: RAW: 3709[0m
+[0;32mI (171658) MAIN: Tensao: 2982 mV[0m
+[0;32mI (171668) MAIN: Corrente: 20.33 mA[0m
+[0;32mI (171668) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (172668) MAIN: -------------------------------[0m
+[0;32mI (172668) MAIN: SENSOR 1[0m
+[0;32mI (172668) MAIN: RAW: 349[0m
+[0;32mI (172668) MAIN: Tensao: 429 mV[0m
+[0;32mI (172668) MAIN: Corrente: 2.92 mA[0m
+[0;32mI (172668) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (172668) MAIN: -------------------------------[0m
+[0;32mI (172678) MAIN: SENSOR 2[0m
+[0;32mI (172678) MAIN: RAW: 3089[0m
+[0;32mI (172678) MAIN: Tensao: 2643 mV[0m
+[0;32mI (172688) MAIN: Corrente: 18.02 mA[0m
+[0;32mI (172688) MAIN: Porcentagem: 87.6 %[0m
+[0;32mI (173688) MAIN: -------------------------------[0m
+[0;32mI (173688) MAIN: SENSOR 1[0m
+[0;32mI (173688) MAIN: RAW: 56[0m
+[0;32mI (173688) MAIN: Tensao: 188 mV[0m
+[0;32mI (173688) MAIN: Corrente: 1.28 mA[0m
+[0;32mI (173688) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (173688) MAIN: -------------------------------[0m
+[0;32mI (173698) MAIN: SENSOR 2[0m
+[0;32mI (173698) MAIN: RAW: 701[0m
+[0;32mI (173698) MAIN: Tensao: 718 mV[0m
+[0;32mI (173708) MAIN: Corrente: 4.90 mA[0m
+[0;32mI (173708) MAIN: Porcentagem: 5.6 %[0m
+[0;32mI (174708) MAIN: -------------------------------[0m
+[0;32mI (174708) MAIN: SENSOR 1[0m
+[0;32mI (174708) MAIN: RAW: 1398[0m
+[0;32mI (174708) MAIN: Tensao: 1290 mV[0m
+[0;32mI (174708) MAIN: Corrente: 8.80 mA[0m
+[0;32mI (174708) MAIN: Porcentagem: 30.0 %[0m
+[0;32mI (174718) MAIN: -------------------------------[0m
+[0;32mI (174718) MAIN: SENSOR 2[0m
+[0;32mI (174718) MAIN: RAW: 3297[0m
+[0;32mI (174718) MAIN: Tensao: 2770 mV[0m
+[0;32mI (174728) MAIN: Corrente: 18.89 mA[0m
+[0;32mI (174728) MAIN: Porcentagem: 93.0 %[0m
+[0;32mI (175728) MAIN: -------------------------------[0m
+[0;32mI (175728) MAIN: SENSOR 1[0m
+[0;32mI (175728) MAIN: RAW: 366[0m
+[0;32mI (175728) MAIN: Tensao: 442 mV[0m
+[0;32mI (175728) MAIN: Corrente: 3.01 mA[0m
+[0;32mI (175728) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (175728) MAIN: -------------------------------[0m
+[0;32mI (175738) MAIN: SENSOR 2[0m
+[0;32mI (175738) MAIN: RAW: 1228[0m
+[0;32mI (175738) MAIN: Tensao: 1150 mV[0m
+[0;32mI (175748) MAIN: Corrente: 7.84 mA[0m
+[0;32mI (175748) MAIN: Porcentagem: 24.0 %[0m
+[0;32mI (176748) MAIN: -------------------------------[0m
+[0;32mI (176748) MAIN: SENSOR 1[0m
+[0;32mI (176748) MAIN: RAW: 3949[0m
+[0;32mI (176748) MAIN: Tensao: 3089 mV[0m
+[0;32mI (176748) MAIN: Corrente: 21.06 mA[0m
+[0;32mI (176748) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (176758) MAIN: -------------------------------[0m
+[0;32mI (176758) MAIN: SENSOR 2[0m
+[0;32mI (176758) MAIN: RAW: 590[0m
+[0;32mI (176758) MAIN: Tensao: 626 mV[0m
+[0;32mI (176768) MAIN: Corrente: 4.27 mA[0m
+[0;32mI (176768) MAIN: Porcentagem: 1.7 %[0m
+[0;32mI (177768) MAIN: -------------------------------[0m
+[0;32mI (177768) MAIN: SENSOR 1[0m
+[0;32mI (177768) MAIN: RAW: 209[0m
+[0;32mI (177768) MAIN: Tensao: 314 mV[0m
+[0;32mI (177768) MAIN: Corrente: 2.14 mA[0m
+[0;32mI (177768) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (177768) MAIN: -------------------------------[0m
+[0;32mI (177778) MAIN: SENSOR 2[0m
+[0;32mI (177778) MAIN: RAW: 948[0m
+[0;32mI (177778) MAIN: Tensao: 920 mV[0m
+[0;32mI (177788) MAIN: Corrente: 6.27 mA[0m
+[0;32mI (177788) MAIN: Porcentagem: 14.2 %[0m
+[0;32mI (178788) MAIN: -------------------------------[0m
+[0;32mI (178788) MAIN: SENSOR 1[0m
+[0;32mI (178788) MAIN: RAW: 32[0m
+[0;32mI (178788) MAIN: Tensao: 168 mV[0m
+[0;32mI (178788) MAIN: Corrente: 1.15 mA[0m
+[0;32mI (178788) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (178788) MAIN: -------------------------------[0m
+[0;32mI (178798) MAIN: SENSOR 2[0m
+[0;32mI (178798) MAIN: RAW: 480[0m
+[0;32mI (178798) MAIN: Tensao: 536 mV[0m
+[0;32mI (178808) MAIN: Corrente: 3.65 mA[0m
+[0;32mI (178808) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (179808) MAIN: -------------------------------[0m
+[0;32mI (179808) MAIN: SENSOR 1[0m
+[0;32mI (179808) MAIN: RAW: 3275[0m
+[0;32mI (179808) MAIN: Tensao: 2757 mV[0m
+[0;32mI (179808) MAIN: Corrente: 18.80 mA[0m
+[0;32mI (179808) MAIN: Porcentagem: 92.5 %[0m
+[0;32mI (179818) MAIN: -------------------------------[0m
+[0;32mI (179818) MAIN: SENSOR 2[0m
+[0;32mI (179818) MAIN: RAW: 2798[0m
+[0;32mI (179818) MAIN: Tensao: 2439 mV[0m
+[0;32mI (179828) MAIN: Corrente: 16.63 mA[0m
+[0;32mI (179828) MAIN: Porcentagem: 78.9 %[0m
+[0;32mI (180828) MAIN: -------------------------------[0m
+[0;32mI (180828) MAIN: SENSOR 1[0m
+[0;32mI (180828) MAIN: RAW: 120[0m
+[0;32mI (180828) MAIN: Tensao: 241 mV[0m
+[0;32mI (180828) MAIN: Corrente: 1.64 mA[0m
+[0;32mI (180828) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (180828) MAIN: -------------------------------[0m
+[0;32mI (180838) MAIN: SENSOR 2[0m
+[0;32mI (180838) MAIN: RAW: 3222[0m
+[0;32mI (180838) MAIN: Tensao: 2726 mV[0m
+[0;32mI (180848) MAIN: Corrente: 18.59 mA[0m
+[0;32mI (180848) MAIN: Porcentagem: 91.2 %[0m
+[0;32mI (181848) MAIN: -------------------------------[0m
+[0;32mI (181848) MAIN: SENSOR 1[0m
+[0;32mI (181848) MAIN: RAW: 47[0m
+[0;32mI (181848) MAIN: Tensao: 181 mV[0m
+[0;32mI (181848) MAIN: Corrente: 1.23 mA[0m
+[0;32mI (181848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (181848) MAIN: -------------------------------[0m
+[0;32mI (181858) MAIN: SENSOR 2[0m
+[0;32mI (181858) MAIN: RAW: 3467[0m
+[0;32mI (181858) MAIN: Tensao: 2864 mV[0m
+[0;32mI (181868) MAIN: Corrente: 19.53 mA[0m
+[0;32mI (181868) MAIN: Porcentagem: 97.0 %[0m
+[0;32mI (182868) MAIN: -------------------------------[0m
+[0;32mI (182868) MAIN: SENSOR 1[0m
+[0;32mI (182868) MAIN: RAW: 49[0m
+[0;32mI (182868) MAIN: Tensao: 182 mV[0m
+[0;32mI (182868) MAIN: Corrente: 1.24 mA[0m
+[0;32mI (182868) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (182868) MAIN: -------------------------------[0m
+[0;32mI (182878) MAIN: SENSOR 2[0m
+[0;32mI (182878) MAIN: RAW: 605[0m
+[0;32mI (182878) MAIN: Tensao: 639 mV[0m
+[0;32mI (182888) MAIN: Corrente: 4.36 mA[0m
+[0;32mI (182888) MAIN: Porcentagem: 2.2 %[0m
+[0;32mI (183888) MAIN: -------------------------------[0m
+[0;32mI (183888) MAIN: SENSOR 1[0m
+[0;32mI (183888) MAIN: RAW: 23[0m
+[0;32mI (183888) MAIN: Tensao: 161 mV[0m
+[0;32mI (183888) MAIN: Corrente: 1.10 mA[0m
+[0;32mI (183888) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (183888) MAIN: -------------------------------[0m
+[0;32mI (183898) MAIN: SENSOR 2[0m
+[0;32mI (183898) MAIN: RAW: 3520[0m
+[0;32mI (183898) MAIN: Tensao: 2892 mV[0m
+[0;32mI (183908) MAIN: Corrente: 19.72 mA[0m
+[0;32mI (183908) MAIN: Porcentagem: 98.2 %[0m
+[0;32mI (184908) MAIN: -------------------------------[0m
+[0;32mI (184908) MAIN: SENSOR 1[0m
+[0;32mI (184908) MAIN: RAW: 272[0m
+[0;32mI (184908) MAIN: Tensao: 365 mV[0m
+[0;32mI (184908) MAIN: Corrente: 2.49 mA[0m
+[0;32mI (184908) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (184908) MAIN: -------------------------------[0m
+[0;32mI (184918) MAIN: SENSOR 2[0m
+[0;32mI (184918) MAIN: RAW: 2324[0m
+[0;32mI (184918) MAIN: Tensao: 2050 mV[0m
+[0;32mI (184928) MAIN: Corrente: 13.98 mA[0m
+[0;32mI (184928) MAIN: Porcentagem: 62.4 %[0m
+[0;32mI (185928) MAIN: -------------------------------[0m
+[0;32mI (185928) MAIN: SENSOR 1[0m
+[0;32mI (185928) MAIN: RAW: 2890[0m
+[0;32mI (185928) MAIN: Tensao: 2514 mV[0m
+[0;32mI (185928) MAIN: Corrente: 17.14 mA[0m
+[0;32mI (185928) MAIN: Porcentagem: 82.1 %[0m
+[0;32mI (185938) MAIN: -------------------------------[0m
+[0;32mI (185938) MAIN: SENSOR 2[0m
+[0;32mI (185938) MAIN: RAW: 2404[0m
+[0;32mI (185938) MAIN: Tensao: 2116 mV[0m
+[0;32mI (185948) MAIN: Corrente: 14.43 mA[0m
+[0;32mI (185948) MAIN: Porcentagem: 65.2 %[0m
+[0;32mI (186948) MAIN: -------------------------------[0m
+[0;32mI (186948) MAIN: SENSOR 1[0m
+[0;32mI (186948) MAIN: RAW: 1237[0m
+[0;32mI (186948) MAIN: Tensao: 1158 mV[0m
+[0;32mI (186948) MAIN: Corrente: 7.90 mA[0m
+[0;32mI (186948) MAIN: Porcentagem: 24.3 %[0m
+[0;32mI (186958) MAIN: -------------------------------[0m
+[0;32mI (186958) MAIN: SENSOR 2[0m
+[0;32mI (186958) MAIN: RAW: 1272[0m
+[0;32mI (186958) MAIN: Tensao: 1186 mV[0m
+[0;32mI (186968) MAIN: Corrente: 8.09 mA[0m
+[0;32mI (186968) MAIN: Porcentagem: 25.5 %[0m
+[0;32mI (187968) MAIN: -------------------------------[0m
+[0;32mI (187968) MAIN: SENSOR 1[0m
+[0;32mI (187968) MAIN: RAW: 109[0m
+[0;32mI (187968) MAIN: Tensao: 231 mV[0m
+[0;32mI (187968) MAIN: Corrente: 1.58 mA[0m
+[0;32mI (187968) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (187968) MAIN: -------------------------------[0m
+[0;32mI (187978) MAIN: SENSOR 2[0m
+[0;32mI (187978) MAIN: RAW: 262[0m
+[0;32mI (187978) MAIN: Tensao: 357 mV[0m
+[0;32mI (187988) MAIN: Corrente: 2.43 mA[0m
+[0;32mI (187988) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (188988) MAIN: -------------------------------[0m
+[0;32mI (188988) MAIN: SENSOR 1[0m
+[0;32mI (188988) MAIN: RAW: 2960[0m
+[0;32mI (188988) MAIN: Tensao: 2556 mV[0m
+[0;32mI (188988) MAIN: Corrente: 17.43 mA[0m
+[0;32mI (188988) MAIN: Porcentagem: 83.9 %[0m
+[0;32mI (188998) MAIN: -------------------------------[0m
+[0;32mI (188998) MAIN: SENSOR 2[0m
+[0;32mI (188998) MAIN: RAW: 3012[0m
+[0;32mI (188998) MAIN: Tensao: 2592 mV[0m
+[0;32mI (189008) MAIN: Corrente: 17.67 mA[0m
+[0;32mI (189008) MAIN: Porcentagem: 85.5 %[0m
+[0;32mI (190008) MAIN: -------------------------------[0m
+[0;32mI (190008) MAIN: SENSOR 1[0m
+[0;32mI (190008) MAIN: RAW: 411[0m
+[0;32mI (190008) MAIN: Tensao: 479 mV[0m
+[0;32mI (190008) MAIN: Corrente: 3.27 mA[0m
+[0;32mI (190008) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (190008) MAIN: -------------------------------[0m
+[0;32mI (190018) MAIN: SENSOR 2[0m
+[0;32mI (190018) MAIN: RAW: 1833[0m
+[0;32mI (190018) MAIN: Tensao: 1647 mV[0m
+[0;32mI (190028) MAIN: Corrente: 11.23 mA[0m
+[0;32mI (190028) MAIN: Porcentagem: 45.2 %[0m
+[0;32mI (191028) MAIN: -------------------------------[0m
+[0;32mI (191028) MAIN: SENSOR 1[0m
+[0;32mI (191028) MAIN: RAW: 3870[0m
+[0;32mI (191028) MAIN: Tensao: 3055 mV[0m
+[0;32mI (191028) MAIN: Corrente: 20.83 mA[0m
+[0;32mI (191028) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (191038) MAIN: -------------------------------[0m
+[0;32mI (191038) MAIN: SENSOR 2[0m
+[0;32mI (191038) MAIN: RAW: 644[0m
+[0;32mI (191038) MAIN: Tensao: 671 mV[0m
+[0;32mI (191048) MAIN: Corrente: 4.58 mA[0m
+[0;32mI (191048) MAIN: Porcentagem: 3.6 %[0m
+[0;32mI (192048) MAIN: -------------------------------[0m
+[0;32mI (192048) MAIN: SENSOR 1[0m
+[0;32mI (192048) MAIN: RAW: 219[0m
+[0;32mI (192048) MAIN: Tensao: 322 mV[0m
+[0;32mI (192048) MAIN: Corrente: 2.20 mA[0m
+[0;32mI (192048) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (192048) MAIN: -------------------------------[0m
+[0;32mI (192058) MAIN: SENSOR 2[0m
+[0;32mI (192058) MAIN: RAW: 756[0m
+[0;32mI (192058) MAIN: Tensao: 763 mV[0m
+[0;32mI (192068) MAIN: Corrente: 5.20 mA[0m
+[0;32mI (192068) MAIN: Porcentagem: 7.5 %[0m
+[0;32mI (193068) MAIN: -------------------------------[0m
+[0;32mI (193068) MAIN: SENSOR 1[0m
+[0;32mI (193068) MAIN: RAW: 42[0m
+[0;32mI (193068) MAIN: Tensao: 176 mV[0m
+[0;32mI (193068) MAIN: Corrente: 1.20 mA[0m
+[0;32mI (193068) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (193068) MAIN: -------------------------------[0m
+[0;32mI (193078) MAIN: SENSOR 2[0m
+[0;32mI (193078) MAIN: RAW: 144[0m
+[0;32mI (193078) MAIN: Tensao: 260 mV[0m
+[0;32mI (193088) MAIN: Corrente: 1.77 mA[0m
+[0;32mI (193088) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (194088) MAIN: -------------------------------[0m
+[0;32mI (194088) MAIN: SENSOR 1[0m
+[0;32mI (194088) MAIN: RAW: 4011[0m
+[0;32mI (194088) MAIN: Tensao: 3115 mV[0m
+[0;32mI (194088) MAIN: Corrente: 21.24 mA[0m
+[0;32mI (194088) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (194098) MAIN: -------------------------------[0m
+[0;32mI (194098) MAIN: SENSOR 2[0m
+[0;32mI (194098) MAIN: RAW: 2773[0m
+[0;32mI (194098) MAIN: Tensao: 2419 mV[0m
+[0;32mI (194108) MAIN: Corrente: 16.49 mA[0m
+[0;32mI (194108) MAIN: Porcentagem: 78.1 %[0m
+[0;32mI (195108) MAIN: -------------------------------[0m
+[0;32mI (195108) MAIN: SENSOR 1[0m
+[0;32mI (195108) MAIN: RAW: 339[0m
+[0;32mI (195108) MAIN: Tensao: 420 mV[0m
+[0;32mI (195108) MAIN: Corrente: 2.86 mA[0m
+[0;32mI (195108) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (195108) MAIN: -------------------------------[0m
+[0;32mI (195118) MAIN: SENSOR 2[0m
+[0;32mI (195118) MAIN: RAW: 1968[0m
+[0;32mI (195118) MAIN: Tensao: 1758 mV[0m
+[0;32mI (195128) MAIN: Corrente: 11.99 mA[0m
+[0;32mI (195128) MAIN: Porcentagem: 49.9 %[0m
+[0;32mI (196128) MAIN: -------------------------------[0m
+[0;32mI (196128) MAIN: SENSOR 1[0m
+[0;32mI (196128) MAIN: RAW: 3815[0m
+[0;32mI (196128) MAIN: Tensao: 3030 mV[0m
+[0;32mI (196128) MAIN: Corrente: 20.66 mA[0m
+[0;32mI (196128) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (196138) MAIN: -------------------------------[0m
+[0;32mI (196138) MAIN: SENSOR 2[0m
+[0;32mI (196138) MAIN: RAW: 791[0m
+[0;32mI (196138) MAIN: Tensao: 791 mV[0m
+[0;32mI (196148) MAIN: Corrente: 5.39 mA[0m
+[0;32mI (196148) MAIN: Porcentagem: 8.7 %[0m
+[0;32mI (197148) MAIN: -------------------------------[0m
+[0;32mI (197148) MAIN: SENSOR 1[0m
+[0;32mI (197148) MAIN: RAW: 341[0m
+[0;32mI (197148) MAIN: Tensao: 422 mV[0m
+[0;32mI (197148) MAIN: Corrente: 2.88 mA[0m
+[0;32mI (197148) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (197148) MAIN: -------------------------------[0m
+[0;32mI (197158) MAIN: SENSOR 2[0m
+[0;32mI (197158) MAIN: RAW: 649[0m
+[0;32mI (197158) MAIN: Tensao: 675 mV[0m
+[0;32mI (197168) MAIN: Corrente: 4.60 mA[0m
+[0;32mI (197168) MAIN: Porcentagem: 3.8 %[0m
+[0;32mI (198168) MAIN: -------------------------------[0m
+[0;32mI (198168) MAIN: SENSOR 1[0m
+[0;32mI (198168) MAIN: RAW: 53[0m
+[0;32mI (198168) MAIN: Tensao: 186 mV[0m
+[0;32mI (198168) MAIN: Corrente: 1.27 mA[0m
+[0;32mI (198168) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (198168) MAIN: -------------------------------[0m
+[0;32mI (198178) MAIN: SENSOR 2[0m
+[0;32mI (198178) MAIN: RAW: 65[0m
+[0;32mI (198178) MAIN: Tensao: 195 mV[0m
+[0;32mI (198188) MAIN: Corrente: 1.33 mA[0m
+[0;32mI (198188) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (199188) MAIN: -------------------------------[0m
+[0;32mI (199188) MAIN: SENSOR 1[0m
+[0;32mI (199188) MAIN: RAW: 2951[0m
+[0;32mI (199188) MAIN: Tensao: 2549 mV[0m
+[0;32mI (199188) MAIN: Corrente: 17.38 mA[0m
+[0;32mI (199188) MAIN: Porcentagem: 83.6 %[0m
+[0;32mI (199198) MAIN: -------------------------------[0m
+[0;32mI (199198) MAIN: SENSOR 2[0m
+[0;32mI (199198) MAIN: RAW: 2945[0m
+[0;32mI (199198) MAIN: Tensao: 2545 mV[0m
+[0;32mI (199208) MAIN: Corrente: 17.35 mA[0m
+[0;32mI (199208) MAIN: Porcentagem: 83.5 %[0m
+[0;32mI (200208) MAIN: -------------------------------[0m
+[0;32mI (200208) MAIN: SENSOR 1[0m
+[0;32mI (200208) MAIN: RAW: 336[0m
+[0;32mI (200208) MAIN: Tensao: 418 mV[0m
+[0;32mI (200208) MAIN: Corrente: 2.85 mA[0m
+[0;32mI (200208) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (200208) MAIN: -------------------------------[0m
+[0;32mI (200218) MAIN: SENSOR 2[0m
+[0;32mI (200218) MAIN: RAW: 1186[0m
+[0;32mI (200218) MAIN: Tensao: 1116 mV[0m
+[0;32mI (200228) MAIN: Corrente: 7.61 mA[0m
+[0;32mI (200228) MAIN: Porcentagem: 22.6 %[0m
+[0;32mI (201228) MAIN: -------------------------------[0m
+[0;32mI (201228) MAIN: SENSOR 1[0m
+[0;32mI (201228) MAIN: RAW: 3288[0m
+[0;32mI (201228) MAIN: Tensao: 2765 mV[0m
+[0;32mI (201228) MAIN: Corrente: 18.85 mA[0m
+[0;32mI (201228) MAIN: Porcentagem: 92.8 %[0m
+[0;32mI (201238) MAIN: -------------------------------[0m
+[0;32mI (201238) MAIN: SENSOR 2[0m
+[0;32mI (201238) MAIN: RAW: 1936[0m
+[0;32mI (201238) MAIN: Tensao: 1731 mV[0m
+[0;32mI (201248) MAIN: Corrente: 11.80 mA[0m
+[0;32mI (201248) MAIN: Porcentagem: 48.8 %[0m
+[0;32mI (202248) MAIN: -------------------------------[0m
+[0;32mI (202248) MAIN: SENSOR 1[0m
+[0;32mI (202248) MAIN: RAW: 521[0m
+[0;32mI (202248) MAIN: Tensao: 570 mV[0m
+[0;32mI (202248) MAIN: Corrente: 3.89 mA[0m
+[0;32mI (202248) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (202248) MAIN: -------------------------------[0m
+[0;32mI (202258) MAIN: SENSOR 2[0m
+[0;32mI (202258) MAIN: RAW: 2275[0m
+[0;32mI (202258) MAIN: Tensao: 2010 mV[0m
+[0;32mI (202268) MAIN: Corrente: 13.70 mA[0m
+[0;32mI (202268) MAIN: Porcentagem: 60.7 %[0m
+[0;32mI (203268) MAIN: -------------------------------[0m
+[0;32mI (203268) MAIN: SENSOR 1[0m
+[0;32mI (203268) MAIN: RAW: 60[0m
+[0;32mI (203268) MAIN: Tensao: 191 mV[0m
+[0;32mI (203268) MAIN: Corrente: 1.30 mA[0m
+[0;32mI (203268) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (203268) MAIN: -------------------------------[0m
+[0;32mI (203278) MAIN: SENSOR 2[0m
+[0;32mI (203278) MAIN: RAW: 492[0m
+[0;32mI (203278) MAIN: Tensao: 546 mV[0m
+[0;32mI (203288) MAIN: Corrente: 3.72 mA[0m
+[0;32mI (203288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (204288) MAIN: -------------------------------[0m
+[0;32mI (204288) MAIN: SENSOR 1[0m
+[0;32mI (204288) MAIN: RAW: 32[0m
+[0;32mI (204288) MAIN: Tensao: 168 mV[0m
+[0;32mI (204288) MAIN: Corrente: 1.15 mA[0m
+[0;32mI (204288) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (204288) MAIN: -------------------------------[0m
+[0;32mI (204298) MAIN: SENSOR 2[0m
+[0;32mI (204298) MAIN: RAW: 3286[0m
+[0;32mI (204298) MAIN: Tensao: 2764 mV[0m
+[0;32mI (204308) MAIN: Corrente: 18.85 mA[0m
+[0;32mI (204308) MAIN: Porcentagem: 92.8 %[0m
+[0;32mI (205308) MAIN: -------------------------------[0m
+[0;32mI (205308) MAIN: SENSOR 1[0m
+[0;32mI (205308) MAIN: RAW: 869[0m
+[0;32mI (205308) MAIN: Tensao: 855 mV[0m
+[0;32mI (205308) MAIN: Corrente: 5.83 mA[0m
+[0;32mI (205308) MAIN: Porcentagem: 11.4 %[0m
+[0;32mI (205318) MAIN: -------------------------------[0m
+[0;32mI (205318) MAIN: SENSOR 2[0m
+[0;32mI (205318) MAIN: RAW: 3742[0m
+[0;32mI (205318) MAIN: Tensao: 2997 mV[0m
+[0;32mI (205328) MAIN: Corrente: 20.43 mA[0m
+[0;32mI (205328) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (206328) MAIN: -------------------------------[0m
+[0;32mI (206328) MAIN: SENSOR 1[0m
+[0;32mI (206328) MAIN: RAW: 130[0m
+[0;32mI (206328) MAIN: Tensao: 249 mV[0m
+[0;32mI (206328) MAIN: Corrente: 1.70 mA[0m
+[0;32mI (206328) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (206328) MAIN: -------------------------------[0m
+[0;32mI (206338) MAIN: SENSOR 2[0m
+[0;32mI (206338) MAIN: RAW: 3695[0m
+[0;32mI (206338) MAIN: Tensao: 2975 mV[0m
+[0;32mI (206348) MAIN: Corrente: 20.28 mA[0m
+[0;32mI (206348) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (207348) MAIN: -------------------------------[0m
+[0;32mI (207348) MAIN: SENSOR 1[0m
+[0;32mI (207348) MAIN: RAW: 2104[0m
+[0;32mI (207348) MAIN: Tensao: 1869 mV[0m
+[0;32mI (207348) MAIN: Corrente: 12.74 mA[0m
+[0;32mI (207348) MAIN: Porcentagem: 54.6 %[0m
+[0;32mI (207358) MAIN: -------------------------------[0m
+[0;32mI (207358) MAIN: SENSOR 2[0m
+[0;32mI (207358) MAIN: RAW: 2994[0m
+[0;32mI (207358) MAIN: Tensao: 2580 mV[0m
+[0;32mI (207368) MAIN: Corrente: 17.59 mA[0m
+[0;32mI (207368) MAIN: Porcentagem: 84.9 %[0m
+[0;32mI (208368) MAIN: -------------------------------[0m
+[0;32mI (208368) MAIN: SENSOR 1[0m
+[0;32mI (208368) MAIN: RAW: 129[0m
+[0;32mI (208368) MAIN: Tensao: 248 mV[0m
+[0;32mI (208368) MAIN: Corrente: 1.69 mA[0m
+[0;32mI (208368) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (208368) MAIN: -------------------------------[0m
+[0;32mI (208378) MAIN: SENSOR 2[0m
+[0;32mI (208378) MAIN: RAW: 1181[0m
+[0;32mI (208378) MAIN: Tensao: 1112 mV[0m
+[0;32mI (208388) MAIN: Corrente: 7.58 mA[0m
+[0;32mI (208388) MAIN: Porcentagem: 22.4 %[0m
+[0;32mI (209388) MAIN: -------------------------------[0m
+[0;32mI (209388) MAIN: SENSOR 1[0m
+[0;32mI (209388) MAIN: RAW: 45[0m
+[0;32mI (209388) MAIN: Tensao: 179 mV[0m
+[0;32mI (209388) MAIN: Corrente: 1.22 mA[0m
+[0;32mI (209388) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (209388) MAIN: -------------------------------[0m
+[0;32mI (209398) MAIN: SENSOR 2[0m
+[0;32mI (209398) MAIN: RAW: 171[0m
+[0;32mI (209398) MAIN: Tensao: 282 mV[0m
+[0;32mI (209408) MAIN: Corrente: 1.92 mA[0m
+[0;32mI (209408) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (210408) MAIN: -------------------------------[0m
+[0;32mI (210408) MAIN: SENSOR 1[0m
+[0;32mI (210408) MAIN: RAW: 3931[0m
+[0;32mI (210408) MAIN: Tensao: 3081 mV[0m
+[0;32mI (210408) MAIN: Corrente: 21.01 mA[0m
+[0;32mI (210408) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (210418) MAIN: -------------------------------[0m
+[0;32mI (210418) MAIN: SENSOR 2[0m
+[0;32mI (210418) MAIN: RAW: 2727[0m
+[0;32mI (210418) MAIN: Tensao: 2381 mV[0m
+[0;32mI (210428) MAIN: Corrente: 16.23 mA[0m
+[0;32mI (210428) MAIN: Porcentagem: 76.5 %[0m
+[0;32mI (211428) MAIN: -------------------------------[0m
+[0;32mI (211428) MAIN: SENSOR 1[0m
+[0;32mI (211428) MAIN: RAW: 374[0m
+[0;32mI (211428) MAIN: Tensao: 449 mV[0m
+[0;32mI (211428) MAIN: Corrente: 3.06 mA[0m
+[0;32mI (211428) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (211428) MAIN: -------------------------------[0m
+[0;32mI (211438) MAIN: SENSOR 2[0m
+[0;32mI (211438) MAIN: RAW: 1671[0m
+[0;32mI (211438) MAIN: Tensao: 1514 mV[0m
+[0;32mI (211448) MAIN: Corrente: 10.32 mA[0m
+[0;32mI (211448) MAIN: Porcentagem: 39.5 %[0m
+[0;32mI (212448) MAIN: -------------------------------[0m
+[0;32mI (212448) MAIN: SENSOR 1[0m
+[0;32mI (212448) MAIN: RAW: 4017[0m
+[0;32mI (212448) MAIN: Tensao: 3117 mV[0m
+[0;32mI (212448) MAIN: Corrente: 21.25 mA[0m
+[0;32mI (212448) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (212458) MAIN: -------------------------------[0m
+[0;32mI (212458) MAIN: SENSOR 2[0m
+[0;32mI (212458) MAIN: RAW: 739[0m
+[0;32mI (212458) MAIN: Tensao: 749 mV[0m
+[0;32mI (212468) MAIN: Corrente: 5.11 mA[0m
+[0;32mI (212468) MAIN: Porcentagem: 6.9 %[0m
+[0;32mI (213468) MAIN: -------------------------------[0m
+[0;32mI (213468) MAIN: SENSOR 1[0m
+[0;32mI (213468) MAIN: RAW: 552[0m
+[0;32mI (213468) MAIN: Tensao: 595 mV[0m
+[0;32mI (213468) MAIN: Corrente: 4.06 mA[0m
+[0;32mI (213468) MAIN: Porcentagem: 0.4 %[0m
+[0;32mI (213468) MAIN: -------------------------------[0m
+[0;32mI (213478) MAIN: SENSOR 2[0m
+[0;32mI (213478) MAIN: RAW: 956[0m
+[0;32mI (213478) MAIN: Tensao: 927 mV[0m
+[0;32mI (213488) MAIN: Corrente: 6.32 mA[0m
+[0;32mI (213488) MAIN: Porcentagem: 14.5 %[0m
+[0;32mI (214488) MAIN: -------------------------------[0m
+[0;32mI (214488) MAIN: SENSOR 1[0m
+[0;32mI (214488) MAIN: RAW: 80[0m
+[0;32mI (214488) MAIN: Tensao: 208 mV[0m
+[0;32mI (214488) MAIN: Corrente: 1.42 mA[0m
+[0;32mI (214488) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (214488) MAIN: -------------------------------[0m
+[0;32mI (214498) MAIN: SENSOR 2[0m
+[0;32mI (214498) MAIN: RAW: 228[0m
+[0;32mI (214498) MAIN: Tensao: 329 mV[0m
+[0;32mI (214508) MAIN: Corrente: 2.24 mA[0m
+[0;32mI (214508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (215508) MAIN: -------------------------------[0m
+[0;32mI (215508) MAIN: SENSOR 1[0m
+[0;32mI (215508) MAIN: RAW: 160[0m
+[0;32mI (215508) MAIN: Tensao: 273 mV[0m
+[0;32mI (215508) MAIN: Corrente: 1.86 mA[0m
+[0;32mI (215508) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (215508) MAIN: -------------------------------[0m
+[0;32mI (215518) MAIN: SENSOR 2[0m
+[0;32mI (215518) MAIN: RAW: 3660[0m
+[0;32mI (215518) MAIN: Tensao: 2959 mV[0m
+[0;32mI (215528) MAIN: Corrente: 20.18 mA[0m
+[0;32mI (215528) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (216528) MAIN: -------------------------------[0m
+[0;32mI (216528) MAIN: SENSOR 1[0m
+[0;32mI (216528) MAIN: RAW: 284[0m
+[0;32mI (216528) MAIN: Tensao: 375 mV[0m
+[0;32mI (216528) MAIN: Corrente: 2.56 mA[0m
+[0;32mI (216528) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (216528) MAIN: -------------------------------[0m
+[0;32mI (216538) MAIN: SENSOR 2[0m
+[0;32mI (216538) MAIN: RAW: 2728[0m
+[0;32mI (216538) MAIN: Tensao: 2382 mV[0m
+[0;32mI (216548) MAIN: Corrente: 16.24 mA[0m
+[0;32mI (216548) MAIN: Porcentagem: 76.5 %[0m
+[0;32mI (217548) MAIN: -------------------------------[0m
+[0;32mI (217548) MAIN: SENSOR 1[0m
+[0;32mI (217548) MAIN: RAW: 1821[0m
+[0;32mI (217548) MAIN: Tensao: 1637 mV[0m
+[0;32mI (217548) MAIN: Corrente: 11.16 mA[0m
+[0;32mI (217548) MAIN: Porcentagem: 44.8 %[0m
+[0;32mI (217558) MAIN: -------------------------------[0m
+[0;32mI (217558) MAIN: SENSOR 2[0m
+[0;32mI (217558) MAIN: RAW: 3710[0m
+[0;32mI (217558) MAIN: Tensao: 2983 mV[0m
+[0;32mI (217568) MAIN: Corrente: 20.34 mA[0m
+[0;32mI (217568) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (218568) MAIN: -------------------------------[0m
+[0;32mI (218568) MAIN: SENSOR 1[0m
+[0;32mI (218568) MAIN: RAW: 79[0m
+[0;32mI (218568) MAIN: Tensao: 207 mV[0m
+[0;32mI (218568) MAIN: Corrente: 1.41 mA[0m
+[0;32mI (218568) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (218568) MAIN: -------------------------------[0m
+[0;32mI (218578) MAIN: SENSOR 2[0m
+[0;32mI (218578) MAIN: RAW: 3227[0m
+[0;32mI (218578) MAIN: Tensao: 2729 mV[0m
+[0;32mI (218588) MAIN: Corrente: 18.61 mA[0m
+[0;32mI (218588) MAIN: Porcentagem: 91.3 %[0m
+[0;32mI (219588) MAIN: -------------------------------[0m
+[0;32mI (219588) MAIN: SENSOR 1[0m
+[0;32mI (219588) MAIN: RAW: 47[0m
+[0;32mI (219588) MAIN: Tensao: 181 mV[0m
+[0;32mI (219588) MAIN: Corrente: 1.23 mA[0m
+[0;32mI (219588) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (219588) MAIN: -------------------------------[0m
+[0;32mI (219598) MAIN: SENSOR 2[0m
+[0;32mI (219598) MAIN: RAW: 511[0m
+[0;32mI (219598) MAIN: Tensao: 562 mV[0m
+[0;32mI (219608) MAIN: Corrente: 3.83 mA[0m
+[0;32mI (219608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (220608) MAIN: -------------------------------[0m
+[0;32mI (220608) MAIN: SENSOR 1[0m
+[0;32mI (220608) MAIN: RAW: 7[0m
+[0;32mI (220608) MAIN: Tensao: 148 mV[0m
+[0;32mI (220608) MAIN: Corrente: 1.01 mA[0m
+[0;32mI (220608) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (220608) MAIN: -------------------------------[0m
+[0;32mI (220618) MAIN: SENSOR 2[0m
+[0;32mI (220618) MAIN: RAW: 2880[0m
+[0;32mI (220618) MAIN: Tensao: 2507 mV[0m
+[0;32mI (220628) MAIN: Corrente: 17.09 mA[0m
+[0;32mI (220628) MAIN: Porcentagem: 81.8 %[0m
+[0;32mI (221628) MAIN: -------------------------------[0m
+[0;32mI (221628) MAIN: SENSOR 1[0m
+[0;32mI (221628) MAIN: RAW: 297[0m
+[0;32mI (221628) MAIN: Tensao: 386 mV[0m
+[0;32mI (221628) MAIN: Corrente: 2.63 mA[0m
+[0;32mI (221628) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (221628) MAIN: -------------------------------[0m
+[0;32mI (221638) MAIN: SENSOR 2[0m
+[0;32mI (221638) MAIN: RAW: 3574[0m
+[0;32mI (221638) MAIN: Tensao: 2918 mV[0m
+[0;32mI (221648) MAIN: Corrente: 19.90 mA[0m
+[0;32mI (221648) MAIN: Porcentagem: 99.3 %[0m
+[0;32mI (222648) MAIN: -------------------------------[0m
+[0;32mI (222648) MAIN: SENSOR 1[0m
+[0;32mI (222648) MAIN: RAW: 123[0m
+[0;32mI (222648) MAIN: Tensao: 243 mV[0m
+[0;32mI (222648) MAIN: Corrente: 1.66 mA[0m
+[0;32mI (222648) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (222648) MAIN: -------------------------------[0m
+[0;32mI (222658) MAIN: SENSOR 2[0m
+[0;32mI (222658) MAIN: RAW: 3258[0m
+[0;32mI (222658) MAIN: Tensao: 2747 mV[0m
+[0;32mI (222668) MAIN: Corrente: 18.73 mA[0m
+[0;32mI (222668) MAIN: Porcentagem: 92.1 %[0m
+[0;32mI (223668) MAIN: -------------------------------[0m
+[0;32mI (223668) MAIN: SENSOR 1[0m
+[0;32mI (223668) MAIN: RAW: 2880[0m
+[0;32mI (223668) MAIN: Tensao: 2507 mV[0m
+[0;32mI (223668) MAIN: Corrente: 17.09 mA[0m
+[0;32mI (223668) MAIN: Porcentagem: 81.8 %[0m
+[0;32mI (223678) MAIN: -------------------------------[0m
+[0;32mI (223678) MAIN: SENSOR 2[0m
+[0;32mI (223678) MAIN: RAW: 2344[0m
+[0;32mI (223678) MAIN: Tensao: 2066 mV[0m
+[0;32mI (223688) MAIN: Corrente: 14.09 mA[0m
+[0;32mI (223688) MAIN: Porcentagem: 63.0 %[0m
+[0;32mI (224688) MAIN: -------------------------------[0m
+[0;32mI (224688) MAIN: SENSOR 1[0m
+[0;32mI (224688) MAIN: RAW: 150[0m
+[0;32mI (224688) MAIN: Tensao: 265 mV[0m
+[0;32mI (224688) MAIN: Corrente: 1.81 mA[0m
+[0;32mI (224688) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (224688) MAIN: -------------------------------[0m
+[0;32mI (224698) MAIN: SENSOR 2[0m
+[0;32mI (224698) MAIN: RAW: 1042[0m
+[0;32mI (224698) MAIN: Tensao: 997 mV[0m
+[0;32mI (224708) MAIN: Corrente: 6.80 mA[0m
+[0;32mI (224708) MAIN: Porcentagem: 17.5 %[0m
+[0;32mI (225708) MAIN: -------------------------------[0m
+[0;32mI (225708) MAIN: SENSOR 1[0m
+[0;32mI (225708) MAIN: RAW: 22[0m
+[0;32mI (225708) MAIN: Tensao: 160 mV[0m
+[0;32mI (225708) MAIN: Corrente: 1.09 mA[0m
+[0;32mI (225708) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (225708) MAIN: -------------------------------[0m
+[0;32mI (225718) MAIN: SENSOR 2[0m
+[0;32mI (225718) MAIN: RAW: 291[0m
+[0;32mI (225718) MAIN: Tensao: 381 mV[0m
+[0;32mI (225728) MAIN: Corrente: 2.60 mA[0m
+[0;32mI (225728) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (226728) MAIN: -------------------------------[0m
+[0;32mI (226728) MAIN: SENSOR 1[0m
+[0;32mI (226728) MAIN: RAW: 2120[0m
+[0;32mI (226728) MAIN: Tensao: 1883 mV[0m
+[0;32mI (226728) MAIN: Corrente: 12.84 mA[0m
+[0;32mI (226728) MAIN: Porcentagem: 55.2 %[0m
+[0;32mI (226738) MAIN: -------------------------------[0m
+[0;32mI (226738) MAIN: SENSOR 2[0m
+[0;32mI (226738) MAIN: RAW: 3429[0m
+[0;32mI (226738) MAIN: Tensao: 2844 mV[0m
+[0;32mI (226748) MAIN: Corrente: 19.39 mA[0m
+[0;32mI (226748) MAIN: Porcentagem: 96.2 %[0m
+[0;32mI (227748) MAIN: -------------------------------[0m
+[0;32mI (227748) MAIN: SENSOR 1[0m
+[0;32mI (227748) MAIN: RAW: 300[0m
+[0;32mI (227748) MAIN: Tensao: 388 mV[0m
+[0;32mI (227748) MAIN: Corrente: 2.65 mA[0m
+[0;32mI (227748) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (227748) MAIN: -------------------------------[0m
+[0;32mI (227758) MAIN: SENSOR 2[0m
+[0;32mI (227758) MAIN: RAW: 2258[0m
+[0;32mI (227758) MAIN: Tensao: 1996 mV[0m
+[0;32mI (227768) MAIN: Corrente: 13.61 mA[0m
+[0;32mI (227768) MAIN: Porcentagem: 60.1 %[0m
+[0;32mI (228768) MAIN: -------------------------------[0m
+[0;32mI (228768) MAIN: SENSOR 1[0m
+[0;32mI (228768) MAIN: RAW: 184[0m
+[0;32mI (228768) MAIN: Tensao: 293 mV[0m
+[0;32mI (228768) MAIN: Corrente: 2.00 mA[0m
+[0;32mI (228768) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (228768) MAIN: -------------------------------[0m
+[0;32mI (228778) MAIN: SENSOR 2[0m
+[0;32mI (228778) MAIN: RAW: 3725[0m
+[0;32mI (228778) MAIN: Tensao: 2989 mV[0m
+[0;32mI (228788) MAIN: Corrente: 20.38 mA[0m
+[0;32mI (228788) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (229788) MAIN: -------------------------------[0m
+[0;32mI (229788) MAIN: SENSOR 1[0m
+[0;32mI (229788) MAIN: RAW: 3251[0m
+[0;32mI (229788) MAIN: Tensao: 2743 mV[0m
+[0;32mI (229788) MAIN: Corrente: 18.70 mA[0m
+[0;32mI (229788) MAIN: Porcentagem: 91.9 %[0m
+[0;32mI (229798) MAIN: -------------------------------[0m
+[0;32mI (229798) MAIN: SENSOR 2[0m
+[0;32mI (229798) MAIN: RAW: 1554[0m
+[0;32mI (229798) MAIN: Tensao: 1418 mV[0m
+[0;32mI (229808) MAIN: Corrente: 9.67 mA[0m
+[0;32mI (229808) MAIN: Porcentagem: 35.4 %[0m
+[0;32mI (230808) MAIN: -------------------------------[0m
+[0;32mI (230808) MAIN: SENSOR 1[0m
+[0;32mI (230808) MAIN: RAW: 478[0m
+[0;32mI (230808) MAIN: Tensao: 534 mV[0m
+[0;32mI (230808) MAIN: Corrente: 3.64 mA[0m
+[0;32mI (230808) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (230808) MAIN: -------------------------------[0m
+[0;32mI (230818) MAIN: SENSOR 2[0m
+[0;32mI (230818) MAIN: RAW: 1082[0m
+[0;32mI (230818) MAIN: Tensao: 1030 mV[0m
+[0;32mI (230828) MAIN: Corrente: 7.02 mA[0m
+[0;32mI (230828) MAIN: Porcentagem: 18.9 %[0m
+[0;32mI (231828) MAIN: -------------------------------[0m
+[0;32mI (231828) MAIN: SENSOR 1[0m
+[0;32mI (231828) MAIN: RAW: 60[0m
+[0;32mI (231828) MAIN: Tensao: 191 mV[0m
+[0;32mI (231828) MAIN: Corrente: 1.30 mA[0m
+[0;32mI (231828) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (231828) MAIN: -------------------------------[0m
+[0;32mI (231838) MAIN: SENSOR 2[0m
+[0;32mI (231838) MAIN: RAW: 407[0m
+[0;32mI (231838) MAIN: Tensao: 476 mV[0m
+[0;32mI (231848) MAIN: Corrente: 3.25 mA[0m
+[0;32mI (231848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (232848) MAIN: -------------------------------[0m
+[0;32mI (232848) MAIN: SENSOR 1[0m
+[0;32mI (232848) MAIN: RAW: 14[0m
+[0;32mI (232848) MAIN: Tensao: 153 mV[0m
+[0;32mI (232848) MAIN: Corrente: 1.04 mA[0m
+[0;32mI (232848) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (232848) MAIN: -------------------------------[0m
+[0;32mI (232858) MAIN: SENSOR 2[0m
+[0;32mI (232858) MAIN: RAW: 840[0m
+[0;32mI (232858) MAIN: Tensao: 832 mV[0m
+[0;32mI (232868) MAIN: Corrente: 5.67 mA[0m
+[0;32mI (232868) MAIN: Porcentagem: 10.5 %[0m
+[0;32mI (233868) MAIN: -------------------------------[0m
+[0;32mI (233868) MAIN: SENSOR 1[0m
+[0;32mI (233868) MAIN: RAW: 2842[0m
+[0;32mI (233868) MAIN: Tensao: 2475 mV[0m
+[0;32mI (233868) MAIN: Corrente: 16.87 mA[0m
+[0;32mI (233868) MAIN: Porcentagem: 80.5 %[0m
+[0;32mI (233878) MAIN: -------------------------------[0m
+[0;32mI (233878) MAIN: SENSOR 2[0m
+[0;32mI (233878) MAIN: RAW: 3094[0m
+[0;32mI (233878) MAIN: Tensao: 2646 mV[0m
+[0;32mI (233888) MAIN: Corrente: 18.04 mA[0m
+[0;32mI (233888) MAIN: Porcentagem: 87.8 %[0m
+[0;32mI (234888) MAIN: -------------------------------[0m
+[0;32mI (234888) MAIN: SENSOR 1[0m
+[0;32mI (234888) MAIN: RAW: 309[0m
+[0;32mI (234888) MAIN: Tensao: 396 mV[0m
+[0;32mI (234888) MAIN: Corrente: 2.70 mA[0m
+[0;32mI (234888) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (234888) MAIN: -------------------------------[0m
+[0;32mI (234898) MAIN: SENSOR 2[0m
+[0;32mI (234898) MAIN: RAW: 2469[0m
+[0;32mI (234898) MAIN: Tensao: 2169 mV[0m
+[0;32mI (234908) MAIN: Corrente: 14.79 mA[0m
+[0;32mI (234908) MAIN: Porcentagem: 67.4 %[0m
+[0;32mI (235908) MAIN: -------------------------------[0m
+[0;32mI (235908) MAIN: SENSOR 1[0m
+[0;32mI (235908) MAIN: RAW: 157[0m
+[0;32mI (235908) MAIN: Tensao: 271 mV[0m
+[0;32mI (235908) MAIN: Corrente: 1.85 mA[0m
+[0;32mI (235908) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (235908) MAIN: -------------------------------[0m
+[0;32mI (235918) MAIN: SENSOR 2[0m
+[0;32mI (235918) MAIN: RAW: 3414[0m
+[0;32mI (235918) MAIN: Tensao: 2836 mV[0m
+[0;32mI (235928) MAIN: Corrente: 19.34 mA[0m
+[0;32mI (235928) MAIN: Porcentagem: 95.9 %[0m
+[0;32mI (236928) MAIN: -------------------------------[0m
+[0;32mI (236928) MAIN: SENSOR 1[0m
+[0;32mI (236928) MAIN: RAW: 3660[0m
+[0;32mI (236928) MAIN: Tensao: 2959 mV[0m
+[0;32mI (236928) MAIN: Corrente: 20.18 mA[0m
+[0;32mI (236928) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (236938) MAIN: -------------------------------[0m
+[0;32mI (236938) MAIN: SENSOR 2[0m
+[0;32mI (236938) MAIN: RAW: 952[0m
+[0;32mI (236938) MAIN: Tensao: 924 mV[0m
+[0;32mI (236948) MAIN: Corrente: 6.30 mA[0m
+[0;32mI (236948) MAIN: Porcentagem: 14.4 %[0m
+[0;32mI (237948) MAIN: -------------------------------[0m
+[0;32mI (237948) MAIN: SENSOR 1[0m
+[0;32mI (237948) MAIN: RAW: 326[0m
+[0;32mI (237948) MAIN: Tensao: 410 mV[0m
+[0;32mI (237948) MAIN: Corrente: 2.80 mA[0m
+[0;32mI (237948) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (237948) MAIN: -------------------------------[0m
+[0;32mI (237958) MAIN: SENSOR 2[0m
+[0;32mI (237958) MAIN: RAW: 1170[0m
+[0;32mI (237958) MAIN: Tensao: 1103 mV[0m
+[0;32mI (237968) MAIN: Corrente: 7.52 mA[0m
+[0;32mI (237968) MAIN: Porcentagem: 22.0 %[0m
+[0;32mI (238968) MAIN: -------------------------------[0m
+[0;32mI (238968) MAIN: SENSOR 1[0m
+[0;32mI (238968) MAIN: RAW: 63[0m
+[0;32mI (238968) MAIN: Tensao: 194 mV[0m
+[0;32mI (238968) MAIN: Corrente: 1.32 mA[0m
+[0;32mI (238968) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (238968) MAIN: -------------------------------[0m
+[0;32mI (238978) MAIN: SENSOR 2[0m
+[0;32mI (238978) MAIN: RAW: 582[0m
+[0;32mI (238978) MAIN: Tensao: 620 mV[0m
+[0;32mI (238988) MAIN: Corrente: 4.23 mA[0m
+[0;32mI (238988) MAIN: Porcentagem: 1.4 %[0m
+[0;32mI (239988) MAIN: -------------------------------[0m
+[0;32mI (239988) MAIN: SENSOR 1[0m
+[0;32mI (239988) MAIN: RAW: 34[0m
+[0;32mI (239988) MAIN: Tensao: 170 mV[0m
+[0;32mI (239988) MAIN: Corrente: 1.16 mA[0m
+[0;32mI (239988) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (239988) MAIN: -------------------------------[0m
+[0;32mI (239998) MAIN: SENSOR 2[0m
+[0;32mI (239998) MAIN: RAW: 1478[0m
+[0;32mI (239998) MAIN: Tensao: 1355 mV[0m
+[0;32mI (240008) MAIN: Corrente: 9.24 mA[0m
+[0;32mI (240008) MAIN: Porcentagem: 32.7 %[0m
+[0;32mI (241008) MAIN: -------------------------------[0m
+[0;32mI (241008) MAIN: SENSOR 1[0m
+[0;32mI (241008) MAIN: RAW: 3960[0m
+[0;32mI (241008) MAIN: Tensao: 3093 mV[0m
+[0;32mI (241008) MAIN: Corrente: 21.09 mA[0m
+[0;32mI (241008) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (241018) MAIN: -------------------------------[0m
+[0;32mI (241018) MAIN: SENSOR 2[0m
+[0;32mI (241018) MAIN: RAW: 2610[0m
+[0;32mI (241018) MAIN: Tensao: 2285 mV[0m
+[0;32mI (241028) MAIN: Corrente: 15.58 mA[0m
+[0;32mI (241028) MAIN: Porcentagem: 72.4 %[0m
+[0;32mI (242028) MAIN: -------------------------------[0m
+[0;32mI (242028) MAIN: SENSOR 1[0m
+[0;32mI (242028) MAIN: RAW: 361[0m
+[0;32mI (242028) MAIN: Tensao: 438 mV[0m
+[0;32mI (242028) MAIN: Corrente: 2.99 mA[0m
+[0;32mI (242028) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (242028) MAIN: -------------------------------[0m
+[0;32mI (242038) MAIN: SENSOR 2[0m
+[0;32mI (242038) MAIN: RAW: 1374[0m
+[0;32mI (242038) MAIN: Tensao: 1270 mV[0m
+[0;32mI (242048) MAIN: Corrente: 8.66 mA[0m
+[0;32mI (242048) MAIN: Porcentagem: 29.1 %[0m
+[0;32mI (243048) MAIN: -------------------------------[0m
+[0;32mI (243048) MAIN: SENSOR 1[0m
+[0;32mI (243048) MAIN: RAW: 2714[0m
+[0;32mI (243048) MAIN: Tensao: 2370 mV[0m
+[0;32mI (243048) MAIN: Corrente: 16.16 mA[0m
+[0;32mI (243048) MAIN: Porcentagem: 76.0 %[0m
+[0;32mI (243058) MAIN: -------------------------------[0m
+[0;32mI (243058) MAIN: SENSOR 2[0m
+[0;32mI (243058) MAIN: RAW: 2564[0m
+[0;32mI (243058) MAIN: Tensao: 2247 mV[0m
+[0;32mI (243068) MAIN: Corrente: 15.32 mA[0m
+[0;32mI (243068) MAIN: Porcentagem: 70.8 %[0m
+[0;32mI (244068) MAIN: -------------------------------[0m
+[0;32mI (244068) MAIN: SENSOR 1[0m
+[0;32mI (244068) MAIN: RAW: 519[0m
+[0;32mI (244068) MAIN: Tensao: 568 mV[0m
+[0;32mI (244068) MAIN: Corrente: 3.87 mA[0m
+[0;32mI (244068) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (244068) MAIN: -------------------------------[0m
+[0;32mI (244078) MAIN: SENSOR 2[0m
+[0;32mI (244078) MAIN: RAW: 3150[0m
+[0;32mI (244078) MAIN: Tensao: 2681 mV[0m
+[0;32mI (244088) MAIN: Corrente: 18.28 mA[0m
+[0;32mI (244088) MAIN: Porcentagem: 89.2 %[0m
+[0;32mI (245088) MAIN: -------------------------------[0m
+[0;32mI (245088) MAIN: SENSOR 1[0m
+[0;32mI (245088) MAIN: RAW: 49[0m
+[0;32mI (245088) MAIN: Tensao: 182 mV[0m
+[0;32mI (245088) MAIN: Corrente: 1.24 mA[0m
+[0;32mI (245088) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (245088) MAIN: -------------------------------[0m
+[0;32mI (245098) MAIN: SENSOR 2[0m
+[0;32mI (245098) MAIN: RAW: 1355[0m
+[0;32mI (245098) MAIN: Tensao: 1254 mV[0m
+[0;32mI (245108) MAIN: Corrente: 8.55 mA[0m
+[0;32mI (245108) MAIN: Porcentagem: 28.4 %[0m
+[0;32mI (246108) MAIN: -------------------------------[0m
+[0;32mI (246108) MAIN: SENSOR 1[0m
+[0;32mI (246108) MAIN: RAW: 53[0m
+[0;32mI (246108) MAIN: Tensao: 186 mV[0m
+[0;32mI (246108) MAIN: Corrente: 1.27 mA[0m
+[0;32mI (246108) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (246108) MAIN: -------------------------------[0m
+[0;32mI (246118) MAIN: SENSOR 2[0m
+[0;32mI (246118) MAIN: RAW: 495[0m
+[0;32mI (246118) MAIN: Tensao: 548 mV[0m
+[0;32mI (246128) MAIN: Corrente: 3.74 mA[0m
+[0;32mI (246128) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (247128) MAIN: -------------------------------[0m
+[0;32mI (247128) MAIN: SENSOR 1[0m
+[0;32mI (247128) MAIN: RAW: 3847[0m
+[0;32mI (247128) MAIN: Tensao: 3045 mV[0m
+[0;32mI (247128) MAIN: Corrente: 20.76 mA[0m
+[0;32mI (247128) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (247138) MAIN: -------------------------------[0m
+[0;32mI (247138) MAIN: SENSOR 2[0m
+[0;32mI (247138) MAIN: RAW: 2616[0m
+[0;32mI (247138) MAIN: Tensao: 2290 mV[0m
+[0;32mI (247148) MAIN: Corrente: 15.61 mA[0m
+[0;32mI (247148) MAIN: Porcentagem: 72.6 %[0m
+[0;32mI (248148) MAIN: -------------------------------[0m
+[0;32mI (248148) MAIN: SENSOR 1[0m
+[0;32mI (248148) MAIN: RAW: 399[0m
+[0;32mI (248148) MAIN: Tensao: 470 mV[0m
+[0;32mI (248148) MAIN: Corrente: 3.20 mA[0m
+[0;32mI (248148) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (248148) MAIN: -------------------------------[0m
+[0;32mI (248158) MAIN: SENSOR 2[0m
+[0;32mI (248158) MAIN: RAW: 1462[0m
+[0;32mI (248158) MAIN: Tensao: 1342 mV[0m
+[0;32mI (248168) MAIN: Corrente: 9.15 mA[0m
+[0;32mI (248168) MAIN: Porcentagem: 32.2 %[0m
+[0;32mI (249168) MAIN: -------------------------------[0m
+[0;32mI (249168) MAIN: SENSOR 1[0m
+[0;32mI (249168) MAIN: RAW: 3484[0m
+[0;32mI (249168) MAIN: Tensao: 2873 mV[0m
+[0;32mI (249168) MAIN: Corrente: 19.59 mA[0m
+[0;32mI (249168) MAIN: Porcentagem: 97.4 %[0m
+[0;32mI (249178) MAIN: -------------------------------[0m
+[0;32mI (249178) MAIN: SENSOR 2[0m
+[0;32mI (249178) MAIN: RAW: 1563[0m
+[0;32mI (249178) MAIN: Tensao: 1425 mV[0m
+[0;32mI (249188) MAIN: Corrente: 9.72 mA[0m
+[0;32mI (249188) MAIN: Porcentagem: 35.7 %[0m
+[0;32mI (250188) MAIN: -------------------------------[0m
+[0;32mI (250188) MAIN: SENSOR 1[0m
+[0;32mI (250188) MAIN: RAW: 394[0m
+[0;32mI (250188) MAIN: Tensao: 465 mV[0m
+[0;32mI (250188) MAIN: Corrente: 3.17 mA[0m
+[0;32mI (250188) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (250188) MAIN: -------------------------------[0m
+[0;32mI (250198) MAIN: SENSOR 2[0m
+[0;32mI (250198) MAIN: RAW: 2735[0m
+[0;32mI (250198) MAIN: Tensao: 2387 mV[0m
+[0;32mI (250208) MAIN: Corrente: 16.27 mA[0m
+[0;32mI (250208) MAIN: Porcentagem: 76.7 %[0m
+[0;32mI (251208) MAIN: -------------------------------[0m
+[0;32mI (251208) MAIN: SENSOR 1[0m
+[0;32mI (251208) MAIN: RAW: 57[0m
+[0;32mI (251208) MAIN: Tensao: 189 mV[0m
+[0;32mI (251208) MAIN: Corrente: 1.29 mA[0m
+[0;32mI (251208) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (251208) MAIN: -------------------------------[0m
+[0;32mI (251218) MAIN: SENSOR 2[0m
+[0;32mI (251218) MAIN: RAW: 605[0m
+[0;32mI (251218) MAIN: Tensao: 639 mV[0m
+[0;32mI (251228) MAIN: Corrente: 4.36 mA[0m
+[0;32mI (251228) MAIN: Porcentagem: 2.2 %[0m
+[0;32mI (252228) MAIN: -------------------------------[0m
+[0;32mI (252228) MAIN: SENSOR 1[0m
+[0;32mI (252228) MAIN: RAW: 18[0m
+[0;32mI (252228) MAIN: Tensao: 157 mV[0m
+[0;32mI (252228) MAIN: Corrente: 1.07 mA[0m
+[0;32mI (252228) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (252228) MAIN: -------------------------------[0m
+[0;32mI (252238) MAIN: SENSOR 2[0m
+[0;32mI (252238) MAIN: RAW: 2436[0m
+[0;32mI (252238) MAIN: Tensao: 2142 mV[0m
+[0;32mI (252248) MAIN: Corrente: 14.60 mA[0m
+[0;32mI (252248) MAIN: Porcentagem: 66.3 %[0m

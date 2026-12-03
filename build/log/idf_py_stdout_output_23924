@@ -1,0 +1,2049 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=206ech (132844) map[0m
+[0;32mI (118) esp_image: segment 1: paddr=00030714 vaddr=3ffb0000 size=04658h ( 18008) load[0m
+[0;32mI (125) esp_image: segment 2: paddr=00034d74 vaddr=40080000 size=0b2a4h ( 45732) load[0m
+[0;32mI (144) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a49d8h (674264) map[0m
+[0;32mI (385) esp_image: segment 4: paddr=000e4a00 vaddr=4008b2a4 size=0a4c0h ( 42176) load[0m
+[0;32mI (402) esp_image: segment 5: paddr=000eeec8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (414) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (414) boot: Disabling RNG early entropy source...[0m
+[0;32mI (424) cpu_start: Multicore app[0m
+[0;32mI (432) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (433) cpu_start: Pro cpu start user code[0m
+[0;32mI (433) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (435) app_init: Application information:[0m
+[0;32mI (438) app_init: Project name:     app-template[0m
+[0;32mI (443) app_init: App version:      1[0m
+[0;32mI (446) app_init: Compile time:     Nov 25 2026 08:28:47[0m
+[0;32mI (451) app_init: ELF file SHA256:  6e50207c6...[0m
+[0;32mI (455) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (459) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (463) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (467) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (471) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (477) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (482) heap_init: At 3FFB97A0 len 00026860 (154 KiB): DRAM[0m
+[0;32mI (487) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (493) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (498) heap_init: At 40095764 len 0000A89C (42 KiB): IRAM[0m
+[0;32mI (505) spi_flash: detected chip: generic[0m
+[0;32mI (507) spi_flash: flash io: dio[0m
+[0;33mW (510) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (524) main_task: Started on CPU0[0m
+[0;32mI (524) main_task: Calling app_main()[0m
+[0;32mI (524) MEDIDOR_WIFI: ==================================[0m
+[0;32mI (524) MEDIDOR_WIFI:        MEDIDOR 4-20 mA[0m
+[0;32mI (534) MEDIDOR_WIFI:        SHUNT: 150 OHMS[0m
+[0;32mI (534) MEDIDOR_WIFI: ==================================[0m
+[0;32mI (564) MEDIDOR_WIFI: Inicializando ADC...[0m
+[0;32mI (564) ADC: Calibracao ADC ativada![0m
+[0;32mI (564) ADC: ADC inicializado nos GPIO34 e GPIO35![0m
+[0;32mI (564) MEDIDOR_WIFI: ADC pronto![0m
+[0;32mI (574) MEDIDOR_WIFI: Inicializando Wi-Fi...[0m
+[0;32mI (584) wifi:wifi driver task: 3ffc12cc, prio:23, stack:6656, core=0[0m
+[0;32mI (594) wifi:wifi firmware version: e12a754[0m
+[0;32mI (594) wifi:wifi certification version: v7.0[0m
+[0;32mI (594) wifi:config NVS flash: enabled[0m
+[0;32mI (594) wifi:config nano formatting: disabled[0m
+[0;32mI (604) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (604) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (614) wifi:Init management short buffer num: 32[0m
+[0;32mI (614) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (614) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (624) wifi:Init static rx buffer num: 10[0m
+[0;32mI (624) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi_init: rx ba win: 6[0m
+[0;32mI (634) wifi_init: accept mbox: 6[0m
+[0;32mI (634) wifi_init: tcpip mbox: 32[0m
+[0;32mI (634) wifi_init: udp mbox: 6[0m
+[0;32mI (644) wifi_init: tcp mbox: 6[0m
+[0;32mI (644) wifi_init: tcp tx win: 5760[0m
+[0;32mI (644) wifi_init: tcp rx win: 5760[0m
+[0;32mI (654) wifi_init: tcp mss: 1440[0m
+[0;32mI (654) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (654) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (704) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (784) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (814) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (814) wifi:enable tsf[0m
+[0;32mI (814) MEDIDOR_WIFI: Wi-Fi inicializado![0m
+[0;32mI (814) MEDIDOR_WIFI: Conectando ao Wi-Fi...[0m
+[0;32mI (824) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (834) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (834) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (834) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (834) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (834) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (1134) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (1134) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (1134) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (1144) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (1144) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (1144) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (1414) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1434) wifi:Association refused temporarily time 998, comeback time 1098 (TUs)[0m
+[0;32mI (2414) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (2414) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (2414) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (2414) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (2424) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (2424) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (2424) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (2434) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (2434) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (2434) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (2554) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3204) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3214) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3264) wifi:connected with CLIP-2.4GHZ, aid = 12, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3264) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -61, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3284) wifi:pm start, type: 1[0m
+
+[0;32mI (3284) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3304) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3324) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3444) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (3444) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (3444) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (3444) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (3454) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (3454) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (3454) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (3464) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (3464) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (3464) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (3584) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4344) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4344) MEDIDOR_WIFI: Wi-Fi conectado! IP: 172.16.1.157[0m
+[0;32mI (4344) MEDIDOR_WIFI: Cliente MQTT iniciado![0m
+[0;32mI (4474) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (4474) MEDIDOR_WIFI: RAW: 1[0m
+[0;32mI (4474) MEDIDOR_WIFI: Tensao: 0.143 V[0m
+[0;32mI (4474) MEDIDOR_WIFI: Corrente: 0.953 mA[0m
+[0;32mI (4484) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (4484) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (4484) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (4494) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (4494) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (4494) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (4604) MEDIDOR_WIFI: MQTT conectado![0m
+[0;32mI (5504) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (5504) MEDIDOR_WIFI: RAW: 1[0m
+[0;32mI (5504) MEDIDOR_WIFI: Tensao: 0.143 V[0m
+[0;32mI (5504) MEDIDOR_WIFI: Corrente: 0.953 mA[0m
+[0;32mI (5514) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (5514) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (5514) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (5524) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (5524) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (5524) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (5534) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (6534) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (6534) MEDIDOR_WIFI: RAW: 1[0m
+[0;32mI (6534) MEDIDOR_WIFI: Tensao: 0.143 V[0m
+[0;32mI (6534) MEDIDOR_WIFI: Corrente: 0.953 mA[0m
+[0;32mI (6544) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (6544) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (6544) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (6554) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (6554) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (6554) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (6564) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (7564) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (7564) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (7564) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (7564) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (7574) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (7574) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (7574) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (7584) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (7584) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (7584) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (7594) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (8594) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (8594) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (8594) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (8594) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (8604) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (8604) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (8604) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (8614) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (8614) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (8614) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (8624) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (9624) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (9624) MEDIDOR_WIFI: RAW: 1[0m
+[0;32mI (9624) MEDIDOR_WIFI: Tensao: 0.143 V[0m
+[0;32mI (9624) MEDIDOR_WIFI: Corrente: 0.953 mA[0m
+[0;32mI (9634) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (9634) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (9634) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (9644) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (9644) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (9644) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (9654) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (10664) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (10664) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (10664) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (10674) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (10674) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (10674) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (10684) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (10684) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (10684) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (10694) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (10704) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (11704) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (11704) MEDIDOR_WIFI: RAW: 1[0m
+[0;32mI (11704) MEDIDOR_WIFI: Tensao: 0.143 V[0m
+[0;32mI (11704) MEDIDOR_WIFI: Corrente: 0.953 mA[0m
+[0;32mI (11714) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (11714) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (11714) MEDIDOR_WIFI: RAW: 2[0m
+[0;32mI (11724) MEDIDOR_WIFI: Tensao: 0.144 V[0m
+[0;32mI (11724) MEDIDOR_WIFI: Corrente: 0.960 mA[0m
+[0;32mI (11724) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (11734) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (12734) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (12734) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (12734) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (12734) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (12744) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (12744) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (12744) MEDIDOR_WIFI: RAW: 2[0m
+[0;32mI (12754) MEDIDOR_WIFI: Tensao: 0.144 V[0m
+[0;32mI (12754) MEDIDOR_WIFI: Corrente: 0.960 mA[0m
+[0;32mI (12754) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (12764) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (13774) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (13774) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (13774) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (13774) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (13784) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (13784) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (13784) MEDIDOR_WIFI: RAW: 2[0m
+[0;32mI (13794) MEDIDOR_WIFI: Tensao: 0.144 V[0m
+[0;32mI (13794) MEDIDOR_WIFI: Corrente: 0.960 mA[0m
+[0;32mI (13794) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (13804) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (14804) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (14804) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (14804) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (14804) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (14814) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (14814) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (14814) MEDIDOR_WIFI: RAW: 21[0m
+[0;32mI (14824) MEDIDOR_WIFI: Tensao: 0.159 V[0m
+[0;32mI (14824) MEDIDOR_WIFI: Corrente: 1.060 mA[0m
+[0;32mI (14824) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (14834) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (15844) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (15844) MEDIDOR_WIFI: RAW: 344[0m
+[0;32mI (15844) MEDIDOR_WIFI: Tensao: 0.424 V[0m
+[0;32mI (15844) MEDIDOR_WIFI: Corrente: 2.827 mA[0m
+[0;32mI (15854) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (15854) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (15854) MEDIDOR_WIFI: RAW: 828[0m
+[0;32mI (15864) MEDIDOR_WIFI: Tensao: 0.822 V[0m
+[0;32mI (15864) MEDIDOR_WIFI: Corrente: 5.480 mA[0m
+[0;32mI (15874) MEDIDOR_WIFI: Porcentagem: 9.25 %[0m
+[0;32mI (15874) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (16874) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (16874) MEDIDOR_WIFI: RAW: 275[0m
+[0;32mI (16874) MEDIDOR_WIFI: Tensao: 0.368 V[0m
+[0;32mI (16874) MEDIDOR_WIFI: Corrente: 2.453 mA[0m
+[0;32mI (16884) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (16884) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (16884) MEDIDOR_WIFI: RAW: 1166[0m
+[0;32mI (16894) MEDIDOR_WIFI: Tensao: 1.099 V[0m
+[0;32mI (16894) MEDIDOR_WIFI: Corrente: 7.327 mA[0m
+[0;32mI (16904) MEDIDOR_WIFI: Porcentagem: 20.79 %[0m
+[0;32mI (16904) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (17904) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (17904) MEDIDOR_WIFI: RAW: 220[0m
+[0;32mI (17904) MEDIDOR_WIFI: Tensao: 0.323 V[0m
+[0;32mI (17904) MEDIDOR_WIFI: Corrente: 2.153 mA[0m
+[0;32mI (17914) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (17914) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (17914) MEDIDOR_WIFI: RAW: 1009[0m
+[0;32mI (17924) MEDIDOR_WIFI: Tensao: 0.970 V[0m
+[0;32mI (17924) MEDIDOR_WIFI: Corrente: 6.467 mA[0m
+[0;32mI (17934) MEDIDOR_WIFI: Porcentagem: 15.42 %[0m
+[0;32mI (17944) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (18944) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (18944) MEDIDOR_WIFI: RAW: 741[0m
+[0;32mI (18944) MEDIDOR_WIFI: Tensao: 0.750 V[0m
+[0;32mI (18944) MEDIDOR_WIFI: Corrente: 5.000 mA[0m
+[0;32mI (18954) MEDIDOR_WIFI: Porcentagem: 6.25 %[0m
+[0;32mI (18954) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (18954) MEDIDOR_WIFI: RAW: 1623[0m
+[0;32mI (18964) MEDIDOR_WIFI: Tensao: 1.475 V[0m
+[0;32mI (18964) MEDIDOR_WIFI: Corrente: 9.833 mA[0m
+[0;32mI (18974) MEDIDOR_WIFI: Porcentagem: 36.46 %[0m
+[0;32mI (18984) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (19984) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (19984) MEDIDOR_WIFI: RAW: 1019[0m
+[0;32mI (19984) MEDIDOR_WIFI: Tensao: 0.979 V[0m
+[0;32mI (19984) MEDIDOR_WIFI: Corrente: 6.527 mA[0m
+[0;32mI (19994) MEDIDOR_WIFI: Porcentagem: 15.79 %[0m
+[0;32mI (19994) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (20004) MEDIDOR_WIFI: RAW: 1321[0m
+[0;32mI (20004) MEDIDOR_WIFI: Tensao: 1.227 V[0m
+[0;32mI (20004) MEDIDOR_WIFI: Corrente: 8.180 mA[0m
+[0;32mI (20014) MEDIDOR_WIFI: Porcentagem: 26.13 %[0m
+[0;32mI (20024) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (21024) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (21024) MEDIDOR_WIFI: RAW: 826[0m
+[0;32mI (21024) MEDIDOR_WIFI: Tensao: 0.820 V[0m
+[0;32mI (21024) MEDIDOR_WIFI: Corrente: 5.467 mA[0m
+[0;32mI (21034) MEDIDOR_WIFI: Porcentagem: 9.17 %[0m
+[0;32mI (21034) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (21044) MEDIDOR_WIFI: RAW: 1848[0m
+[0;32mI (21044) MEDIDOR_WIFI: Tensao: 1.659 V[0m
+[0;32mI (21044) MEDIDOR_WIFI: Corrente: 11.060 mA[0m
+[0;32mI (21054) MEDIDOR_WIFI: Porcentagem: 44.13 %[0m
+[0;32mI (21064) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (22064) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (22064) MEDIDOR_WIFI: RAW: 1371[0m
+[0;32mI (22064) MEDIDOR_WIFI: Tensao: 1.268 V[0m
+[0;32mI (22064) MEDIDOR_WIFI: Corrente: 8.453 mA[0m
+[0;32mI (22074) MEDIDOR_WIFI: Porcentagem: 27.83 %[0m
+[0;32mI (22074) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (22074) MEDIDOR_WIFI: RAW: 1713[0m
+[0;32mI (22084) MEDIDOR_WIFI: Tensao: 1.548 V[0m
+[0;32mI (22084) MEDIDOR_WIFI: Corrente: 10.320 mA[0m
+[0;32mI (22094) MEDIDOR_WIFI: Porcentagem: 39.50 %[0m
+[0;32mI (22104) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (23104) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (23104) MEDIDOR_WIFI: RAW: 1097[0m
+[0;32mI (23104) MEDIDOR_WIFI: Tensao: 1.043 V[0m
+[0;32mI (23104) MEDIDOR_WIFI: Corrente: 6.953 mA[0m
+[0;32mI (23114) MEDIDOR_WIFI: Porcentagem: 18.46 %[0m
+[0;32mI (23114) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (23114) MEDIDOR_WIFI: RAW: 1656[0m
+[0;32mI (23124) MEDIDOR_WIFI: Tensao: 1.502 V[0m
+[0;32mI (23124) MEDIDOR_WIFI: Corrente: 10.013 mA[0m
+[0;32mI (23134) MEDIDOR_WIFI: Porcentagem: 37.58 %[0m
+[0;32mI (23134) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (24144) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (24144) MEDIDOR_WIFI: RAW: 1222[0m
+[0;32mI (24144) MEDIDOR_WIFI: Tensao: 1.145 V[0m
+[0;32mI (24144) MEDIDOR_WIFI: Corrente: 7.633 mA[0m
+[0;32mI (24154) MEDIDOR_WIFI: Porcentagem: 22.71 %[0m
+[0;32mI (24154) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (24154) MEDIDOR_WIFI: RAW: 2040[0m
+[0;32mI (24164) MEDIDOR_WIFI: Tensao: 1.817 V[0m
+[0;32mI (24164) MEDIDOR_WIFI: Corrente: 12.113 mA[0m
+[0;32mI (24174) MEDIDOR_WIFI: Porcentagem: 50.71 %[0m
+[0;32mI (24184) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (25184) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (25184) MEDIDOR_WIFI: RAW: 978[0m
+[0;32mI (25184) MEDIDOR_WIFI: Tensao: 0.945 V[0m
+[0;32mI (25184) MEDIDOR_WIFI: Corrente: 6.300 mA[0m
+[0;32mI (25194) MEDIDOR_WIFI: Porcentagem: 14.38 %[0m
+[0;32mI (25194) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (25194) MEDIDOR_WIFI: RAW: 1680[0m
+[0;32mI (25204) MEDIDOR_WIFI: Tensao: 1.521 V[0m
+[0;32mI (25204) MEDIDOR_WIFI: Corrente: 10.140 mA[0m
+[0;32mI (25214) MEDIDOR_WIFI: Porcentagem: 38.38 %[0m
+[0;32mI (25224) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (26224) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (26224) MEDIDOR_WIFI: RAW: 1336[0m
+[0;32mI (26224) MEDIDOR_WIFI: Tensao: 1.239 V[0m
+[0;32mI (26224) MEDIDOR_WIFI: Corrente: 8.260 mA[0m
+[0;32mI (26234) MEDIDOR_WIFI: Porcentagem: 26.63 %[0m
+[0;32mI (26234) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (26244) MEDIDOR_WIFI: RAW: 2107[0m
+[0;32mI (26244) MEDIDOR_WIFI: Tensao: 1.872 V[0m
+[0;32mI (26244) MEDIDOR_WIFI: Corrente: 12.480 mA[0m
+[0;32mI (26254) MEDIDOR_WIFI: Porcentagem: 53.00 %[0m
+[0;32mI (26264) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (27264) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (27264) MEDIDOR_WIFI: RAW: 1495[0m
+[0;32mI (27264) MEDIDOR_WIFI: Tensao: 1.369 V[0m
+[0;32mI (27264) MEDIDOR_WIFI: Corrente: 9.127 mA[0m
+[0;32mI (27274) MEDIDOR_WIFI: Porcentagem: 32.04 %[0m
+[0;32mI (27274) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (27274) MEDIDOR_WIFI: RAW: 1708[0m
+[0;32mI (27284) MEDIDOR_WIFI: Tensao: 1.544 V[0m
+[0;32mI (27284) MEDIDOR_WIFI: Corrente: 10.293 mA[0m
+[0;32mI (27294) MEDIDOR_WIFI: Porcentagem: 39.33 %[0m
+[0;32mI (27304) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (28304) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (28304) MEDIDOR_WIFI: RAW: 1196[0m
+[0;32mI (28304) MEDIDOR_WIFI: Tensao: 1.124 V[0m
+[0;32mI (28304) MEDIDOR_WIFI: Corrente: 7.493 mA[0m
+[0;32mI (28314) MEDIDOR_WIFI: Porcentagem: 21.83 %[0m
+[0;32mI (28314) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (28314) MEDIDOR_WIFI: RAW: 2141[0m
+[0;32mI (28324) MEDIDOR_WIFI: Tensao: 1.900 V[0m
+[0;32mI (28324) MEDIDOR_WIFI: Corrente: 12.667 mA[0m
+[0;32mI (28334) MEDIDOR_WIFI: Porcentagem: 54.17 %[0m
+[0;32mI (28344) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (29344) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (29344) MEDIDOR_WIFI: RAW: 1776[0m
+[0;32mI (29344) MEDIDOR_WIFI: Tensao: 1.600 V[0m
+[0;32mI (29344) MEDIDOR_WIFI: Corrente: 10.667 mA[0m
+[0;32mI (29354) MEDIDOR_WIFI: Porcentagem: 41.67 %[0m
+[0;32mI (29354) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (29364) MEDIDOR_WIFI: RAW: 1838[0m
+[0;32mI (29364) MEDIDOR_WIFI: Tensao: 1.651 V[0m
+[0;32mI (29364) MEDIDOR_WIFI: Corrente: 11.007 mA[0m
+[0;32mI (29374) MEDIDOR_WIFI: Porcentagem: 43.79 %[0m
+[0;32mI (29384) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (30384) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (30384) MEDIDOR_WIFI: RAW: 1420[0m
+[0;32mI (30384) MEDIDOR_WIFI: Tensao: 1.308 V[0m
+[0;32mI (30384) MEDIDOR_WIFI: Corrente: 8.720 mA[0m
+[0;32mI (30394) MEDIDOR_WIFI: Porcentagem: 29.50 %[0m
+[0;32mI (30394) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (30394) MEDIDOR_WIFI: RAW: 1857[0m
+[0;32mI (30404) MEDIDOR_WIFI: Tensao: 1.667 V[0m
+[0;32mI (30404) MEDIDOR_WIFI: Corrente: 11.113 mA[0m
+[0;32mI (30414) MEDIDOR_WIFI: Porcentagem: 44.46 %[0m
+[0;32mI (30424) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (31424) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (31424) MEDIDOR_WIFI: RAW: 1520[0m
+[0;32mI (31424) MEDIDOR_WIFI: Tensao: 1.390 V[0m
+[0;32mI (31424) MEDIDOR_WIFI: Corrente: 9.267 mA[0m
+[0;32mI (31434) MEDIDOR_WIFI: Porcentagem: 32.92 %[0m
+[0;32mI (31434) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (31434) MEDIDOR_WIFI: RAW: 2119[0m
+[0;32mI (31444) MEDIDOR_WIFI: Tensao: 1.882 V[0m
+[0;32mI (31444) MEDIDOR_WIFI: Corrente: 12.547 mA[0m
+[0;32mI (31454) MEDIDOR_WIFI: Porcentagem: 53.42 %[0m
+[0;32mI (31464) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (32464) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (32464) MEDIDOR_WIFI: RAW: 1216[0m
+[0;32mI (32464) MEDIDOR_WIFI: Tensao: 1.140 V[0m
+[0;32mI (32464) MEDIDOR_WIFI: Corrente: 7.600 mA[0m
+[0;32mI (32474) MEDIDOR_WIFI: Porcentagem: 22.50 %[0m
+[0;32mI (32474) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (32474) MEDIDOR_WIFI: RAW: 1796[0m
+[0;32mI (32484) MEDIDOR_WIFI: Tensao: 1.617 V[0m
+[0;32mI (32484) MEDIDOR_WIFI: Corrente: 10.780 mA[0m
+[0;32mI (32494) MEDIDOR_WIFI: Porcentagem: 42.38 %[0m
+[0;32mI (32504) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (33504) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (33504) MEDIDOR_WIFI: RAW: 1451[0m
+[0;32mI (33504) MEDIDOR_WIFI: Tensao: 1.333 V[0m
+[0;32mI (33504) MEDIDOR_WIFI: Corrente: 8.887 mA[0m
+[0;32mI (33514) MEDIDOR_WIFI: Porcentagem: 30.54 %[0m
+[0;32mI (33514) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (33524) MEDIDOR_WIFI: RAW: 2157[0m
+[0;32mI (33524) MEDIDOR_WIFI: Tensao: 1.913 V[0m
+[0;32mI (33524) MEDIDOR_WIFI: Corrente: 12.753 mA[0m
+[0;32mI (33534) MEDIDOR_WIFI: Porcentagem: 54.71 %[0m
+[0;32mI (33544) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (34544) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (34544) MEDIDOR_WIFI: RAW: 1403[0m
+[0;32mI (34544) MEDIDOR_WIFI: Tensao: 1.294 V[0m
+[0;32mI (34544) MEDIDOR_WIFI: Corrente: 8.627 mA[0m
+[0;32mI (34554) MEDIDOR_WIFI: Porcentagem: 28.92 %[0m
+[0;32mI (34554) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (34554) MEDIDOR_WIFI: RAW: 1740[0m
+[0;32mI (34564) MEDIDOR_WIFI: Tensao: 1.571 V[0m
+[0;32mI (34564) MEDIDOR_WIFI: Corrente: 10.473 mA[0m
+[0;32mI (34574) MEDIDOR_WIFI: Porcentagem: 40.46 %[0m
+[0;32mI (34574) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (35584) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (35584) MEDIDOR_WIFI: RAW: 1161[0m
+[0;32mI (35584) MEDIDOR_WIFI: Tensao: 1.095 V[0m
+[0;32mI (35584) MEDIDOR_WIFI: Corrente: 7.300 mA[0m
+[0;32mI (35594) MEDIDOR_WIFI: Porcentagem: 20.63 %[0m
+[0;32mI (35594) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (35594) MEDIDOR_WIFI: RAW: 2190[0m
+[0;32mI (35604) MEDIDOR_WIFI: Tensao: 1.940 V[0m
+[0;32mI (35604) MEDIDOR_WIFI: Corrente: 12.933 mA[0m
+[0;32mI (35614) MEDIDOR_WIFI: Porcentagem: 55.83 %[0m
+[0;32mI (35624) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (36624) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (36624) MEDIDOR_WIFI: RAW: 1724[0m
+[0;32mI (36624) MEDIDOR_WIFI: Tensao: 1.557 V[0m
+[0;32mI (36624) MEDIDOR_WIFI: Corrente: 10.380 mA[0m
+[0;32mI (36634) MEDIDOR_WIFI: Porcentagem: 39.88 %[0m
+[0;32mI (36634) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (36634) MEDIDOR_WIFI: RAW: 1832[0m
+[0;32mI (36644) MEDIDOR_WIFI: Tensao: 1.646 V[0m
+[0;32mI (36644) MEDIDOR_WIFI: Corrente: 10.973 mA[0m
+[0;32mI (36654) MEDIDOR_WIFI: Porcentagem: 43.58 %[0m
+[0;32mI (36664) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (37664) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (37664) MEDIDOR_WIFI: RAW: 1380[0m
+[0;32mI (37664) MEDIDOR_WIFI: Tensao: 1.275 V[0m
+[0;32mI (37664) MEDIDOR_WIFI: Corrente: 8.500 mA[0m
+[0;32mI (37674) MEDIDOR_WIFI: Porcentagem: 28.12 %[0m
+[0;32mI (37674) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (37674) MEDIDOR_WIFI: RAW: 1940[0m
+[0;32mI (37684) MEDIDOR_WIFI: Tensao: 1.735 V[0m
+[0;32mI (37684) MEDIDOR_WIFI: Corrente: 11.567 mA[0m
+[0;32mI (37694) MEDIDOR_WIFI: Porcentagem: 47.29 %[0m
+[0;32mI (37704) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (38704) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (38704) MEDIDOR_WIFI: RAW: 1370[0m
+[0;32mI (38704) MEDIDOR_WIFI: Tensao: 1.267 V[0m
+[0;32mI (38704) MEDIDOR_WIFI: Corrente: 8.447 mA[0m
+[0;32mI (38714) MEDIDOR_WIFI: Porcentagem: 27.79 %[0m
+[0;32mI (38714) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (38714) MEDIDOR_WIFI: RAW: 2118[0m
+[0;32mI (38724) MEDIDOR_WIFI: Tensao: 1.881 V[0m
+[0;32mI (38724) MEDIDOR_WIFI: Corrente: 12.540 mA[0m
+[0;32mI (38734) MEDIDOR_WIFI: Porcentagem: 53.38 %[0m
+[0;32mI (38744) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (39744) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (39744) MEDIDOR_WIFI: RAW: 1096[0m
+[0;32mI (39744) MEDIDOR_WIFI: Tensao: 1.042 V[0m
+[0;32mI (39754) MEDIDOR_WIFI: Corrente: 6.947 mA[0m
+[0;32mI (39754) MEDIDOR_WIFI: Porcentagem: 18.42 %[0m
+[0;32mI (39754) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (39764) MEDIDOR_WIFI: RAW: 1946[0m
+[0;32mI (39764) MEDIDOR_WIFI: Tensao: 1.740 V[0m
+[0;32mI (39764) MEDIDOR_WIFI: Corrente: 11.600 mA[0m
+[0;32mI (39774) MEDIDOR_WIFI: Porcentagem: 47.50 %[0m
+[0;32mI (39784) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (40784) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (40784) MEDIDOR_WIFI: RAW: 1552[0m
+[0;32mI (40784) MEDIDOR_WIFI: Tensao: 1.416 V[0m
+[0;32mI (40784) MEDIDOR_WIFI: Corrente: 9.440 mA[0m
+[0;32mI (40794) MEDIDOR_WIFI: Porcentagem: 34.00 %[0m
+[0;32mI (40794) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (40794) MEDIDOR_WIFI: RAW: 2343[0m
+[0;32mI (40804) MEDIDOR_WIFI: Tensao: 2.066 V[0m
+[0;32mI (40804) MEDIDOR_WIFI: Corrente: 13.773 mA[0m
+[0;32mI (40814) MEDIDOR_WIFI: Porcentagem: 61.08 %[0m
+[0;32mI (40814) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (41824) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (41824) MEDIDOR_WIFI: RAW: 1467[0m
+[0;32mI (41824) MEDIDOR_WIFI: Tensao: 1.346 V[0m
+[0;32mI (41824) MEDIDOR_WIFI: Corrente: 8.973 mA[0m
+[0;32mI (41834) MEDIDOR_WIFI: Porcentagem: 31.08 %[0m
+[0;32mI (41834) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (41834) MEDIDOR_WIFI: RAW: 1887[0m
+[0;32mI (41844) MEDIDOR_WIFI: Tensao: 1.691 V[0m
+[0;32mI (41844) MEDIDOR_WIFI: Corrente: 11.273 mA[0m
+[0;32mI (41854) MEDIDOR_WIFI: Porcentagem: 45.46 %[0m
+[0;32mI (41864) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (42864) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (42864) MEDIDOR_WIFI: RAW: 1227[0m
+[0;32mI (42864) MEDIDOR_WIFI: Tensao: 1.149 V[0m
+[0;32mI (42864) MEDIDOR_WIFI: Corrente: 7.660 mA[0m
+[0;32mI (42874) MEDIDOR_WIFI: Porcentagem: 22.88 %[0m
+[0;32mI (42874) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (42874) MEDIDOR_WIFI: RAW: 2299[0m
+[0;32mI (42884) MEDIDOR_WIFI: Tensao: 2.030 V[0m
+[0;32mI (42884) MEDIDOR_WIFI: Corrente: 13.533 mA[0m
+[0;32mI (42894) MEDIDOR_WIFI: Porcentagem: 59.58 %[0m
+[0;32mI (42904) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (43904) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (43904) MEDIDOR_WIFI: RAW: 1796[0m
+[0;32mI (43904) MEDIDOR_WIFI: Tensao: 1.617 V[0m
+[0;32mI (43904) MEDIDOR_WIFI: Corrente: 10.780 mA[0m
+[0;32mI (43914) MEDIDOR_WIFI: Porcentagem: 42.38 %[0m
+[0;32mI (43914) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (43914) MEDIDOR_WIFI: RAW: 1943[0m
+[0;32mI (43924) MEDIDOR_WIFI: Tensao: 1.737 V[0m
+[0;32mI (43924) MEDIDOR_WIFI: Corrente: 11.580 mA[0m
+[0;32mI (43934) MEDIDOR_WIFI: Porcentagem: 47.38 %[0m
+[0;32mI (43944) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (44944) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (44944) MEDIDOR_WIFI: RAW: 1437[0m
+[0;32mI (44944) MEDIDOR_WIFI: Tensao: 1.322 V[0m
+[0;32mI (44944) MEDIDOR_WIFI: Corrente: 8.813 mA[0m
+[0;32mI (44954) MEDIDOR_WIFI: Porcentagem: 30.08 %[0m
+[0;32mI (44954) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (44954) MEDIDOR_WIFI: RAW: 1959[0m
+[0;32mI (44964) MEDIDOR_WIFI: Tensao: 1.750 V[0m
+[0;32mI (44964) MEDIDOR_WIFI: Corrente: 11.667 mA[0m
+[0;32mI (44974) MEDIDOR_WIFI: Porcentagem: 47.92 %[0m
+[0;32mI (44974) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (45974) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (45974) MEDIDOR_WIFI: RAW: 1149[0m
+[0;32mI (45974) MEDIDOR_WIFI: Tensao: 1.085 V[0m
+[0;32mI (45974) MEDIDOR_WIFI: Corrente: 7.233 mA[0m
+[0;32mI (45984) MEDIDOR_WIFI: Porcentagem: 20.21 %[0m
+[0;32mI (45984) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (45984) MEDIDOR_WIFI: RAW: 1608[0m
+[0;32mI (45994) MEDIDOR_WIFI: Tensao: 1.462 V[0m
+[0;32mI (45994) MEDIDOR_WIFI: Corrente: 9.747 mA[0m
+[0;32mI (46004) MEDIDOR_WIFI: Porcentagem: 35.92 %[0m
+[0;32mI (46004) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (47004) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (47004) MEDIDOR_WIFI: RAW: 1577[0m
+[0;32mI (47004) MEDIDOR_WIFI: Tensao: 1.437 V[0m
+[0;32mI (47004) MEDIDOR_WIFI: Corrente: 9.580 mA[0m
+[0;32mI (47014) MEDIDOR_WIFI: Porcentagem: 34.88 %[0m
+[0;32mI (47014) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (47014) MEDIDOR_WIFI: RAW: 1322[0m
+[0;32mI (47024) MEDIDOR_WIFI: Tensao: 1.227 V[0m
+[0;32mI (47024) MEDIDOR_WIFI: Corrente: 8.180 mA[0m
+[0;32mI (47034) MEDIDOR_WIFI: Porcentagem: 26.13 %[0m
+[0;32mI (47044) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (48044) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (48044) MEDIDOR_WIFI: RAW: 1263[0m
+[0;32mI (48044) MEDIDOR_WIFI: Tensao: 1.179 V[0m
+[0;32mI (48044) MEDIDOR_WIFI: Corrente: 7.860 mA[0m
+[0;32mI (48054) MEDIDOR_WIFI: Porcentagem: 24.12 %[0m
+[0;32mI (48054) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (48064) MEDIDOR_WIFI: RAW: 1848[0m
+[0;32mI (48064) MEDIDOR_WIFI: Tensao: 1.659 V[0m
+[0;32mI (48064) MEDIDOR_WIFI: Corrente: 11.060 mA[0m
+[0;32mI (48074) MEDIDOR_WIFI: Porcentagem: 44.13 %[0m
+[0;32mI (48084) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (49084) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (49084) MEDIDOR_WIFI: RAW: 1306[0m
+[0;32mI (49084) MEDIDOR_WIFI: Tensao: 1.214 V[0m
+[0;32mI (49084) MEDIDOR_WIFI: Corrente: 8.093 mA[0m
+[0;32mI (49094) MEDIDOR_WIFI: Porcentagem: 25.58 %[0m
+[0;32mI (49094) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (49094) MEDIDOR_WIFI: RAW: 2029[0m
+[0;32mI (49104) MEDIDOR_WIFI: Tensao: 1.808 V[0m
+[0;32mI (49104) MEDIDOR_WIFI: Corrente: 12.053 mA[0m
+[0;32mI (49114) MEDIDOR_WIFI: Porcentagem: 50.33 %[0m
+[0;32mI (49124) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (50124) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (50124) MEDIDOR_WIFI: RAW: 1045[0m
+[0;32mI (50124) MEDIDOR_WIFI: Tensao: 1.000 V[0m
+[0;32mI (50124) MEDIDOR_WIFI: Corrente: 6.667 mA[0m
+[0;32mI (50134) MEDIDOR_WIFI: Porcentagem: 16.67 %[0m
+[0;32mI (50134) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (50134) MEDIDOR_WIFI: RAW: 1711[0m
+[0;32mI (50144) MEDIDOR_WIFI: Tensao: 1.547 V[0m
+[0;32mI (50144) MEDIDOR_WIFI: Corrente: 10.313 mA[0m
+[0;32mI (50154) MEDIDOR_WIFI: Porcentagem: 39.46 %[0m
+[0;32mI (50164) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (51164) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (51164) MEDIDOR_WIFI: RAW: 1460[0m
+[0;32mI (51164) MEDIDOR_WIFI: Tensao: 1.341 V[0m
+[0;32mI (51164) MEDIDOR_WIFI: Corrente: 8.940 mA[0m
+[0;32mI (51174) MEDIDOR_WIFI: Porcentagem: 30.87 %[0m
+[0;32mI (51174) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (51174) MEDIDOR_WIFI: RAW: 2181[0m
+[0;32mI (51184) MEDIDOR_WIFI: Tensao: 1.933 V[0m
+[0;32mI (51184) MEDIDOR_WIFI: Corrente: 12.887 mA[0m
+[0;32mI (51194) MEDIDOR_WIFI: Porcentagem: 55.54 %[0m
+[0;32mI (51204) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (52204) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (52204) MEDIDOR_WIFI: RAW: 1650[0m
+[0;32mI (52204) MEDIDOR_WIFI: Tensao: 1.497 V[0m
+[0;32mI (52204) MEDIDOR_WIFI: Corrente: 9.980 mA[0m
+[0;32mI (52214) MEDIDOR_WIFI: Porcentagem: 37.37 %[0m
+[0;32mI (52214) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (52214) MEDIDOR_WIFI: RAW: 1769[0m
+[0;32mI (52224) MEDIDOR_WIFI: Tensao: 1.594 V[0m
+[0;32mI (52224) MEDIDOR_WIFI: Corrente: 10.627 mA[0m
+[0;32mI (52234) MEDIDOR_WIFI: Porcentagem: 41.42 %[0m
+[0;32mI (52244) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (53244) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (53244) MEDIDOR_WIFI: RAW: 1320[0m
+[0;32mI (53244) MEDIDOR_WIFI: Tensao: 1.226 V[0m
+[0;32mI (53244) MEDIDOR_WIFI: Corrente: 8.173 mA[0m
+[0;32mI (53254) MEDIDOR_WIFI: Porcentagem: 26.08 %[0m
+[0;32mI (53254) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (53254) MEDIDOR_WIFI: RAW: 2106[0m
+[0;32mI (53264) MEDIDOR_WIFI: Tensao: 1.871 V[0m
+[0;32mI (53264) MEDIDOR_WIFI: Corrente: 12.473 mA[0m
+[0;32mI (53274) MEDIDOR_WIFI: Porcentagem: 52.96 %[0m
+[0;32mI (53284) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (54284) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (54284) MEDIDOR_WIFI: RAW: 1439[0m
+[0;32mI (54284) MEDIDOR_WIFI: Tensao: 1.323 V[0m
+[0;32mI (54294) MEDIDOR_WIFI: Corrente: 8.820 mA[0m
+[0;32mI (54294) MEDIDOR_WIFI: Porcentagem: 30.12 %[0m
+[0;32mI (54294) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (54304) MEDIDOR_WIFI: RAW: 1909[0m
+[0;32mI (54304) MEDIDOR_WIFI: Tensao: 1.709 V[0m
+[0;32mI (54304) MEDIDOR_WIFI: Corrente: 11.393 mA[0m
+[0;32mI (54314) MEDIDOR_WIFI: Porcentagem: 46.21 %[0m
+[0;32mI (54324) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (55324) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (55324) MEDIDOR_WIFI: RAW: 1151[0m
+[0;32mI (55324) MEDIDOR_WIFI: Tensao: 1.087 V[0m
+[0;32mI (55324) MEDIDOR_WIFI: Corrente: 7.247 mA[0m
+[0;32mI (55334) MEDIDOR_WIFI: Porcentagem: 20.29 %[0m
+[0;32mI (55334) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (55344) MEDIDOR_WIFI: RAW: 1650[0m
+[0;32mI (55344) MEDIDOR_WIFI: Tensao: 1.497 V[0m
+[0;32mI (55344) MEDIDOR_WIFI: Corrente: 9.980 mA[0m
+[0;32mI (55354) MEDIDOR_WIFI: Porcentagem: 37.37 %[0m
+[0;32mI (55364) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (56364) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (56364) MEDIDOR_WIFI: RAW: 1504[0m
+[0;32mI (56364) MEDIDOR_WIFI: Tensao: 1.377 V[0m
+[0;32mI (56364) MEDIDOR_WIFI: Corrente: 9.180 mA[0m
+[0;32mI (56374) MEDIDOR_WIFI: Porcentagem: 32.38 %[0m
+[0;32mI (56374) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (56374) MEDIDOR_WIFI: RAW: 2133[0m
+[0;32mI (56384) MEDIDOR_WIFI: Tensao: 1.893 V[0m
+[0;32mI (56384) MEDIDOR_WIFI: Corrente: 12.620 mA[0m
+[0;32mI (56394) MEDIDOR_WIFI: Porcentagem: 53.88 %[0m
+[0;32mI (56404) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (57404) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (57404) MEDIDOR_WIFI: RAW: 1804[0m
+[0;32mI (57404) MEDIDOR_WIFI: Tensao: 1.623 V[0m
+[0;32mI (57404) MEDIDOR_WIFI: Corrente: 10.820 mA[0m
+[0;32mI (57414) MEDIDOR_WIFI: Porcentagem: 42.62 %[0m
+[0;32mI (57414) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (57414) MEDIDOR_WIFI: RAW: 1743[0m
+[0;32mI (57424) MEDIDOR_WIFI: Tensao: 1.573 V[0m
+[0;32mI (57424) MEDIDOR_WIFI: Corrente: 10.487 mA[0m
+[0;32mI (57434) MEDIDOR_WIFI: Porcentagem: 40.54 %[0m
+[0;32mI (57444) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (58444) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (58444) MEDIDOR_WIFI: RAW: 1443[0m
+[0;32mI (58444) MEDIDOR_WIFI: Tensao: 1.327 V[0m
+[0;32mI (58444) MEDIDOR_WIFI: Corrente: 8.847 mA[0m
+[0;32mI (58454) MEDIDOR_WIFI: Porcentagem: 30.29 %[0m
+[0;32mI (58454) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (58454) MEDIDOR_WIFI: RAW: 1924[0m
+[0;32mI (58464) MEDIDOR_WIFI: Tensao: 1.722 V[0m
+[0;32mI (58464) MEDIDOR_WIFI: Corrente: 11.480 mA[0m
+[0;32mI (58474) MEDIDOR_WIFI: Porcentagem: 46.75 %[0m
+[0;32mI (58484) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (59484) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (59484) MEDIDOR_WIFI: RAW: 1476[0m
+[0;32mI (59484) MEDIDOR_WIFI: Tensao: 1.354 V[0m
+[0;32mI (59484) MEDIDOR_WIFI: Corrente: 9.027 mA[0m
+[0;32mI (59494) MEDIDOR_WIFI: Porcentagem: 31.42 %[0m
+[0;32mI (59494) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (59494) MEDIDOR_WIFI: RAW: 2190[0m
+[0;32mI (59504) MEDIDOR_WIFI: Tensao: 1.940 V[0m
+[0;32mI (59504) MEDIDOR_WIFI: Corrente: 12.933 mA[0m
+[0;32mI (59514) MEDIDOR_WIFI: Porcentagem: 55.83 %[0m
+[0;32mI (59524) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (60524) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (60524) MEDIDOR_WIFI: RAW: 1181[0m
+[0;32mI (60524) MEDIDOR_WIFI: Tensao: 1.112 V[0m
+[0;32mI (60524) MEDIDOR_WIFI: Corrente: 7.413 mA[0m
+[0;32mI (60534) MEDIDOR_WIFI: Porcentagem: 21.33 %[0m
+[0;32mI (60534) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (60534) MEDIDOR_WIFI: RAW: 1778[0m
+[0;32mI (60544) MEDIDOR_WIFI: Tensao: 1.602 V[0m
+[0;32mI (60544) MEDIDOR_WIFI: Corrente: 10.680 mA[0m
+[0;32mI (60554) MEDIDOR_WIFI: Porcentagem: 41.75 %[0m
+[0;32mI (60564) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (61564) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (61564) MEDIDOR_WIFI: RAW: 1136[0m
+[0;32mI (61564) MEDIDOR_WIFI: Tensao: 1.075 V[0m
+[0;32mI (61564) MEDIDOR_WIFI: Corrente: 7.167 mA[0m
+[0;32mI (61574) MEDIDOR_WIFI: Porcentagem: 19.79 %[0m
+[0;32mI (61574) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (61574) MEDIDOR_WIFI: RAW: 2224[0m
+[0;32mI (61584) MEDIDOR_WIFI: Tensao: 1.968 V[0m
+[0;32mI (61584) MEDIDOR_WIFI: Corrente: 13.120 mA[0m
+[0;32mI (61594) MEDIDOR_WIFI: Porcentagem: 57.00 %[0m
+[0;32mI (61604) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (62604) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (62604) MEDIDOR_WIFI: RAW: 1667[0m
+[0;32mI (62604) MEDIDOR_WIFI: Tensao: 1.511 V[0m
+[0;32mI (62604) MEDIDOR_WIFI: Corrente: 10.073 mA[0m
+[0;32mI (62614) MEDIDOR_WIFI: Porcentagem: 37.96 %[0m
+[0;32mI (62614) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (62614) MEDIDOR_WIFI: RAW: 1950[0m
+[0;32mI (62624) MEDIDOR_WIFI: Tensao: 1.743 V[0m
+[0;32mI (62624) MEDIDOR_WIFI: Corrente: 11.620 mA[0m
+[0;32mI (62634) MEDIDOR_WIFI: Porcentagem: 47.62 %[0m
+[0;32mI (62644) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (63644) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (63644) MEDIDOR_WIFI: RAW: 1333[0m
+[0;32mI (63644) MEDIDOR_WIFI: Tensao: 1.236 V[0m
+[0;32mI (63644) MEDIDOR_WIFI: Corrente: 8.240 mA[0m
+[0;32mI (63654) MEDIDOR_WIFI: Porcentagem: 26.50 %[0m
+[0;32mI (63654) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (63654) MEDIDOR_WIFI: RAW: 1724[0m
+[0;32mI (63664) MEDIDOR_WIFI: Tensao: 1.557 V[0m
+[0;32mI (63664) MEDIDOR_WIFI: Corrente: 10.380 mA[0m
+[0;32mI (63674) MEDIDOR_WIFI: Porcentagem: 39.88 %[0m
+[0;32mI (63684) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (64684) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (64684) MEDIDOR_WIFI: RAW: 1745[0m
+[0;32mI (64684) MEDIDOR_WIFI: Tensao: 1.575 V[0m
+[0;32mI (64684) MEDIDOR_WIFI: Corrente: 10.500 mA[0m
+[0;32mI (64694) MEDIDOR_WIFI: Porcentagem: 40.62 %[0m
+[0;32mI (64694) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (64694) MEDIDOR_WIFI: RAW: 2172[0m
+[0;32mI (64704) MEDIDOR_WIFI: Tensao: 1.925 V[0m
+[0;32mI (64704) MEDIDOR_WIFI: Corrente: 12.833 mA[0m
+[0;32mI (64714) MEDIDOR_WIFI: Porcentagem: 55.21 %[0m
+[0;32mI (64724) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (65724) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (65724) MEDIDOR_WIFI: RAW: 1881[0m
+[0;32mI (65724) MEDIDOR_WIFI: Tensao: 1.686 V[0m
+[0;32mI (65724) MEDIDOR_WIFI: Corrente: 11.240 mA[0m
+[0;32mI (65734) MEDIDOR_WIFI: Porcentagem: 45.25 %[0m
+[0;32mI (65734) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (65734) MEDIDOR_WIFI: RAW: 1757[0m
+[0;32mI (65744) MEDIDOR_WIFI: Tensao: 1.585 V[0m
+[0;32mI (65744) MEDIDOR_WIFI: Corrente: 10.567 mA[0m
+[0;32mI (65754) MEDIDOR_WIFI: Porcentagem: 41.04 %[0m
+[0;32mI (65764) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (66764) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (66764) MEDIDOR_WIFI: RAW: 1505[0m
+[0;32mI (66764) MEDIDOR_WIFI: Tensao: 1.378 V[0m
+[0;32mI (66764) MEDIDOR_WIFI: Corrente: 9.187 mA[0m
+[0;32mI (66774) MEDIDOR_WIFI: Porcentagem: 32.42 %[0m
+[0;32mI (66774) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (66774) MEDIDOR_WIFI: RAW: 2004[0m
+[0;32mI (66784) MEDIDOR_WIFI: Tensao: 1.787 V[0m
+[0;32mI (66784) MEDIDOR_WIFI: Corrente: 11.913 mA[0m
+[0;32mI (66794) MEDIDOR_WIFI: Porcentagem: 49.46 %[0m
+[0;32mI (66804) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (67804) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (67804) MEDIDOR_WIFI: RAW: 1435[0m
+[0;32mI (67804) MEDIDOR_WIFI: Tensao: 1.320 V[0m
+[0;32mI (67804) MEDIDOR_WIFI: Corrente: 8.800 mA[0m
+[0;32mI (67814) MEDIDOR_WIFI: Porcentagem: 30.00 %[0m
+[0;32mI (67814) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (67824) MEDIDOR_WIFI: RAW: 1996[0m
+[0;32mI (67824) MEDIDOR_WIFI: Tensao: 1.781 V[0m
+[0;32mI (67824) MEDIDOR_WIFI: Corrente: 11.873 mA[0m
+[0;32mI (67834) MEDIDOR_WIFI: Porcentagem: 49.21 %[0m
+[0;32mI (67844) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (68844) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (68844) MEDIDOR_WIFI: RAW: 1148[0m
+[0;32mI (68844) MEDIDOR_WIFI: Tensao: 1.085 V[0m
+[0;32mI (68844) MEDIDOR_WIFI: Corrente: 7.233 mA[0m
+[0;32mI (68854) MEDIDOR_WIFI: Porcentagem: 20.21 %[0m
+[0;32mI (68854) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (68864) MEDIDOR_WIFI: RAW: 1687[0m
+[0;32mI (68864) MEDIDOR_WIFI: Tensao: 1.527 V[0m
+[0;32mI (68864) MEDIDOR_WIFI: Corrente: 10.180 mA[0m
+[0;32mI (68874) MEDIDOR_WIFI: Porcentagem: 38.62 %[0m
+[0;32mI (68884) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (69884) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (69884) MEDIDOR_WIFI: RAW: 1046[0m
+[0;32mI (69884) MEDIDOR_WIFI: Tensao: 1.001 V[0m
+[0;32mI (69884) MEDIDOR_WIFI: Corrente: 6.673 mA[0m
+[0;32mI (69894) MEDIDOR_WIFI: Porcentagem: 16.71 %[0m
+[0;32mI (69894) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (69894) MEDIDOR_WIFI: RAW: 2146[0m
+[0;32mI (69904) MEDIDOR_WIFI: Tensao: 1.904 V[0m
+[0;32mI (69904) MEDIDOR_WIFI: Corrente: 12.693 mA[0m
+[0;32mI (69914) MEDIDOR_WIFI: Porcentagem: 54.33 %[0m
+[0;32mI (69924) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (70924) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (70924) MEDIDOR_WIFI: RAW: 1579[0m
+[0;32mI (70924) MEDIDOR_WIFI: Tensao: 1.438 V[0m
+[0;32mI (70924) MEDIDOR_WIFI: Corrente: 9.587 mA[0m
+[0;32mI (70934) MEDIDOR_WIFI: Porcentagem: 34.92 %[0m
+[0;32mI (70934) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (70934) MEDIDOR_WIFI: RAW: 1923[0m
+[0;32mI (70944) MEDIDOR_WIFI: Tensao: 1.721 V[0m
+[0;32mI (70944) MEDIDOR_WIFI: Corrente: 11.473 mA[0m
+[0;32mI (70954) MEDIDOR_WIFI: Porcentagem: 46.71 %[0m
+[0;32mI (70964) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (71964) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (71964) MEDIDOR_WIFI: RAW: 1263[0m
+[0;32mI (71964) MEDIDOR_WIFI: Tensao: 1.179 V[0m
+[0;32mI (71964) MEDIDOR_WIFI: Corrente: 7.860 mA[0m
+[0;32mI (71974) MEDIDOR_WIFI: Porcentagem: 24.12 %[0m
+[0;32mI (71974) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (71974) MEDIDOR_WIFI: RAW: 1687[0m
+[0;32mI (71984) MEDIDOR_WIFI: Tensao: 1.527 V[0m
+[0;32mI (71984) MEDIDOR_WIFI: Corrente: 10.180 mA[0m
+[0;32mI (71994) MEDIDOR_WIFI: Porcentagem: 38.62 %[0m
+[0;32mI (72004) MEDIDOR_WIFI: Medicoes publicadas![0m
+E BOD: Brownout detector GI (4275) MEDIDOR_WIFI: ========== SENSOR 1 ==========
+[0;32mI (4275) MEDIDOR_WIFI: RAW: 535[0m
+[0;32mI (4275) MEDIDOR_WIFI: Tensao: 0.581 V[0m
+[0;32mI (4275) MEDIDOR_WIFI: Corrente: 3.873 mA[0m
+[0;32mI (4285) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (4285) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (4295) MEDIDOR_WIFI: RAW: 2290[0m
+[0;32mI (4295) MEDIDOR_WIFI: Tensao: 2.022 V[0m
+[0;32mI (4295) MEDIDOR_WIFI: Corrente: 13.480 mA[0m
+[0;32mI (4305) MEDIDOR_WIFI: Porcentagem: 59.25 %[0m
+[0;32mI (4345) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4345) MEDIDOR_WIFI: Wi-Fi conectado! IP: 172.16.1.157[0m
+[0;32mI (4345) MEDIDOR_WIFI: Cliente MQTT iniciado![0m
+[0;32mI (4715) MEDIDOR_WIFI: MQTT conectado![0m
+[0;32mI (5305) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (5305) MEDIDOR_WIFI: RAW: 1245[0m
+[0;32mI (5305) MEDIDOR_WIFI: Tensao: 1.164 V[0m
+[0;32mI (5305) MEDIDOR_WIFI: Corrente: 7.760 mA[0m
+[0;32mI (5315) MEDIDOR_WIFI: Porcentagem: 23.50 %[0m
+[0;32mI (5315) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (5315) MEDIDOR_WIFI: RAW: 1958[0m
+[0;32mI (5325) MEDIDOR_WIFI: Tensao: 1.750 V[0m
+[0;32mI (5325) MEDIDOR_WIFI: Corrente: 11.667 mA[0m
+[0;32mI (5325) MEDIDOR_WIFI: Porcentagem: 47.92 %[0m
+[0;32mI (5345) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (6345) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (6345) MEDIDOR_WIFI: RAW: 996[0m
+[0;32mI (6345) MEDIDOR_WIFI: Tensao: 0.960 V[0m
+[0;32mI (6345) MEDIDOR_WIFI: Corrente: 6.400 mA[0m
+[0;32mI (6355) MEDIDOR_WIFI: Porcentagem: 15.00 %[0m
+[0;32mI (6355) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (6355) MEDIDOR_WIFI: RAW: 1842[0m
+[0;32mI (6365) MEDIDOR_WIFI: Tensao: 1.654 V[0m
+[0;32mI (6365) MEDIDOR_WIFI: Corrente: 11.027 mA[0m
+[0;32mI (6365) MEDIDOR_WIFI: Porcentagem: 43.92 %[0m
+[0;32mI (6375) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (7385) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (7385) MEDIDOR_WIFI: RAW: 1444[0m
+[0;32mI (7385) MEDIDOR_WIFI: Tensao: 1.328 V[0m
+[0;32mI (7385) MEDIDOR_WIFI: Corrente: 8.853 mA[0m
+[0;32mI (7395) MEDIDOR_WIFI: Porcentagem: 30.33 %[0m
+[0;32mI (7395) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (7395) MEDIDOR_WIFI: RAW: 2254[0m
+[0;32mI (7405) MEDIDOR_WIFI: Tensao: 1.993 V[0m
+[0;32mI (7405) MEDIDOR_WIFI: Corrente: 13.287 mA[0m
+[0;32mI (7405) MEDIDOR_WIFI: Porcentagem: 58.04 %[0m
+[0;32mI (7415) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (8425) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (8425) MEDIDOR_WIFI: RAW: 1543[0m
+[0;32mI (8425) MEDIDOR_WIFI: Tensao: 1.409 V[0m
+[0;32mI (8425) MEDIDOR_WIFI: Corrente: 9.393 mA[0m
+[0;32mI (8435) MEDIDOR_WIFI: Porcentagem: 33.71 %[0m
+[0;32mI (8435) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (8435) MEDIDOR_WIFI: RAW: 1822[0m
+[0;32mI (8445) MEDIDOR_WIFI: Tensao: 1.638 V[0m
+[0;32mI (8445) MEDIDOR_WIFI: Corrente: 10.920 mA[0m
+[0;32mI (8445) MEDIDOR_WIFI: Porcentagem: 43.25 %[0m
+[0;32mI (8455) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (9465) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (9465) MEDIDOR_WIFI: RAW: 1234[0m
+[0;32mI (9465) MEDIDOR_WIFI: Tensao: 1.155 V[0m
+[0;32mI (9465) MEDIDOR_WIFI: Corrente: 7.700 mA[0m
+[0;32mI (9475) MEDIDOR_WIFI: Porcentagem: 23.12 %[0m
+[0;32mI (9475) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (9475) MEDIDOR_WIFI: RAW: 2146[0m
+[0;32mI (9485) MEDIDOR_WIFI: Tensao: 1.904 V[0m
+[0;32mI (9485) MEDIDOR_WIFI: Corrente: 12.693 mA[0m
+[0;32mI (9485) MEDIDOR_WIFI: Porcentagem: 54.33 %[0m
+[0;32mI (9505) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (10505) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (10505) MEDIDOR_WIFI: RAW: 1263[0m
+[0;32mI (10505) MEDIDOR_WIFI: Tensao: 1.179 V[0m
+[0;32mI (10505) MEDIDOR_WIFI: Corrente: 7.860 mA[0m
+[0;32mI (10515) MEDIDOR_WIFI: Porcentagem: 24.12 %[0m
+[0;32mI (10515) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (10515) MEDIDOR_WIFI: RAW: 2296[0m
+[0;32mI (10525) MEDIDOR_WIFI: Tensao: 2.027 V[0m
+[0;32mI (10525) MEDIDOR_WIFI: Corrente: 13.513 mA[0m
+[0;32mI (10535) MEDIDOR_WIFI: Porcentagem: 59.46 %[0m
+[0;32mI (10545) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (11545) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (11545) MEDIDOR_WIFI: RAW: 1011[0m
+[0;32mI (11545) MEDIDOR_WIFI: Tensao: 0.972 V[0m
+[0;32mI (11545) MEDIDOR_WIFI: Corrente: 6.480 mA[0m
+[0;32mI (11555) MEDIDOR_WIFI: Porcentagem: 15.50 %[0m
+[0;32mI (11555) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (11565) MEDIDOR_WIFI: RAW: 1972[0m
+[0;32mI (11565) MEDIDOR_WIFI: Tensao: 1.761 V[0m
+[0;32mI (11565) MEDIDOR_WIFI: Corrente: 11.740 mA[0m
+[0;32mI (11575) MEDIDOR_WIFI: Porcentagem: 48.38 %[0m
+[0;32mI (11585) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (12585) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (12585) MEDIDOR_WIFI: RAW: 1163[0m
+[0;32mI (12585) MEDIDOR_WIFI: Tensao: 1.097 V[0m
+[0;32mI (12585) MEDIDOR_WIFI: Corrente: 7.313 mA[0m
+[0;32mI (12595) MEDIDOR_WIFI: Porcentagem: 20.71 %[0m
+[0;32mI (12595) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (12595) MEDIDOR_WIFI: RAW: 2395[0m
+[0;32mI (12605) MEDIDOR_WIFI: Tensao: 2.108 V[0m
+[0;32mI (12605) MEDIDOR_WIFI: Corrente: 14.053 mA[0m
+[0;32mI (12615) MEDIDOR_WIFI: Porcentagem: 62.83 %[0m
+[0;32mI (12625) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (13625) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (13625) MEDIDOR_WIFI: RAW: 1701[0m
+[0;32mI (13625) MEDIDOR_WIFI: Tensao: 1.539 V[0m
+[0;32mI (13625) MEDIDOR_WIFI: Corrente: 10.260 mA[0m
+[0;32mI (13635) MEDIDOR_WIFI: Porcentagem: 39.12 %[0m
+[0;32mI (13635) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (13635) MEDIDOR_WIFI: RAW: 1979[0m
+[0;32mI (13645) MEDIDOR_WIFI: Tensao: 1.767 V[0m
+[0;32mI (13645) MEDIDOR_WIFI: Corrente: 11.780 mA[0m
+[0;32mI (13655) MEDIDOR_WIFI: Porcentagem: 48.62 %[0m
+[0;32mI (13665) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (14665) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (14665) MEDIDOR_WIFI: RAW: 1361[0m
+[0;32mI (14665) MEDIDOR_WIFI: Tensao: 1.259 V[0m
+[0;32mI (14665) MEDIDOR_WIFI: Corrente: 8.393 mA[0m
+[0;32mI (14675) MEDIDOR_WIFI: Porcentagem: 27.46 %[0m
+[0;32mI (14675) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (14675) MEDIDOR_WIFI: RAW: 1967[0m
+[0;32mI (14685) MEDIDOR_WIFI: Tensao: 1.757 V[0m
+[0;32mI (14685) MEDIDOR_WIFI: Corrente: 11.713 mA[0m
+[0;32mI (14695) MEDIDOR_WIFI: Porcentagem: 48.21 %[0m
+[0;32mI (14695) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (15705) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (15705) MEDIDOR_WIFI: RAW: 1572[0m
+[0;32mI (15705) MEDIDOR_WIFI: Tensao: 1.433 V[0m
+[0;32mI (15705) MEDIDOR_WIFI: Corrente: 9.553 mA[0m
+[0;32mI (15715) MEDIDOR_WIFI: Porcentagem: 34.71 %[0m
+[0;32mI (15715) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (15715) MEDIDOR_WIFI: RAW: 2299[0m
+[0;32mI (15725) MEDIDOR_WIFI: Tensao: 2.030 V[0m
+[0;32mI (15725) MEDIDOR_WIFI: Corrente: 13.533 mA[0m
+[0;32mI (15735) MEDIDOR_WIFI: Porcentagem: 59.58 %[0m
+[0;32mI (15745) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (16745) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (16745) MEDIDOR_WIFI: RAW: 1261[0m
+[0;32mI (16745) MEDIDOR_WIFI: Tensao: 1.177 V[0m
+[0;32mI (16745) MEDIDOR_WIFI: Corrente: 7.847 mA[0m
+[0;32mI (16755) MEDIDOR_WIFI: Porcentagem: 24.04 %[0m
+[0;32mI (16755) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (16755) MEDIDOR_WIFI: RAW: 1852[0m
+[0;32mI (16765) MEDIDOR_WIFI: Tensao: 1.663 V[0m
+[0;32mI (16765) MEDIDOR_WIFI: Corrente: 11.087 mA[0m
+[0;32mI (16775) MEDIDOR_WIFI: Porcentagem: 44.29 %[0m
+[0;32mI (16775) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (17785) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (17785) MEDIDOR_WIFI: RAW: 1009[0m
+[0;32mI (17785) MEDIDOR_WIFI: Tensao: 0.970 V[0m
+[0;32mI (17785) MEDIDOR_WIFI: Corrente: 6.467 mA[0m
+[0;32mI (17795) MEDIDOR_WIFI: Porcentagem: 15.42 %[0m
+[0;32mI (17795) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (17805) MEDIDOR_WIFI: RAW: 2272[0m
+[0;32mI (17805) MEDIDOR_WIFI: Tensao: 2.007 V[0m
+[0;32mI (17805) MEDIDOR_WIFI: Corrente: 13.380 mA[0m
+[0;32mI (17815) MEDIDOR_WIFI: Porcentagem: 58.62 %[0m
+[0;32mI (17825) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (18825) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (18825) MEDIDOR_WIFI: RAW: 1473[0m
+[0;32mI (18825) MEDIDOR_WIFI: Tensao: 1.351 V[0m
+[0;32mI (18825) MEDIDOR_WIFI: Corrente: 9.007 mA[0m
+[0;32mI (18835) MEDIDOR_WIFI: Porcentagem: 31.29 %[0m
+[0;32mI (18835) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (18835) MEDIDOR_WIFI: RAW: 2086[0m
+[0;32mI (18845) MEDIDOR_WIFI: Tensao: 1.855 V[0m
+[0;32mI (18845) MEDIDOR_WIFI: Corrente: 12.367 mA[0m
+[0;32mI (18855) MEDIDOR_WIFI: Porcentagem: 52.29 %[0m
+[0;32mI (18865) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (19865) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (19865) MEDIDOR_WIFI: RAW: 1179[0m
+[0;32mI (19865) MEDIDOR_WIFI: Tensao: 1.110 V[0m
+[0;32mI (19865) MEDIDOR_WIFI: Corrente: 7.400 mA[0m
+[0;32mI (19875) MEDIDOR_WIFI: Porcentagem: 21.25 %[0m
+[0;32mI (19875) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (19875) MEDIDOR_WIFI: RAW: 1840[0m
+[0;32mI (19885) MEDIDOR_WIFI: Tensao: 1.653 V[0m
+[0;32mI (19885) MEDIDOR_WIFI: Corrente: 11.020 mA[0m
+[0;32mI (19895) MEDIDOR_WIFI: Porcentagem: 43.88 %[0m
+[0;32mI (19905) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (20905) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (20905) MEDIDOR_WIFI: RAW: 1639[0m
+[0;32mI (20905) MEDIDOR_WIFI: Tensao: 1.488 V[0m
+[0;32mI (20905) MEDIDOR_WIFI: Corrente: 9.920 mA[0m
+[0;32mI (20915) MEDIDOR_WIFI: Porcentagem: 37.00 %[0m
+[0;32mI (20915) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (20915) MEDIDOR_WIFI: RAW: 2264[0m
+[0;32mI (20925) MEDIDOR_WIFI: Tensao: 2.001 V[0m
+[0;32mI (20925) MEDIDOR_WIFI: Corrente: 13.340 mA[0m
+[0;32mI (20935) MEDIDOR_WIFI: Porcentagem: 58.37 %[0m
+[0;32mI (20945) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (21945) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (21945) MEDIDOR_WIFI: RAW: 1671[0m
+[0;32mI (21945) MEDIDOR_WIFI: Tensao: 1.514 V[0m
+[0;32mI (21945) MEDIDOR_WIFI: Corrente: 10.093 mA[0m
+[0;32mI (21955) MEDIDOR_WIFI: Porcentagem: 38.08 %[0m
+[0;32mI (21955) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (21955) MEDIDOR_WIFI: RAW: 1828[0m
+[0;32mI (21965) MEDIDOR_WIFI: Tensao: 1.643 V[0m
+[0;32mI (21965) MEDIDOR_WIFI: Corrente: 10.953 mA[0m
+[0;32mI (21975) MEDIDOR_WIFI: Porcentagem: 43.46 %[0m
+[0;32mI (21985) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (22985) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (22985) MEDIDOR_WIFI: RAW: 1337[0m
+[0;32mI (22985) MEDIDOR_WIFI: Tensao: 1.240 V[0m
+[0;32mI (22985) MEDIDOR_WIFI: Corrente: 8.267 mA[0m
+[0;32mI (22995) MEDIDOR_WIFI: Porcentagem: 26.67 %[0m
+[0;32mI (22995) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (22995) MEDIDOR_WIFI: RAW: 2202[0m
+[0;32mI (23005) MEDIDOR_WIFI: Tensao: 1.950 V[0m
+[0;32mI (23005) MEDIDOR_WIFI: Corrente: 13.000 mA[0m
+[0;32mI (23015) MEDIDOR_WIFI: Porcentagem: 56.25 %[0m
+[0;32mI (23025) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (24025) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (24025) MEDIDOR_WIFI: RAW: 1582[0m
+[0;32mI (24025) MEDIDOR_WIFI: Tensao: 1.441 V[0m
+[0;32mI (24025) MEDIDOR_WIFI: Corrente: 9.607 mA[0m
+[0;32mI (24035) MEDIDOR_WIFI: Porcentagem: 35.04 %[0m
+[0;32mI (24035) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (24035) MEDIDOR_WIFI: RAW: 2198[0m
+[0;32mI (24045) MEDIDOR_WIFI: Tensao: 1.947 V[0m
+[0;32mI (24045) MEDIDOR_WIFI: Corrente: 12.980 mA[0m
+[0;32mI (24055) MEDIDOR_WIFI: Porcentagem: 56.12 %[0m
+[0;32mI (24065) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (25065) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (25065) MEDIDOR_WIFI: RAW: 1266[0m
+[0;32mI (25065) MEDIDOR_WIFI: Tensao: 1.181 V[0m
+[0;32mI (25065) MEDIDOR_WIFI: Corrente: 7.873 mA[0m
+[0;32mI (25075) MEDIDOR_WIFI: Porcentagem: 24.21 %[0m
+[0;32mI (25075) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (25085) MEDIDOR_WIFI: RAW: 2121[0m
+[0;32mI (25085) MEDIDOR_WIFI: Tensao: 1.883 V[0m
+[0;32mI (25085) MEDIDOR_WIFI: Corrente: 12.553 mA[0m
+[0;32mI (25095) MEDIDOR_WIFI: Porcentagem: 53.46 %[0m
+[0;32mI (25105) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (26105) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (26105) MEDIDOR_WIFI: RAW: 1424[0m
+[0;32mI (26105) MEDIDOR_WIFI: Tensao: 1.311 V[0m
+[0;32mI (26105) MEDIDOR_WIFI: Corrente: 8.740 mA[0m
+[0;32mI (26115) MEDIDOR_WIFI: Porcentagem: 29.62 %[0m
+[0;32mI (26115) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (26115) MEDIDOR_WIFI: RAW: 2497[0m
+[0;32mI (26125) MEDIDOR_WIFI: Tensao: 2.192 V[0m
+[0;32mI (26125) MEDIDOR_WIFI: Corrente: 14.613 mA[0m
+[0;32mI (26135) MEDIDOR_WIFI: Porcentagem: 66.33 %[0m
+[0;32mI (26145) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (27145) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (27145) MEDIDOR_WIFI: RAW: 1449[0m
+[0;32mI (27145) MEDIDOR_WIFI: Tensao: 1.332 V[0m
+[0;32mI (27145) MEDIDOR_WIFI: Corrente: 8.880 mA[0m
+[0;32mI (27155) MEDIDOR_WIFI: Porcentagem: 30.50 %[0m
+[0;32mI (27155) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (27155) MEDIDOR_WIFI: RAW: 2025[0m
+[0;32mI (27165) MEDIDOR_WIFI: Tensao: 1.805 V[0m
+[0;32mI (27165) MEDIDOR_WIFI: Corrente: 12.033 mA[0m
+[0;32mI (27175) MEDIDOR_WIFI: Porcentagem: 50.21 %[0m
+[0;32mI (27185) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (28185) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (28185) MEDIDOR_WIFI: RAW: 1160[0m
+[0;32mI (28185) MEDIDOR_WIFI: Tensao: 1.094 V[0m
+[0;32mI (28185) MEDIDOR_WIFI: Corrente: 7.293 mA[0m
+[0;32mI (28195) MEDIDOR_WIFI: Porcentagem: 20.58 %[0m
+[0;32mI (28195) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (28195) MEDIDOR_WIFI: RAW: 2381[0m
+[0;32mI (28205) MEDIDOR_WIFI: Tensao: 2.097 V[0m
+[0;32mI (28205) MEDIDOR_WIFI: Corrente: 13.980 mA[0m
+[0;32mI (28215) MEDIDOR_WIFI: Porcentagem: 62.37 %[0m
+[0;32mI (28225) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (29225) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (29225) MEDIDOR_WIFI: RAW: 1657[0m
+[0;32mI (29225) MEDIDOR_WIFI: Tensao: 1.502 V[0m
+[0;32mI (29225) MEDIDOR_WIFI: Corrente: 10.013 mA[0m
+[0;32mI (29235) MEDIDOR_WIFI: Porcentagem: 37.58 %[0m
+[0;32mI (29235) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (29235) MEDIDOR_WIFI: RAW: 2162[0m
+[0;32mI (29245) MEDIDOR_WIFI: Tensao: 1.917 V[0m
+[0;32mI (29245) MEDIDOR_WIFI: Corrente: 12.780 mA[0m
+[0;32mI (29255) MEDIDOR_WIFI: Porcentagem: 54.88 %[0m
+[0;32mI (29265) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (30265) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (30265) MEDIDOR_WIFI: RAW: 1326[0m
+[0;32mI (30265) MEDIDOR_WIFI: Tensao: 1.231 V[0m
+[0;32mI (30265) MEDIDOR_WIFI: Corrente: 8.207 mA[0m
+[0;32mI (30275) MEDIDOR_WIFI: Porcentagem: 26.29 %[0m
+[0;32mI (30275) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (30275) MEDIDOR_WIFI: RAW: 1973[0m
+[0;32mI (30285) MEDIDOR_WIFI: Tensao: 1.762 V[0m
+[0;32mI (30285) MEDIDOR_WIFI: Corrente: 11.747 mA[0m
+[0;32mI (30295) MEDIDOR_WIFI: Porcentagem: 48.42 %[0m
+[0;32mI (30305) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (31305) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (31305) MEDIDOR_WIFI: RAW: 1674[0m
+[0;32mI (31305) MEDIDOR_WIFI: Tensao: 1.516 V[0m
+[0;32mI (31315) MEDIDOR_WIFI: Corrente: 10.107 mA[0m
+[0;32mI (31315) MEDIDOR_WIFI: Porcentagem: 38.17 %[0m
+[0;32mI (31315) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (31325) MEDIDOR_WIFI: RAW: 2157[0m
+[0;32mI (31325) MEDIDOR_WIFI: Tensao: 1.913 V[0m
+[0;32mI (31325) MEDIDOR_WIFI: Corrente: 12.753 mA[0m
+[0;32mI (31335) MEDIDOR_WIFI: Porcentagem: 54.71 %[0m
+[0;32mI (31345) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (32345) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (32345) MEDIDOR_WIFI: RAW: 1339[0m
+[0;32mI (32345) MEDIDOR_WIFI: Tensao: 1.241 V[0m
+[0;32mI (32345) MEDIDOR_WIFI: Corrente: 8.273 mA[0m
+[0;32mI (32355) MEDIDOR_WIFI: Porcentagem: 26.71 %[0m
+[0;32mI (32355) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (32365) MEDIDOR_WIFI: RAW: 1796[0m
+[0;32mI (32365) MEDIDOR_WIFI: Tensao: 1.617 V[0m
+[0;32mI (32365) MEDIDOR_WIFI: Corrente: 10.780 mA[0m
+[0;32mI (32375) MEDIDOR_WIFI: Porcentagem: 42.38 %[0m
+[0;32mI (32385) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (33385) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (33385) MEDIDOR_WIFI: RAW: 1326[0m
+[0;32mI (33385) MEDIDOR_WIFI: Tensao: 1.231 V[0m
+[0;32mI (33385) MEDIDOR_WIFI: Corrente: 8.207 mA[0m
+[0;32mI (33395) MEDIDOR_WIFI: Porcentagem: 26.29 %[0m
+[0;32mI (33395) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (33395) MEDIDOR_WIFI: RAW: 2254[0m
+[0;32mI (33405) MEDIDOR_WIFI: Tensao: 1.993 V[0m
+[0;32mI (33405) MEDIDOR_WIFI: Corrente: 13.287 mA[0m
+[0;32mI (33415) MEDIDOR_WIFI: Porcentagem: 58.04 %[0m
+[0;32mI (33425) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (34425) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (34425) MEDIDOR_WIFI: RAW: 1501[0m
+[0;32mI (34425) MEDIDOR_WIFI: Tensao: 1.374 V[0m
+[0;32mI (34425) MEDIDOR_WIFI: Corrente: 9.160 mA[0m
+[0;32mI (34435) MEDIDOR_WIFI: Porcentagem: 32.25 %[0m
+[0;32mI (34435) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (34435) MEDIDOR_WIFI: RAW: 1839[0m
+[0;32mI (34445) MEDIDOR_WIFI: Tensao: 1.652 V[0m
+[0;32mI (34445) MEDIDOR_WIFI: Corrente: 11.013 mA[0m
+[0;32mI (34455) MEDIDOR_WIFI: Porcentagem: 43.83 %[0m
+[0;32mI (34455) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (35465) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (35465) MEDIDOR_WIFI: RAW: 1201[0m
+[0;32mI (35465) MEDIDOR_WIFI: Tensao: 1.128 V[0m
+[0;32mI (35465) MEDIDOR_WIFI: Corrente: 7.520 mA[0m
+[0;32mI (35475) MEDIDOR_WIFI: Porcentagem: 22.00 %[0m
+[0;32mI (35475) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (35475) MEDIDOR_WIFI: RAW: 2243[0m
+[0;32mI (35485) MEDIDOR_WIFI: Tensao: 1.984 V[0m
+[0;32mI (35485) MEDIDOR_WIFI: Corrente: 13.227 mA[0m
+[0;32mI (35495) MEDIDOR_WIFI: Porcentagem: 57.67 %[0m
+[0;32mI (35505) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (36505) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (36505) MEDIDOR_WIFI: RAW: 1775[0m
+[0;32mI (36505) MEDIDOR_WIFI: Tensao: 1.599 V[0m
+[0;32mI (36505) MEDIDOR_WIFI: Corrente: 10.660 mA[0m
+[0;32mI (36515) MEDIDOR_WIFI: Porcentagem: 41.62 %[0m
+[0;32mI (36515) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (36515) MEDIDOR_WIFI: RAW: 1975[0m
+[0;32mI (36525) MEDIDOR_WIFI: Tensao: 1.764 V[0m
+[0;32mI (36525) MEDIDOR_WIFI: Corrente: 11.760 mA[0m
+[0;32mI (36535) MEDIDOR_WIFI: Porcentagem: 48.50 %[0m
+[0;32mI (36545) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (37545) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (37545) MEDIDOR_WIFI: RAW: 1420[0m
+[0;32mI (37545) MEDIDOR_WIFI: Tensao: 1.308 V[0m
+[0;32mI (37545) MEDIDOR_WIFI: Corrente: 8.720 mA[0m
+[0;32mI (37555) MEDIDOR_WIFI: Porcentagem: 29.50 %[0m
+[0;32mI (37555) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (37555) MEDIDOR_WIFI: RAW: 2019[0m
+[0;32mI (37565) MEDIDOR_WIFI: Tensao: 1.800 V[0m
+[0;32mI (37565) MEDIDOR_WIFI: Corrente: 12.000 mA[0m
+[0;32mI (37575) MEDIDOR_WIFI: Porcentagem: 50.00 %[0m
+[0;32mI (37585) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (38585) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (38585) MEDIDOR_WIFI: RAW: 1370[0m
+[0;32mI (38585) MEDIDOR_WIFI: Tensao: 1.267 V[0m
+[0;32mI (38585) MEDIDOR_WIFI: Corrente: 8.447 mA[0m
+[0;32mI (38595) MEDIDOR_WIFI: Porcentagem: 27.79 %[0m
+[0;32mI (38595) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (38595) MEDIDOR_WIFI: RAW: 2207[0m
+[0;32mI (38605) MEDIDOR_WIFI: Tensao: 1.954 V[0m
+[0;32mI (38605) MEDIDOR_WIFI: Corrente: 13.027 mA[0m
+[0;32mI (38615) MEDIDOR_WIFI: Porcentagem: 56.42 %[0m
+[0;32mI (38615) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (39625) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (39625) MEDIDOR_WIFI: RAW: 1096[0m
+[0;32mI (39625) MEDIDOR_WIFI: Tensao: 1.042 V[0m
+[0;32mI (39625) MEDIDOR_WIFI: Corrente: 6.947 mA[0m
+[0;32mI (39635) MEDIDOR_WIFI: Porcentagem: 18.42 %[0m
+[0;32mI (39635) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (39635) MEDIDOR_WIFI: RAW: 1883[0m
+[0;32mI (39645) MEDIDOR_WIFI: Tensao: 1.688 V[0m
+[0;32mI (39645) MEDIDOR_WIFI: Corrente: 11.253 mA[0m
+[0;32mI (39655) MEDIDOR_WIFI: Porcentagem: 45.33 %[0m
+[0;32mI (39665) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (40665) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (40665) MEDIDOR_WIFI: RAW: 1551[0m
+[0;32mI (40665) MEDIDOR_WIFI: Tensao: 1.415 V[0m
+[0;32mI (40665) MEDIDOR_WIFI: Corrente: 9.433 mA[0m
+[0;32mI (40675) MEDIDOR_WIFI: Porcentagem: 33.96 %[0m
+[0;32mI (40675) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (40675) MEDIDOR_WIFI: RAW: 2041[0m
+[0;32mI (40685) MEDIDOR_WIFI: Tensao: 1.818 V[0m
+[0;32mI (40685) MEDIDOR_WIFI: Corrente: 12.120 mA[0m
+[0;32mI (40695) MEDIDOR_WIFI: Porcentagem: 50.75 %[0m
+[0;32mI (40705) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (41705) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (41705) MEDIDOR_WIFI: RAW: 1243[0m
+[0;32mI (41705) MEDIDOR_WIFI: Tensao: 1.163 V[0m
+[0;32mI (41705) MEDIDOR_WIFI: Corrente: 7.753 mA[0m
+[0;32mI (41715) MEDIDOR_WIFI: Porcentagem: 23.46 %[0m
+[0;32mI (41715) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (41715) MEDIDOR_WIFI: RAW: 1645[0m
+[0;32mI (41725) MEDIDOR_WIFI: Tensao: 1.493 V[0m
+[0;32mI (41725) MEDIDOR_WIFI: Corrente: 9.953 mA[0m
+[0;32mI (41735) MEDIDOR_WIFI: Porcentagem: 37.21 %[0m
+[0;32mI (41745) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (42745) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (42745) MEDIDOR_WIFI: RAW: 994[0m
+[0;32mI (42745) MEDIDOR_WIFI: Tensao: 0.958 V[0m
+[0;32mI (42745) MEDIDOR_WIFI: Corrente: 6.387 mA[0m
+[0;32mI (42755) MEDIDOR_WIFI: Porcentagem: 14.92 %[0m
+[0;32mI (42755) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (42755) MEDIDOR_WIFI: RAW: 1316[0m
+[0;32mI (42765) MEDIDOR_WIFI: Tensao: 1.222 V[0m
+[0;32mI (42765) MEDIDOR_WIFI: Corrente: 8.147 mA[0m
+[0;32mI (42775) MEDIDOR_WIFI: Porcentagem: 25.92 %[0m
+[0;32mI (42785) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (43785) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (43785) MEDIDOR_WIFI: RAW: 1380[0m
+[0;32mI (43785) MEDIDOR_WIFI: Tensao: 1.275 V[0m
+[0;32mI (43785) MEDIDOR_WIFI: Corrente: 8.500 mA[0m
+[0;32mI (43795) MEDIDOR_WIFI: Porcentagem: 28.12 %[0m
+[0;32mI (43795) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (43795) MEDIDOR_WIFI: RAW: 1192[0m
+[0;32mI (43805) MEDIDOR_WIFI: Tensao: 1.121 V[0m
+[0;32mI (43805) MEDIDOR_WIFI: Corrente: 7.473 mA[0m
+[0;32mI (43815) MEDIDOR_WIFI: Porcentagem: 21.71 %[0m
+[0;32mI (43825) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (44825) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (44825) MEDIDOR_WIFI: RAW: 1104[0m
+[0;32mI (44825) MEDIDOR_WIFI: Tensao: 1.048 V[0m
+[0;32mI (44825) MEDIDOR_WIFI: Corrente: 6.987 mA[0m
+[0;32mI (44835) MEDIDOR_WIFI: Porcentagem: 18.67 %[0m
+[0;32mI (44835) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (44845) MEDIDOR_WIFI: RAW: 993[0m
+[0;32mI (44845) MEDIDOR_WIFI: Tensao: 0.957 V[0m
+[0;32mI (44845) MEDIDOR_WIFI: Corrente: 6.380 mA[0m
+[0;32mI (44855) MEDIDOR_WIFI: Porcentagem: 14.88 %[0m
+[0;32mI (44865) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (45865) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (45865) MEDIDOR_WIFI: RAW: 1632[0m
+[0;32mI (45865) MEDIDOR_WIFI: Tensao: 1.482 V[0m
+[0;32mI (45865) MEDIDOR_WIFI: Corrente: 9.880 mA[0m
+[0;32mI (45875) MEDIDOR_WIFI: Porcentagem: 36.75 %[0m
+[0;32mI (45875) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (45885) MEDIDOR_WIFI: RAW: 1228[0m
+[0;32mI (45885) MEDIDOR_WIFI: Tensao: 1.150 V[0m
+[0;32mI (45885) MEDIDOR_WIFI: Corrente: 7.667 mA[0m
+[0;32mI (45895) MEDIDOR_WIFI: Porcentagem: 22.92 %[0m
+[0;32mI (45895) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (46905) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (46905) MEDIDOR_WIFI: RAW: 1314[0m
+[0;32mI (46905) MEDIDOR_WIFI: Tensao: 1.221 V[0m
+[0;32mI (46905) MEDIDOR_WIFI: Corrente: 8.140 mA[0m
+[0;32mI (46915) MEDIDOR_WIFI: Porcentagem: 25.88 %[0m
+[0;32mI (46915) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (46915) MEDIDOR_WIFI: RAW: 1082[0m
+[0;32mI (46925) MEDIDOR_WIFI: Tensao: 1.030 V[0m
+[0;32mI (46925) MEDIDOR_WIFI: Corrente: 6.867 mA[0m
+[0;32mI (46935) MEDIDOR_WIFI: Porcentagem: 17.92 %[0m
+[0;32mI (46945) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (47945) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (47945) MEDIDOR_WIFI: RAW: 1855[0m
+[0;32mI (47945) MEDIDOR_WIFI: Tensao: 1.665 V[0m
+[0;32mI (47945) MEDIDOR_WIFI: Corrente: 11.100 mA[0m
+[0;32mI (47955) MEDIDOR_WIFI: Porcentagem: 44.38 %[0m
+[0;32mI (47955) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (47955) MEDIDOR_WIFI: RAW: 1665[0m
+[0;32mI (47965) MEDIDOR_WIFI: Tensao: 1.509 V[0m
+[0;32mI (47965) MEDIDOR_WIFI: Corrente: 10.060 mA[0m
+[0;32mI (47975) MEDIDOR_WIFI: Porcentagem: 37.88 %[0m
+[0;32mI (47975) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (48985) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (48985) MEDIDOR_WIFI: RAW: 1520[0m
+[0;32mI (48985) MEDIDOR_WIFI: Tensao: 1.390 V[0m
+[0;32mI (48985) MEDIDOR_WIFI: Corrente: 9.267 mA[0m
+[0;32mI (48995) MEDIDOR_WIFI: Porcentagem: 32.92 %[0m
+[0;32mI (48995) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (48995) MEDIDOR_WIFI: RAW: 1458[0m
+[0;32mI (49005) MEDIDOR_WIFI: Tensao: 1.339 V[0m
+[0;32mI (49005) MEDIDOR_WIFI: Corrente: 8.927 mA[0m
+[0;32mI (49015) MEDIDOR_WIFI: Porcentagem: 30.79 %[0m
+[0;32mI (49025) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (50025) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (50025) MEDIDOR_WIFI: RAW: 1881[0m
+[0;32mI (50025) MEDIDOR_WIFI: Tensao: 1.686 V[0m
+[0;32mI (50025) MEDIDOR_WIFI: Corrente: 11.240 mA[0m
+[0;32mI (50035) MEDIDOR_WIFI: Porcentagem: 45.25 %[0m
+[0;32mI (50035) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (50035) MEDIDOR_WIFI: RAW: 1355[0m
+[0;32mI (50045) MEDIDOR_WIFI: Tensao: 1.254 V[0m
+[0;32mI (50045) MEDIDOR_WIFI: Corrente: 8.360 mA[0m
+[0;32mI (50055) MEDIDOR_WIFI: Porcentagem: 27.25 %[0m
+[0;32mI (50065) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (51065) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (51065) MEDIDOR_WIFI: RAW: 1901[0m
+[0;32mI (51065) MEDIDOR_WIFI: Tensao: 1.703 V[0m
+[0;32mI (51065) MEDIDOR_WIFI: Corrente: 11.353 mA[0m
+[0;32mI (51075) MEDIDOR_WIFI: Porcentagem: 45.96 %[0m
+[0;32mI (51075) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (51085) MEDIDOR_WIFI: RAW: 1210[0m
+[0;32mI (51085) MEDIDOR_WIFI: Tensao: 1.135 V[0m
+[0;32mI (51085) MEDIDOR_WIFI: Corrente: 7.567 mA[0m
+[0;32mI (51095) MEDIDOR_WIFI: Porcentagem: 22.29 %[0m
+[0;32mI (51105) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (52105) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (52105) MEDIDOR_WIFI: RAW: 1790[0m
+[0;32mI (52105) MEDIDOR_WIFI: Tensao: 1.612 V[0m
+[0;32mI (52105) MEDIDOR_WIFI: Corrente: 10.747 mA[0m
+[0;32mI (52115) MEDIDOR_WIFI: Porcentagem: 42.17 %[0m
+[0;32mI (52115) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (52125) MEDIDOR_WIFI: RAW: 1634[0m
+[0;32mI (52125) MEDIDOR_WIFI: Tensao: 1.484 V[0m
+[0;32mI (52125) MEDIDOR_WIFI: Corrente: 9.893 mA[0m
+[0;32mI (52135) MEDIDOR_WIFI: Porcentagem: 36.83 %[0m
+[0;32mI (52145) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (53145) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (53145) MEDIDOR_WIFI: RAW: 2166[0m
+[0;32mI (53145) MEDIDOR_WIFI: Tensao: 1.920 V[0m
+[0;32mI (53145) MEDIDOR_WIFI: Corrente: 12.800 mA[0m
+[0;32mI (53155) MEDIDOR_WIFI: Porcentagem: 55.00 %[0m
+[0;32mI (53155) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (53155) MEDIDOR_WIFI: RAW: 1667[0m
+[0;32mI (53165) MEDIDOR_WIFI: Tensao: 1.511 V[0m
+[0;32mI (53165) MEDIDOR_WIFI: Corrente: 10.073 mA[0m
+[0;32mI (53175) MEDIDOR_WIFI: Porcentagem: 37.96 %[0m
+[0;32mI (53185) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (54185) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (54185) MEDIDOR_WIFI: RAW: 1748[0m
+[0;32mI (54185) MEDIDOR_WIFI: Tensao: 1.577 V[0m
+[0;32mI (54185) MEDIDOR_WIFI: Corrente: 10.513 mA[0m
+[0;32mI (54195) MEDIDOR_WIFI: Porcentagem: 40.71 %[0m
+[0;32mI (54195) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (54195) MEDIDOR_WIFI: RAW: 1433[0m
+[0;32mI (54205) MEDIDOR_WIFI: Tensao: 1.319 V[0m
+[0;32mI (54205) MEDIDOR_WIFI: Corrente: 8.793 mA[0m
+[0;32mI (54215) MEDIDOR_WIFI: Porcentagem: 29.96 %[0m
+[0;32mI (54225) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (55225) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (55225) MEDIDOR_WIFI: RAW: 2205[0m
+[0;32mI (55225) MEDIDOR_WIFI: Tensao: 1.952 V[0m
+[0;32mI (55225) MEDIDOR_WIFI: Corrente: 13.013 mA[0m
+[0;32mI (55235) MEDIDOR_WIFI: Porcentagem: 56.33 %[0m
+[0;32mI (55235) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (55235) MEDIDOR_WIFI: RAW: 1921[0m
+[0;32mI (55245) MEDIDOR_WIFI: Tensao: 1.719 V[0m
+[0;32mI (55245) MEDIDOR_WIFI: Corrente: 11.460 mA[0m
+[0;32mI (55255) MEDIDOR_WIFI: Porcentagem: 46.62 %[0m
+[0;32mI (55265) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (56265) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (56265) MEDIDOR_WIFI: RAW: 1821[0m
+[0;32mI (56265) MEDIDOR_WIFI: Tensao: 1.637 V[0m
+[0;32mI (56265) MEDIDOR_WIFI: Corrente: 10.913 mA[0m
+[0;32mI (56275) MEDIDOR_WIFI: Porcentagem: 43.21 %[0m
+[0;32mI (56275) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (56275) MEDIDOR_WIFI: RAW: 1666[0m
+[0;32mI (56285) MEDIDOR_WIFI: Tensao: 1.510 V[0m
+[0;32mI (56285) MEDIDOR_WIFI: Corrente: 10.067 mA[0m
+[0;32mI (56295) MEDIDOR_WIFI: Porcentagem: 37.92 %[0m
+[0;32mI (56305) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (57305) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (57305) MEDIDOR_WIFI: RAW: 1910[0m
+[0;32mI (57305) MEDIDOR_WIFI: Tensao: 1.710 V[0m
+[0;32mI (57305) MEDIDOR_WIFI: Corrente: 11.400 mA[0m
+[0;32mI (57315) MEDIDOR_WIFI: Porcentagem: 46.25 %[0m
+[0;32mI (57315) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (57325) MEDIDOR_WIFI: RAW: 1811[0m
+[0;32mI (57325) MEDIDOR_WIFI: Tensao: 1.629 V[0m
+[0;32mI (57325) MEDIDOR_WIFI: Corrente: 10.860 mA[0m
+[0;32mI (57335) MEDIDOR_WIFI: Porcentagem: 42.87 %[0m
+[0;32mI (57345) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (58345) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (58345) MEDIDOR_WIFI: RAW: 1883[0m
+[0;32mI (58345) MEDIDOR_WIFI: Tensao: 1.688 V[0m
+[0;32mI (58345) MEDIDOR_WIFI: Corrente: 11.253 mA[0m
+[0;32mI (58355) MEDIDOR_WIFI: Porcentagem: 45.33 %[0m
+[0;32mI (58355) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (58365) MEDIDOR_WIFI: RAW: 1571[0m
+[0;32mI (58365) MEDIDOR_WIFI: Tensao: 1.432 V[0m
+[0;32mI (58365) MEDIDOR_WIFI: Corrente: 9.547 mA[0m
+[0;32mI (58375) MEDIDOR_WIFI: Porcentagem: 34.67 %[0m
+[0;32mI (58385) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (59385) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (59385) MEDIDOR_WIFI: RAW: 1561[0m
+[0;32mI (59385) MEDIDOR_WIFI: Tensao: 1.424 V[0m
+[0;32mI (59385) MEDIDOR_WIFI: Corrente: 9.493 mA[0m
+[0;32mI (59395) MEDIDOR_WIFI: Porcentagem: 34.33 %[0m
+[0;32mI (59395) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (59395) MEDIDOR_WIFI: RAW: 1470[0m
+[0;32mI (59405) MEDIDOR_WIFI: Tensao: 1.349 V[0m
+[0;32mI (59405) MEDIDOR_WIFI: Corrente: 8.993 mA[0m
+[0;32mI (59415) MEDIDOR_WIFI: Porcentagem: 31.21 %[0m
+[0;32mI (59415) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (60425) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (60425) MEDIDOR_WIFI: RAW: 2063[0m
+[0;32mI (60425) MEDIDOR_WIFI: Tensao: 1.836 V[0m
+[0;32mI (60425) MEDIDOR_WIFI: Corrente: 12.240 mA[0m
+[0;32mI (60435) MEDIDOR_WIFI: Porcentagem: 51.50 %[0m
+[0;32mI (60435) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (60435) MEDIDOR_WIFI: RAW: 1981[0m
+[0;32mI (60445) MEDIDOR_WIFI: Tensao: 1.768 V[0m
+[0;32mI (60445) MEDIDOR_WIFI: Corrente: 11.787 mA[0m
+[0;32mI (60455) MEDIDOR_WIFI: Porcentagem: 48.67 %[0m
+[0;32mI (60465) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (61465) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (61465) MEDIDOR_WIFI: RAW: 1688[0m
+[0;32mI (61465) MEDIDOR_WIFI: Tensao: 1.528 V[0m
+[0;32mI (61465) MEDIDOR_WIFI: Corrente: 10.187 mA[0m
+[0;32mI (61475) MEDIDOR_WIFI: Porcentagem: 38.67 %[0m
+[0;32mI (61475) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (61475) MEDIDOR_WIFI: RAW: 1711[0m
+[0;32mI (61485) MEDIDOR_WIFI: Tensao: 1.547 V[0m
+[0;32mI (61485) MEDIDOR_WIFI: Corrente: 10.313 mA[0m
+[0;32mI (61495) MEDIDOR_WIFI: Porcentagem: 39.46 %[0m
+[0;32mI (61495) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (62505) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (62505) MEDIDOR_WIFI: RAW: 1798[0m
+[0;32mI (62505) MEDIDOR_WIFI: Tensao: 1.618 V[0m
+[0;32mI (62505) MEDIDOR_WIFI: Corrente: 10.787 mA[0m
+[0;32mI (62515) MEDIDOR_WIFI: Porcentagem: 42.42 %[0m
+[0;32mI (62515) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (62515) MEDIDOR_WIFI: RAW: 1810[0m
+[0;32mI (62525) MEDIDOR_WIFI: Tensao: 1.628 V[0m
+[0;32mI (62525) MEDIDOR_WIFI: Corrente: 10.853 mA[0m
+[0;32mI (62535) MEDIDOR_WIFI: Porcentagem: 42.83 %[0m
+[0;32mI (62545) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (63545) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (63545) MEDIDOR_WIFI: RAW: 2134[0m
+[0;32mI (63545) MEDIDOR_WIFI: Tensao: 1.894 V[0m
+[0;32mI (63545) MEDIDOR_WIFI: Corrente: 12.627 mA[0m
+[0;32mI (63555) MEDIDOR_WIFI: Porcentagem: 53.92 %[0m
+[0;32mI (63555) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (63565) MEDIDOR_WIFI: RAW: 1582[0m
+[0;32mI (63565) MEDIDOR_WIFI: Tensao: 1.441 V[0m
+[0;32mI (63565) MEDIDOR_WIFI: Corrente: 9.607 mA[0m
+[0;32mI (63575) MEDIDOR_WIFI: Porcentagem: 35.04 %[0m
+[0;32mI (63585) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (64585) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (64585) MEDIDOR_WIFI: RAW: 1822[0m
+[0;32mI (64585) MEDIDOR_WIFI: Tensao: 1.638 V[0m
+[0;32mI (64595) MEDIDOR_WIFI: Corrente: 10.920 mA[0m
+[0;32mI (64595) MEDIDOR_WIFI: Porcentagem: 43.25 %[0m
+[0;32mI (64595) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (64605) MEDIDOR_WIFI: RAW: 1685[0m
+[0;32mI (64605) MEDIDOR_WIFI: Tensao: 1.525 V[0m
+[0;32mI (64605) MEDIDOR_WIFI: Corrente: 10.167 mA[0m
+[0;32mI (64615) MEDIDOR_WIFI: Porcentagem: 38.54 %[0m
+[0;32mI (64625) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (65625) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (65625) MEDIDOR_WIFI: RAW: 2264[0m
+[0;32mI (65625) MEDIDOR_WIFI: Tensao: 2.001 V[0m
+[0;32mI (65625) MEDIDOR_WIFI: Corrente: 13.340 mA[0m
+[0;32mI (65635) MEDIDOR_WIFI: Porcentagem: 58.37 %[0m
+[0;32mI (65635) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (65635) MEDIDOR_WIFI: RAW: 2118[0m
+[0;32mI (65645) MEDIDOR_WIFI: Tensao: 1.881 V[0m
+[0;32mI (65645) MEDIDOR_WIFI: Corrente: 12.540 mA[0m
+[0;32mI (65655) MEDIDOR_WIFI: Porcentagem: 53.38 %[0m
+[0;32mI (65665) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (66665) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (66665) MEDIDOR_WIFI: RAW: 1960[0m
+[0;32mI (66665) MEDIDOR_WIFI: Tensao: 1.751 V[0m
+[0;32mI (66665) MEDIDOR_WIFI: Corrente: 11.673 mA[0m
+[0;32mI (66675) MEDIDOR_WIFI: Porcentagem: 47.96 %[0m
+[0;32mI (66675) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (66675) MEDIDOR_WIFI: RAW: 1829[0m
+[0;32mI (66685) MEDIDOR_WIFI: Tensao: 1.644 V[0m
+[0;32mI (66685) MEDIDOR_WIFI: Corrente: 10.960 mA[0m
+[0;32mI (66695) MEDIDOR_WIFI: Porcentagem: 43.50 %[0m
+[0;32mI (66705) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (67705) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (67705) MEDIDOR_WIFI: RAW: 1805[0m
+[0;32mI (67705) MEDIDOR_WIFI: Tensao: 1.624 V[0m
+[0;32mI (67705) MEDIDOR_WIFI: Corrente: 10.827 mA[0m
+[0;32mI (67715) MEDIDOR_WIFI: Porcentagem: 42.67 %[0m
+[0;32mI (67715) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (67715) MEDIDOR_WIFI: RAW: 2112[0m
+[0;32mI (67725) MEDIDOR_WIFI: Tensao: 1.876 V[0m
+[0;32mI (67725) MEDIDOR_WIFI: Corrente: 12.507 mA[0m
+[0;32mI (67735) MEDIDOR_WIFI: Porcentagem: 53.17 %[0m
+[0;32mI (67745) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (68745) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (68745) MEDIDOR_WIFI: RAW: 2226[0m
+[0;32mI (68745) MEDIDOR_WIFI: Tensao: 1.970 V[0m
+[0;32mI (68745) MEDIDOR_WIFI: Corrente: 13.133 mA[0m
+[0;32mI (68755) MEDIDOR_WIFI: Porcentagem: 57.08 %[0m
+[0;32mI (68755) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (68755) MEDIDOR_WIFI: RAW: 2165[0m
+[0;32mI (68765) MEDIDOR_WIFI: Tensao: 1.919 V[0m
+[0;32mI (68765) MEDIDOR_WIFI: Corrente: 12.793 mA[0m
+[0;32mI (68775) MEDIDOR_WIFI: Porcentagem: 54.96 %[0m
+[0;32mI (68785) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (69785) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (69785) MEDIDOR_WIFI: RAW: 1800[0m
+[0;32mI (69785) MEDIDOR_WIFI: Tensao: 1.620 V[0m
+[0;32mI (69785) MEDIDOR_WIFI: Corrente: 10.800 mA[0m
+[0;32mI (69795) MEDIDOR_WIFI: Porcentagem: 42.50 %[0m
+[0;32mI (69795) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (69795) MEDIDOR_WIFI: RAW: 1840[0m
+[0;32mI (69805) MEDIDOR_WIFI: Tensao: 1.653 V[0m
+[0;32mI (69805) MEDIDOR_WIFI: Corrente: 11.020 mA[0m
+[0;32mI (69815) MEDIDOR_WIFI: Porcentagem: 43.88 %[0m
+[0;32mI (69815) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (70825) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (70825) MEDIDOR_WIFI: RAW: 2076[0m
+[0;32mI (70825) MEDIDOR_WIFI: Tensao: 1.846 V[0m
+[0;32mI (70825) MEDIDOR_WIFI: Corrente: 12.307 mA[0m
+[0;32mI (70835) MEDIDOR_WIFI: Porcentagem: 51.92 %[0m
+[0;32mI (70835) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (70835) MEDIDOR_WIFI: RAW: 1669[0m
+[0;32mI (70845) MEDIDOR_WIFI: Tensao: 1.512 V[0m
+[0;32mI (70845) MEDIDOR_WIFI: Corrente: 10.080 mA[0m
+[0;32mI (70855) MEDIDOR_WIFI: Porcentagem: 38.00 %[0m
+[0;32mI (70865) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (71865) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (71865) MEDIDOR_WIFI: RAW: 2283[0m
+[0;32mI (71865) MEDIDOR_WIFI: Tensao: 2.016 V[0m
+[0;32mI (71865) MEDIDOR_WIFI: Corrente: 13.440 mA[0m
+[0;32mI (71875) MEDIDOR_WIFI: Porcentagem: 59.00 %[0m
+[0;32mI (71875) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (71875) MEDIDOR_WIFI: RAW: 1471[0m
+[0;32mI (71885) MEDIDOR_WIFI: Tensao: 1.350 V[0m
+[0;32mI (71885) MEDIDOR_WIFI: Corrente: 9.000 mA[0m
+[0;32mI (71895) MEDIDOR_WIFI: Porcentagem: 31.25 %[0m
+[0;32mI (71905) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (72905) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (72905) MEDIDOR_WIFI: RAW: 1899[0m
+[0;32mI (72905) MEDIDOR_WIFI: Tensao: 1.701 V[0m
+[0;32mI (72905) MEDIDOR_WIFI: Corrente: 11.340 mA[0m
+[0;32mI (72915) MEDIDOR_WIFI: Porcentagem: 45.88 %[0m
+[0;32mI (72915) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (72925) MEDIDOR_WIFI: RAW: 1452[0m
+[0;32mI (72925) MEDIDOR_WIFI: Tensao: 1.334 V[0m
+[0;32mI (72925) MEDIDOR_WIFI: Corrente: 8.893 mA[0m
+[0;32mI (72935) MEDIDOR_WIFI: Porcentagem: 30.58 %[0m
+[0;32mI (72945) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (73945) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (73945) MEDIDOR_WIFI: RAW: 2307[0m
+[0;32mI (73945) MEDIDOR_WIFI: Tensao: 2.036 V[0m
+[0;32mI (73945) MEDIDOR_WIFI: Corrente: 13.573 mA[0m
+[0;32mI (73955) MEDIDOR_WIFI: Porcentagem: 59.83 %[0m
+[0;32mI (73955) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (73955) MEDIDOR_WIFI: RAW: 1845[0m
+[0;32mI (73965) MEDIDOR_WIFI: Tensao: 1.657 V[0m
+[0;32mI (73965) MEDIDOR_WIFI: Corrente: 11.047 mA[0m
+[0;32mI (73975) MEDIDOR_WIFI: Porcentagem: 44.04 %[0m
+[0;32mI (73985) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (74985) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (74985) MEDIDOR_WIFI: RAW: 2170[0m
+[0;32mI (74985) MEDIDOR_WIFI: Tensao: 1.924 V[0m
+[0;32mI (74985) MEDIDOR_WIFI: Corrente: 12.827 mA[0m
+[0;32mI (74995) MEDIDOR_WIFI: Porcentagem: 55.17 %[0m
+[0;32mI (74995) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (74995) MEDIDOR_WIFI: RAW: 1608[0m
+[0;32mI (75005) MEDIDOR_WIFI: Tensao: 1.462 V[0m
+[0;32mI (75005) MEDIDOR_WIFI: Corrente: 9.747 mA[0m
+[0;32mI (75015) MEDIDOR_WIFI: Porcentagem: 35.92 %[0m
+[0;32mI (75025) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (76025) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (76025) MEDIDOR_WIFI: RAW: 1853[0m
+[0;32mI (76025) MEDIDOR_WIFI: Tensao: 1.663 V[0m
+[0;32mI (76025) MEDIDOR_WIFI: Corrente: 11.087 mA[0m
+[0;32mI (76035) MEDIDOR_WIFI: Porcentagem: 44.29 %[0m
+[0;32mI (76035) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (76035) MEDIDOR_WIFI: RAW: 1766[0m
+[0;32mI (76045) MEDIDOR_WIFI: Tensao: 1.592 V[0m
+[0;32mI (76045) MEDIDOR_WIFI: Corrente: 10.613 mA[0m
+[0;32mI (76055) MEDIDOR_WIFI: Porcentagem: 41.33 %[0m
+[0;32mI (76065) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (77065) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (77065) MEDIDOR_WIFI: RAW: 2295[0m
+[0;32mI (77065) MEDIDOR_WIFI: Tensao: 2.026 V[0m
+[0;32mI (77065) MEDIDOR_WIFI: Corrente: 13.507 mA[0m
+[0;32mI (77075) MEDIDOR_WIFI: Porcentagem: 59.42 %[0m
+[0;32mI (77075) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (77075) MEDIDOR_WIFI: RAW: 2193[0m
+[0;32mI (77085) MEDIDOR_WIFI: Tensao: 1.942 V[0m
+[0;32mI (77085) MEDIDOR_WIFI: Corrente: 12.947 mA[0m
+[0;32mI (77095) MEDIDOR_WIFI: Porcentagem: 55.92 %[0m
+[0;32mI (77105) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (78105) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (78105) MEDIDOR_WIFI: RAW: 1884[0m
+[0;32mI (78105) MEDIDOR_WIFI: Tensao: 1.689 V[0m
+[0;32mI (78105) MEDIDOR_WIFI: Corrente: 11.260 mA[0m
+[0;32mI (78115) MEDIDOR_WIFI: Porcentagem: 45.38 %[0m
+[0;32mI (78115) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (78125) MEDIDOR_WIFI: RAW: 1868[0m
+[0;32mI (78125) MEDIDOR_WIFI: Tensao: 1.676 V[0m
+[0;32mI (78125) MEDIDOR_WIFI: Corrente: 11.173 mA[0m
+[0;32mI (78135) MEDIDOR_WIFI: Porcentagem: 44.83 %[0m
+[0;32mI (78145) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (79145) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (79145) MEDIDOR_WIFI: RAW: 1986[0m
+[0;32mI (79145) MEDIDOR_WIFI: Tensao: 1.773 V[0m
+[0;32mI (79145) MEDIDOR_WIFI: Corrente: 11.820 mA[0m
+[0;32mI (79155) MEDIDOR_WIFI: Porcentagem: 48.88 %[0m
+[0;32mI (79155) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (79165) MEDIDOR_WIFI: RAW: 1858[0m
+[0;32mI (79165) MEDIDOR_WIFI: Tensao: 1.667 V[0m
+[0;32mI (79165) MEDIDOR_WIFI: Corrente: 11.113 mA[0m
+[0;32mI (79175) MEDIDOR_WIFI: Porcentagem: 44.46 %[0m
+[0;32mI (79185) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (80185) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (80185) MEDIDOR_WIFI: RAW: 2354[0m
+[0;32mI (80185) MEDIDOR_WIFI: Tensao: 2.075 V[0m
+[0;32mI (80185) MEDIDOR_WIFI: Corrente: 13.833 mA[0m
+[0;32mI (80195) MEDIDOR_WIFI: Porcentagem: 61.46 %[0m
+[0;32mI (80195) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (80195) MEDIDOR_WIFI: RAW: 1938[0m
+[0;32mI (80205) MEDIDOR_WIFI: Tensao: 1.733 V[0m
+[0;32mI (80205) MEDIDOR_WIFI: Corrente: 11.553 mA[0m
+[0;32mI (80215) MEDIDOR_WIFI: Porcentagem: 47.21 %[0m
+[0;32mI (80225) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (81225) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (81225) MEDIDOR_WIFI: RAW: 1904[0m
+[0;32mI (81225) MEDIDOR_WIFI: Tensao: 1.705 V[0m
+[0;32mI (81225) MEDIDOR_WIFI: Corrente: 11.367 mA[0m
+[0;32mI (81235) MEDIDOR_WIFI: Porcentagem: 46.04 %[0m
+[0;32mI (81235) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (81235) MEDIDOR_WIFI: RAW: 1659[0m
+[0;32mI (81245) MEDIDOR_WIFI: Tensao: 1.504 V[0m
+[0;32mI (81245) MEDIDOR_WIFI: Corrente: 10.027 mA[0m
+[0;32mI (81255) MEDIDOR_WIFI: Porcentagem: 37.67 %[0m
+[0;32mI (81265) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (82265) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (82265) MEDIDOR_WIFI: RAW: 2127[0m
+[0;32mI (82265) MEDIDOR_WIFI: Tensao: 1.888 V[0m
+[0;32mI (82265) MEDIDOR_WIFI: Corrente: 12.587 mA[0m
+[0;32mI (82275) MEDIDOR_WIFI: Porcentagem: 53.67 %[0m
+[0;32mI (82275) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (82275) MEDIDOR_WIFI: RAW: 1653[0m
+[0;32mI (82285) MEDIDOR_WIFI: Tensao: 1.499 V[0m
+[0;32mI (82285) MEDIDOR_WIFI: Corrente: 9.993 mA[0m
+[0;32mI (82295) MEDIDOR_WIFI: Porcentagem: 37.46 %[0m
+[0;32mI (82305) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (83305) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (83305) MEDIDOR_WIFI: RAW: 2324[0m
+[0;32mI (83305) MEDIDOR_WIFI: Tensao: 2.050 V[0m
+[0;32mI (83305) MEDIDOR_WIFI: Corrente: 13.667 mA[0m
+[0;32mI (83315) MEDIDOR_WIFI: Porcentagem: 60.42 %[0m
+[0;32mI (83315) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (83315) MEDIDOR_WIFI: RAW: 1460[0m
+[0;32mI (83325) MEDIDOR_WIFI: Tensao: 1.341 V[0m
+[0;32mI (83325) MEDIDOR_WIFI: Corrente: 8.940 mA[0m
+[0;32mI (83335) MEDIDOR_WIFI: Porcentagem: 30.87 %[0m
+[0;32mI (83335) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (84335) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (84335) MEDIDOR_WIFI: RAW: 2669[0m
+[0;32mI (84335) MEDIDOR_WIFI: Tensao: 2.333 V[0m
+[0;32mI (84335) MEDIDOR_WIFI: Corrente: 15.553 mA[0m
+[0;32mI (84345) MEDIDOR_WIFI: Porcentagem: 72.21 %[0m
+[0;32mI (84345) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (84345) MEDIDOR_WIFI: RAW: 1987[0m
+[0;32mI (84355) MEDIDOR_WIFI: Tensao: 1.773 V[0m
+[0;32mI (84355) MEDIDOR_WIFI: Corrente: 11.820 mA[0m
+[0;32mI (84365) MEDIDOR_WIFI: Porcentagem: 48.88 %[0m
+[0;32mI (84375) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (85375) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (85375) MEDIDOR_WIFI: RAW: 2243[0m
+[0;32mI (85375) MEDIDOR_WIFI: Tensao: 1.984 V[0m
+[0;32mI (85375) MEDIDOR_WIFI: Corrente: 13.227 mA[0m
+[0;32mI (85385) MEDIDOR_WIFI: Porcentagem: 57.67 %[0m
+[0;32mI (85385) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (85395) MEDIDOR_WIFI: RAW: 1720[0m
+[0;32mI (85395) MEDIDOR_WIFI: Tensao: 1.554 V[0m
+[0;32mI (85395) MEDIDOR_WIFI: Corrente: 10.360 mA[0m
+[0;32mI (85405) MEDIDOR_WIFI: Porcentagem: 39.75 %[0m
+[0;32mI (85415) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (86415) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (86415) MEDIDOR_WIFI: RAW: 2072[0m
+[0;32mI (86415) MEDIDOR_WIFI: Tensao: 1.843 V[0m
+[0;32mI (86415) MEDIDOR_WIFI: Corrente: 12.287 mA[0m
+[0;32mI (86425) MEDIDOR_WIFI: Porcentagem: 51.79 %[0m
+[0;32mI (86425) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (86425) MEDIDOR_WIFI: RAW: 2036[0m
+[0;32mI (86435) MEDIDOR_WIFI: Tensao: 1.814 V[0m
+[0;32mI (86435) MEDIDOR_WIFI: Corrente: 12.093 mA[0m
+[0;32mI (86445) MEDIDOR_WIFI: Porcentagem: 50.58 %[0m
+[0;32mI (86455) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (87455) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (87455) MEDIDOR_WIFI: RAW: 2377[0m
+[0;32mI (87455) MEDIDOR_WIFI: Tensao: 2.094 V[0m
+[0;32mI (87455) MEDIDOR_WIFI: Corrente: 13.960 mA[0m
+[0;32mI (87465) MEDIDOR_WIFI: Porcentagem: 62.25 %[0m
+[0;32mI (87465) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (87475) MEDIDOR_WIFI: RAW: 1878[0m
+[0;32mI (87475) MEDIDOR_WIFI: Tensao: 1.684 V[0m
+[0;32mI (87475) MEDIDOR_WIFI: Corrente: 11.227 mA[0m
+[0;32mI (87485) MEDIDOR_WIFI: Porcentagem: 45.17 %[0m
+[0;32mI (87495) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (88495) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (88495) MEDIDOR_WIFI: RAW: 1917[0m
+[0;32mI (88495) MEDIDOR_WIFI: Tensao: 1.716 V[0m
+[0;32mI (88495) MEDIDOR_WIFI: Corrente: 11.440 mA[0m
+[0;32mI (88505) MEDIDOR_WIFI: Porcentagem: 46.50 %[0m
+[0;32mI (88505) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (88505) MEDIDOR_WIFI: RAW: 1601[0m
+[0;32mI (88515) MEDIDOR_WIFI: Tensao: 1.456 V[0m
+[0;32mI (88515) MEDIDOR_WIFI: Corrente: 9.707 mA[0m
+[0;32mI (88525) MEDIDOR_WIFI: Porcentagem: 35.67 %[0m
+[0;32mI (88535) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (89535) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (89535) MEDIDOR_WIFI: RAW: 2285[0m
+[0;32mI (89535) MEDIDOR_WIFI: Tensao: 2.018 V[0m
+[0;32mI (89535) MEDIDOR_WIFI: Corrente: 13.453 mA[0m
+[0;32mI (89545) MEDIDOR_WIFI: Porcentagem: 59.08 %[0m
+[0;32mI (89545) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (89545) MEDIDOR_WIFI: RAW: 1686[0m
+[0;32mI (89555) MEDIDOR_WIFI: Tensao: 1.526 V[0m
+[0;32mI (89555) MEDIDOR_WIFI: Corrente: 10.173 mA[0m
+[0;32mI (89565) MEDIDOR_WIFI: Porcentagem: 38.58 %[0m
+[0;32mI (89575) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (90575) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (90575) MEDIDOR_WIFI: RAW: 2156[0m
+[0;32mI (90575) MEDIDOR_WIFI: Tensao: 1.912 V[0m
+[0;32mI (90575) MEDIDOR_WIFI: Corrente: 12.747 mA[0m
+[0;32mI (90585) MEDIDOR_WIFI: Porcentagem: 54.67 %[0m
+[0;32mI (90585) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (90595) MEDIDOR_WIFI: RAW: 1485[0m
+[0;32mI (90595) MEDIDOR_WIFI: Tensao: 1.361 V[0m
+[0;32mI (90595) MEDIDOR_WIFI: Corrente: 9.073 mA[0m
+[0;32mI (90605) MEDIDOR_WIFI: Porcentagem: 31.71 %[0m
+[0;32mI (90615) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (91615) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (91615) MEDIDOR_WIFI: RAW: 1848[0m
+[0;32mI (91615) MEDIDOR_WIFI: Tensao: 1.659 V[0m
+[0;32mI (91615) MEDIDOR_WIFI: Corrente: 11.060 mA[0m
+[0;32mI (91625) MEDIDOR_WIFI: Porcentagem: 44.13 %[0m
+[0;32mI (91625) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (91635) MEDIDOR_WIFI: RAW: 1497[0m
+[0;32mI (91635) MEDIDOR_WIFI: Tensao: 1.371 V[0m
+[0;32mI (91635) MEDIDOR_WIFI: Corrente: 9.140 mA[0m
+[0;32mI (91645) MEDIDOR_WIFI: Porcentagem: 32.13 %[0m
+[0;32mI (91655) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (92655) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (92655) MEDIDOR_WIFI: RAW: 2290[0m
+[0;32mI (92655) MEDIDOR_WIFI: Tensao: 2.022 V[0m
+[0;32mI (92655) MEDIDOR_WIFI: Corrente: 13.480 mA[0m
+[0;32mI (92665) MEDIDOR_WIFI: Porcentagem: 59.25 %[0m
+[0;32mI (92665) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (92665) MEDIDOR_WIFI: RAW: 1894[0m
+[0;32mI (92675) MEDIDOR_WIFI: Tensao: 1.697 V[0m
+[0;32mI (92675) MEDIDOR_WIFI: Corrente: 11.313 mA[0m
+[0;32mI (92685) MEDIDOR_WIFI: Porcentagem: 45.71 %[0m
+[0;32mI (92695) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (93695) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (93695) MEDIDOR_WIFI: RAW: 1877[0m
+[0;32mI (93695) MEDIDOR_WIFI: Tensao: 1.683 V[0m
+[0;32mI (93695) MEDIDOR_WIFI: Corrente: 11.220 mA[0m
+[0;32mI (93705) MEDIDOR_WIFI: Porcentagem: 45.12 %[0m
+[0;32mI (93705) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (93705) MEDIDOR_WIFI: RAW: 1635[0m
+[0;32mI (93715) MEDIDOR_WIFI: Tensao: 1.484 V[0m
+[0;32mI (93715) MEDIDOR_WIFI: Corrente: 9.893 mA[0m
+[0;32mI (93725) MEDIDOR_WIFI: Porcentagem: 36.83 %[0m
+[0;32mI (93735) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (94735) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (94735) MEDIDOR_WIFI: RAW: 2005[0m
+[0;32mI (94735) MEDIDOR_WIFI: Tensao: 1.788 V[0m
+[0;32mI (94735) MEDIDOR_WIFI: Corrente: 11.920 mA[0m
+[0;32mI (94745) MEDIDOR_WIFI: Porcentagem: 49.50 %[0m
+[0;32mI (94745) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (94745) MEDIDOR_WIFI: RAW: 1737[0m
+[0;32mI (94755) MEDIDOR_WIFI: Tensao: 1.568 V[0m
+[0;32mI (94755) MEDIDOR_WIFI: Corrente: 10.453 mA[0m
+[0;32mI (94765) MEDIDOR_WIFI: Porcentagem: 40.33 %[0m
+[0;32mI (94775) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (95775) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (95775) MEDIDOR_WIFI: RAW: 2285[0m
+[0;32mI (95775) MEDIDOR_WIFI: Tensao: 2.018 V[0m
+[0;32mI (95775) MEDIDOR_WIFI: Corrente: 13.453 mA[0m
+[0;32mI (95785) MEDIDOR_WIFI: Porcentagem: 59.08 %[0m
+[0;32mI (95785) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (95785) MEDIDOR_WIFI: RAW: 1527[0m
+[0;32mI (95795) MEDIDOR_WIFI: Tensao: 1.396 V[0m
+[0;32mI (95795) MEDIDOR_WIFI: Corrente: 9.307 mA[0m
+[0;32mI (95805) MEDIDOR_WIFI: Porcentagem: 33.17 %[0m
+[0;32mI (95815) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (96815) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (96815) MEDIDOR_WIFI: RAW: 1853[0m
+[0;32mI (96815) MEDIDOR_WIFI: Tensao: 1.663 V[0m
+[0;32mI (96815) MEDIDOR_WIFI: Corrente: 11.087 mA[0m
+[0;32mI (96825) MEDIDOR_WIFI: Porcentagem: 44.29 %[0m
+[0;32mI (96825) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (96825) MEDIDOR_WIFI: RAW: 1319[0m
+[0;32mI (96835) MEDIDOR_WIFI: Tensao: 1.225 V[0m
+[0;32mI (96835) MEDIDOR_WIFI: Corrente: 8.167 mA[0m
+[0;32mI (96845) MEDIDOR_WIFI: Porcentagem: 26.04 %[0m
+[0;32mI (96855) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (97855) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (97855) MEDIDOR_WIFI: RAW: 2287[0m
+[0;32mI (97855) MEDIDOR_WIFI: Tensao: 2.020 V[0m
+[0;32mI (97855) MEDIDOR_WIFI: Corrente: 13.467 mA[0m
+[0;32mI (97865) MEDIDOR_WIFI: Porcentagem: 59.17 %[0m
+[0;32mI (97865) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (97875) MEDIDOR_WIFI: RAW: 1836[0m
+[0;32mI (97875) MEDIDOR_WIFI: Tensao: 1.649 V[0m
+[0;32mI (97875) MEDIDOR_WIFI: Corrente: 10.993 mA[0m
+[0;32mI (97885) MEDIDOR_WIFI: Porcentagem: 43.71 %[0m
+[0;32mI (97895) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (98895) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (98895) MEDIDOR_WIFI: RAW: 1992[0m
+[0;32mI (98895) MEDIDOR_WIFI: Tensao: 1.777 V[0m
+[0;32mI (98895) MEDIDOR_WIFI: Corrente: 11.847 mA[0m
+[0;32mI (98905) MEDIDOR_WIFI: Porcentagem: 49.04 %[0m
+[0;32mI (98905) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (98915) MEDIDOR_WIFI: RAW: 1598[0m
+[0;32mI (98915) MEDIDOR_WIFI: Tensao: 1.454 V[0m
+[0;32mI (98915) MEDIDOR_WIFI: Corrente: 9.693 mA[0m
+[0;32mI (98925) MEDIDOR_WIFI: Porcentagem: 35.58 %[0m
+[0;32mI (98935) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (99935) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (99935) MEDIDOR_WIFI: RAW: 1810[0m
+[0;32mI (99935) MEDIDOR_WIFI: Tensao: 1.628 V[0m
+[0;32mI (99935) MEDIDOR_WIFI: Corrente: 10.853 mA[0m
+[0;32mI (99945) MEDIDOR_WIFI: Porcentagem: 42.83 %[0m
+[0;32mI (99945) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (99945) MEDIDOR_WIFI: RAW: 1903[0m
+[0;32mI (99955) MEDIDOR_WIFI: Tensao: 1.704 V[0m
+[0;32mI (99955) MEDIDOR_WIFI: Corrente: 11.360 mA[0m
+[0;32mI (99965) MEDIDOR_WIFI: Porcentagem: 46.00 %[0m
+[0;32mI (99975) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (100975) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (100975) MEDIDOR_WIFI: RAW: 2201[0m
+[0;32mI (100975) MEDIDOR_WIFI: Tensao: 1.949 V[0m
+[0;32mI (100975) MEDIDOR_WIFI: Corrente: 12.993 mA[0m
+[0;32mI (100985) MEDIDOR_WIFI: Porcentagem: 56.21 %[0m
+[0;32mI (100985) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (100995) MEDIDOR_WIFI: RAW: 1963[0m
+[0;32mI (100995) MEDIDOR_WIFI: Tensao: 1.754 V[0m
+[0;32mI (100995) MEDIDOR_WIFI: Corrente: 11.693 mA[0m
+[0;32mI (101005) MEDIDOR_WIFI: Porcentagem: 48.08 %[0m
+[0;32mI (101015) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (102015) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (102015) MEDIDOR_WIFI: RAW: 1785[0m
+[0;32mI (102015) MEDIDOR_WIFI: Tensao: 1.608 V[0m
+[0;32mI (102015) MEDIDOR_WIFI: Corrente: 10.720 mA[0m
+[0;32mI (102025) MEDIDOR_WIFI: Porcentagem: 42.00 %[0m
+[0;32mI (102025) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (102035) MEDIDOR_WIFI: RAW: 1671[0m
+[0;32mI (102035) MEDIDOR_WIFI: Tensao: 1.514 V[0m
+[0;32mI (102035) MEDIDOR_WIFI: Corrente: 10.093 mA[0m
+[0;32mI (102045) MEDIDOR_WIFI: Porcentagem: 38.08 %[0m
+[0;32mI (102055) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (103055) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (103055) MEDIDOR_WIFI: RAW: 2195[0m
+[0;32mI (103055) MEDIDOR_WIFI: Tensao: 1.944 V[0m
+[0;32mI (103055) MEDIDOR_WIFI: Corrente: 12.960 mA[0m
+[0;32mI (103065) MEDIDOR_WIFI: Porcentagem: 56.00 %[0m
+[0;32mI (103065) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (103075) MEDIDOR_WIFI: RAW: 1738[0m
+[0;32mI (103075) MEDIDOR_WIFI: Tensao: 1.569 V[0m
+[0;32mI (103075) MEDIDOR_WIFI: Corrente: 10.460 mA[0m
+[0;32mI (103085) MEDIDOR_WIFI: Porcentagem: 40.38 %[0m
+[0;32mI (103095) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (104095) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (104095) MEDIDOR_WIFI: RAW: 2117[0m
+[0;32mI (104095) MEDIDOR_WIFI: Tensao: 1.880 V[0m
+[0;32mI (104095) MEDIDOR_WIFI: Corrente: 12.533 mA[0m
+[0;32mI (104105) MEDIDOR_WIFI: Porcentagem: 53.33 %[0m
+[0;32mI (104105) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (104115) MEDIDOR_WIFI: RAW: 1525[0m
+[0;32mI (104115) MEDIDOR_WIFI: Tensao: 1.394 V[0m
+[0;32mI (104115) MEDIDOR_WIFI: Corrente: 9.293 mA[0m
+[0;32mI (104125) MEDIDOR_WIFI: Porcentagem: 33.08 %[0m
+[0;32mI (104135) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (105135) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (105135) MEDIDOR_WIFI: RAW: 2027[0m
+[0;32mI (105135) MEDIDOR_WIFI: Tensao: 1.806 V[0m
+[0;32mI (105135) MEDIDOR_WIFI: Corrente: 12.040 mA[0m
+[0;32mI (105145) MEDIDOR_WIFI: Porcentagem: 50.25 %[0m
+[0;32mI (105145) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (105155) MEDIDOR_WIFI: RAW: 1791[0m
+[0;32mI (105155) MEDIDOR_WIFI: Tensao: 1.612 V[0m
+[0;32mI (105155) MEDIDOR_WIFI: Corrente: 10.747 mA[0m
+[0;32mI (105165) MEDIDOR_WIFI: Porcentagem: 42.17 %[0m
+[0;32mI (105175) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (106175) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (106175) MEDIDOR_WIFI: RAW: 2396[0m
+[0;32mI (106175) MEDIDOR_WIFI: Tensao: 2.109 V[0m
+[0;32mI (106175) MEDIDOR_WIFI: Corrente: 14.060 mA[0m
+[0;32mI (106185) MEDIDOR_WIFI: Porcentagem: 62.88 %[0m
+[0;32mI (106185) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (106195) MEDIDOR_WIFI: RAW: 1940[0m
+[0;32mI (106195) MEDIDOR_WIFI: Tensao: 1.735 V[0m
+[0;32mI (106195) MEDIDOR_WIFI: Corrente: 11.567 mA[0m
+[0;32mI (106205) MEDIDOR_WIFI: Porcentagem: 47.29 %[0m
+[0;32mI (106215) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (107215) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (107215) MEDIDOR_WIFI: RAW: 1932[0m
+[0;32mI (107215) MEDIDOR_WIFI: Tensao: 1.728 V[0m
+[0;32mI (107215) MEDIDOR_WIFI: Corrente: 11.520 mA[0m
+[0;32mI (107225) MEDIDOR_WIFI: Porcentagem: 47.00 %[0m
+[0;32mI (107225) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (107235) MEDIDOR_WIFI: RAW: 1653[0m
+[0;32mI (107235) MEDIDOR_WIFI: Tensao: 1.499 V[0m
+[0;32mI (107235) MEDIDOR_WIFI: Corrente: 9.993 mA[0m
+[0;32mI (107245) MEDIDOR_WIFI: Porcentagem: 37.46 %[0m
+[0;32mI (107255) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (108255) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (108255) MEDIDOR_WIFI: RAW: 2326[0m
+[0;32mI (108255) MEDIDOR_WIFI: Tensao: 2.052 V[0m
+[0;32mI (108255) MEDIDOR_WIFI: Corrente: 13.680 mA[0m
+[0;32mI (108265) MEDIDOR_WIFI: Porcentagem: 60.50 %[0m
+[0;32mI (108265) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (108275) MEDIDOR_WIFI: RAW: 1856[0m
+[0;32mI (108275) MEDIDOR_WIFI: Tensao: 1.666 V[0m
+[0;32mI (108275) MEDIDOR_WIFI: Corrente: 11.107 mA[0m
+[0;32mI (108285) MEDIDOR_WIFI: Porcentagem: 44.42 %[0m
+[0;32mI (108295) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (109295) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (109295) MEDIDOR_WIFI: RAW: 2056[0m
+[0;32mI (109295) MEDIDOR_WIFI: Tensao: 1.830 V[0m
+[0;32mI (109295) MEDIDOR_WIFI: Corrente: 12.200 mA[0m
+[0;32mI (109305) MEDIDOR_WIFI: Porcentagem: 51.25 %[0m
+[0;32mI (109305) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (109315) MEDIDOR_WIFI: RAW: 1621[0m
+[0;32mI (109315) MEDIDOR_WIFI: Tensao: 1.473 V[0m
+[0;32mI (109315) MEDIDOR_WIFI: Corrente: 9.820 mA[0m
+[0;32mI (109325) MEDIDOR_WIFI: Porcentagem: 36.38 %[0m
+[0;32mI (109335) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (110335) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (110335) MEDIDOR_WIFI: RAW: 1926[0m
+[0;32mI (110335) MEDIDOR_WIFI: Tensao: 1.723 V[0m
+[0;32mI (110335) MEDIDOR_WIFI: Corrente: 11.487 mA[0m
+[0;32mI (110345) MEDIDOR_WIFI: Porcentagem: 46.79 %[0m
+[0;32mI (110345) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (110355) MEDIDOR_WIFI: RAW: 1924[0m
+[0;32mI (110355) MEDIDOR_WIFI: Tensao: 1.722 V[0m
+[0;32mI (110355) MEDIDOR_WIFI: Corrente: 11.480 mA[0m
+[0;32mI (110365) MEDIDOR_WIFI: Porcentagem: 46.75 %[0m
+[0;32mI (110375) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (111375) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (111375) MEDIDOR_WIFI: RAW: 2256[0m
+[0;32mI (111375) MEDIDOR_WIFI: Tensao: 1.994 V[0m
+[0;32mI (111375) MEDIDOR_WIFI: Corrente: 13.293 mA[0m
+[0;32mI (111385) MEDIDOR_WIFI: Porcentagem: 58.08 %[0m
+[0;32mI (111385) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (111395) MEDIDOR_WIFI: RAW: 1651[0m
+[0;32mI (111395) MEDIDOR_WIFI: Tensao: 1.497 V[0m
+[0;32mI (111395) MEDIDOR_WIFI: Corrente: 9.980 mA[0m
+[0;32mI (111405) MEDIDOR_WIFI: Porcentagem: 37.37 %[0m
+[0;32mI (111415) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (112415) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (112415) MEDIDOR_WIFI: RAW: 1840[0m
+[0;32mI (112415) MEDIDOR_WIFI: Tensao: 1.653 V[0m
+[0;32mI (112415) MEDIDOR_WIFI: Corrente: 11.020 mA[0m
+[0;32mI (112425) MEDIDOR_WIFI: Porcentagem: 43.88 %[0m
+[0;32mI (112425) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (112435) MEDIDOR_WIFI: RAW: 1634[0m
+[0;32mI (112435) MEDIDOR_WIFI: Tensao: 1.484 V[0m
+[0;32mI (112435) MEDIDOR_WIFI: Corrente: 9.893 mA[0m
+[0;32mI (112445) MEDIDOR_WIFI: Porcentagem: 36.83 %[0m
+[0;32mI (112455) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (113455) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (113455) MEDIDOR_WIFI: RAW: 2283[0m
+[0;32mI (113455) MEDIDOR_WIFI: Tensao: 2.016 V[0m
+[0;32mI (113455) MEDIDOR_WIFI: Corrente: 13.440 mA[0m
+[0;32mI (113465) MEDIDOR_WIFI: Porcentagem: 59.00 %[0m
+[0;32mI (113465) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (113475) MEDIDOR_WIFI: RAW: 2115[0m
+[0;32mI (113475) MEDIDOR_WIFI: Tensao: 1.878 V[0m
+[0;32mI (113475) MEDIDOR_WIFI: Corrente: 12.520 mA[0m
+[0;32mI (113485) MEDIDOR_WIFI: Porcentagem: 53.25 %[0m
+[0;32mI (113495) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (114495) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (114495) MEDIDOR_WIFI: RAW: 1858[0m
+[0;32mI (114495) MEDIDOR_WIFI: Tensao: 1.667 V[0m
+[0;32mI (114495) MEDIDOR_WIFI: Corrente: 11.113 mA[0m
+[0;32mI (114505) MEDIDOR_WIFI: Porcentagem: 44.46 %[0m
+[0;32mI (114505) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (114515) MEDIDOR_WIFI: RAW: 1813[0m
+[0;32mI (114515) MEDIDOR_WIFI: Tensao: 1.630 V[0m
+[0;32mI (114515) MEDIDOR_WIFI: Corrente: 10.867 mA[0m
+[0;32mI (114525) MEDIDOR_WIFI: Porcentagem: 42.92 %[0m
+[0;32mI (114535) MEDIDOR_WIFI: Medicoes publicadas![0m
+[0;32mI (115535) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (115535) MEDIDOR_WIFI: RAW: 2121[0m
+[0;32mI (115535) MEDIDOR_WIFI: Tensao: 1.883 V[0m
+[0;32mI (115535) MEDIDOR_WIFI: Corrente: 12.553 mA[0m
+[0;32mI (115545) MEDIDOR_WIFI: Porcentagem: 53.46 %[0m
+[0;32mI (115545) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (115555) MEDIDOR_WIFI: RAW: 1793[0m
+[0;32mI (115555) MEDIDOR_WIFI: Tensao: 1.614 V[0m
+[0;32mI (115555) MEDIDOR_WIFI: Corrente: 10.760 mA[0m
+[0;32mI (115565) MEDIDOR_WIFI: Porcentagem: 42.25 %[0m
+[0;32mI (115575) MEDIDOR_WIFI: Medicoes publicadas![0m

@@ -1,0 +1,924 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ed6ch (126316) map[0m
+[0;32mI (116) esp_image: segment 1: paddr=0002ed94 vaddr=3ffb0000 size=01284h (  4740) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=96be0h (617440) map[0m
+[0;32mI (340) esp_image: segment 3: paddr=000c6c08 vaddr=3ffb1284 size=03420h ( 13344) load[0m
+[0;32mI (345) esp_image: segment 4: paddr=000ca030 vaddr=40080000 size=15c90h ( 89232) load[0m
+[0;32mI (382) esp_image: segment 5: paddr=000dfcc8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (393) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (393) boot: Disabling RNG early entropy source...[0m
+[0;32mI (404) cpu_start: Multicore app[0m
+[0;32mI (412) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (412) cpu_start: Pro cpu start user code[0m
+[0;32mI (412) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (414) app_init: Application information:[0m
+[0;32mI (418) app_init: Project name:     app-template[0m
+[0;32mI (422) app_init: App version:      1[0m
+[0;32mI (426) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (431) app_init: ELF file SHA256:  6a9a2609d...[0m
+[0;32mI (435) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (439) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (443) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (447) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (451) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (457) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (462) heap_init: At 3FFB9308 len 00026CF8 (155 KiB): DRAM[0m
+[0;32mI (467) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (472) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (478) heap_init: At 40095C90 len 0000A370 (40 KiB): IRAM[0m
+[0;32mI (485) spi_flash: detected chip: generic[0m
+[0;32mI (487) spi_flash: flash io: dio[0m
+[0;33mW (490) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (504) main_task: Started on CPU0[0m
+[0;32mI (504) main_task: Calling app_main()[0m
+[0;32mI (504) MAIN: Iniciando sistema...[0m
+[0;32mI (504) MAIN: ADC inicializado![0m
+[0;32mI (514) MAIN: Barramento I2C iniciado![0m
+[0;32mI (514) MAIN: SDA: GPIO21[0m
+[0;32mI (514) MAIN: SCL: GPIO22[0m
+[0;32mI (514) MAIN: Iniciando diagnostico do sensor...[0m
+[0;32mI (524) MAIN: ================================[0m
+[0;32mI (524) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (534) MAIN: ================================[0m
+[0;33mW (534) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;32mI (574) wifi:wifi driver task: 3ffc2484, prio:23, stack:6656, core=0[0m
+[0;32mI (584) wifi:wifi firmware version: e12a754[0m
+[0;32mI (584) wifi:wifi certification version: v7.0[0m
+[0;32mI (584) wifi:config NVS flash: enabled[0m
+[0;32mI (584) wifi:config nano formatting: disabled[0m
+[0;32mI (594) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (594) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (594) wifi:Init management short buffer num: 32[0m
+[0;32mI (604) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (604) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (614) wifi:Init static rx buffer num: 10[0m
+[0;32mI (614) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (624) wifi_init: rx ba win: 6[0m
+[0;32mI (624) wifi_init: accept mbox: 6[0m
+[0;32mI (624) wifi_init: tcpip mbox: 32[0m
+[0;32mI (624) wifi_init: udp mbox: 6[0m
+[0;32mI (634) wifi_init: tcp mbox: 6[0m
+[0;32mI (634) wifi_init: tcp tx win: 5760[0m
+[0;32mI (634) wifi_init: tcp rx win: 5760[0m
+[0;33mW (644) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;32mI (644) wifi_init: tcp mss: 1440[0m
+[0;32mI (644) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (654) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (654) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (664) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;33mW (744) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (744) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (744) wifi:enable tsf[0m
+[0;32mI (774) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (774) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (844) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (1414) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1434) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (2564) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3194) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3214) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3264) wifi:connected with CLIP-2.4GHZ, aid = 4, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3264) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -58, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3274) wifi:pm start, type: 1[0m
+
+[0;32mI (3274) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3294) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3324) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (4044) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4344) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4344) WIFI: Conectado! IP: 172.16.1.157[0m
+[0;32mI (4344) WIFI: Wi-Fi conectado com sucesso![0m
+[0;32mI (4344) MAIN: Sistema conectado ao Wi-Fi![0m
+[0;32mI (4354) WEBSERVER: Servidor HTTP iniciado![0m
+[0;32mI (4354) WEBSERVER: Pagina principal: /[0m
+[0;32mI (4354) WEBSERVER: Dados dos sensores: /dados[0m
+[0;32mI (4364) MAIN: Servidor web iniciado![0m
+[0;32mI (4364) MAIN: Inicializacao do sistema concluida![0m
+[0;32mI (4364) main_task: Returned from app_main()[0m
+[0;32mI (5844) MAIN: ================================[0m
+[0;32mI (5844) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (5844) MAIN: ================================[0m
+[0;33mW (5844) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (5944) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[1;31mE (7044) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (7044) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (7144) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (12144) MAIN: ================================[0m
+[0;32mI (12144) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (12144) MAIN: ================================[0m
+[1;31mE (13144) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (13144) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (14244) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (14244) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (15344) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (15344) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (15444) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (20444) MAIN: ================================[0m
+[0;32mI (20444) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (20444) MAIN: ================================[0m
+[1;31mE (21444) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (21444) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (22544) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (22544) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (23644) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (23644) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (23744) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (28744) MAIN: ================================[0m
+[0;32mI (28744) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (28744) MAIN: ================================[0m
+[1;31mE (29744) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (29744) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (30844) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (30844) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (31944) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (31944) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (32044) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (37044) MAIN: ================================[0m
+[0;32mI (37044) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (37044) MAIN: ================================[0m
+[1;31mE (38044) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (38044) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (39144) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (39144) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (40244) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (40244) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (40344) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (45344) MAIN: ================================[0m
+[0;32mI (45344) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (45344) MAIN: ================================[0m
+[1;31mE (46344) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (46344) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (47444) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (47444) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (48544) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (48544) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (48644) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (53644) MAIN: ================================[0m
+[0;32mI (53644) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (53644) MAIN: ================================[0m
+[1;31mE (54644) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (54644) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (55744) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (55744) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (56844) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (56844) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (56944) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (61944) MAIN: ================================[0m
+[0;32mI (61944) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (61944) MAIN: ================================[0m
+[1;31mE (62944) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (62944) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (64044) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (64044) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (65144) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (65144) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (65244) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (70244) MAIN: ================================[0m
+[0;32mI (70244) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (70244) MAIN: ================================[0m
+[1;31mE (71244) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (71244) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (72344) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (72344) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (73444) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (73444) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (73544) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (78544) MAIN: ================================[0m
+[0;32mI (78544) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (78544) MAIN: ================================[0m
+E BOD: Brownout detector was triggered
+
+
+  I (14) boot: ESP-IDF v6.1 2nd stage bootloader
+[0;32mI (14) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (14) boot: Multicore bootloader[0m
+[0;32mI (15) boot: chip revision: v3.1[0m
+[0;32mI (17) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (21) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (28) boot: Enabling RNG early entropy source...[0m
+[0;32mI (33) boot: Partition Table:[0m
+[0;32mI (35) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (42) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (48) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (55) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (61) boot: End of partition table[0m
+[0;32mI (64) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ed6ch (126316) map[0m
+[0;32mI (117) esp_image: segment 1: paddr=0002ed94 vaddr=3ffb0000 size=01284h (  4740) load[0m
+[0;32mI (119) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=96be0h (617440) map[0m
+[0;32mI (341) esp_image: segment 3: paddr=000c6c08 vaddr=3ffb1284 size=03420h ( 13344) load[0m
+[0;32mI (346) esp_image: segment 4: paddr=000ca030 vaddr=40080000 size=15c90h ( 89232) load[0m
+[0;32mI (383) esp_image: segment 5: paddr=000dfcc8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (394) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (394) boot: Disabling RNG early entropy source...[0m
+[0;32mI (405) cpu_start: Multicore app[0m
+[0;32mI (413) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (413) cpu_start: Pro cpu start user code[0m
+[0;32mI (413) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (415) app_init: Application information:[0m
+[0;32mI (419) app_init: Project name:     app-template[0m
+[0;32mI (423) app_init: App version:      1[0m
+[0;32mI (427) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (432) app_init: ELF file SHA256:  6a9a2609d...[0m
+[0;32mI (436) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (440) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (444) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (448) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (452) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (458) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (463) heap_init: At 3FFB9308 len 00026CF8 (155 KiB): DRAM[0m
+[0;32mI (468) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (473) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (479) heap_init: At 40095C90 len 0000A370 (40 KiB): IRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (488) spi_flash: flash io: dio[0m
+[0;33mW (491) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (505) main_task: Started on CPU0[0m
+[0;32mI (505) main_task: Calling app_main()[0m
+[0;32mI (505) MAIN: Iniciando sistema...[0m
+[0;32mI (505) MAIN: ADC inicializado![0m
+[0;32mI (515) MAIN: Barramento I2C iniciado![0m
+[0;32mI (515) MAIN: SDA: GPIO21[0m
+[0;32mI (515) MAIN: SCL: GPIO22[0m
+[0;32mI (515) MAIN: Iniciando diagnostico do sensor...[0m
+[0;32mI (525) MAIN: ================================[0m
+[0;32mI (525) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (535) MAIN: ================================[0m
+[0;33mW (535) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;32mI (575) wifi:wifi driver task: 3ffc2484, prio:23, stack:6656, core=0[0m
+[0;32mI (585) wifi:wifi firmware version: e12a754[0m
+[0;32mI (585) wifi:wifi certification version: v7.0[0m
+[0;32mI (585) wifi:config NVS flash: enabled[0m
+[0;32mI (585) wifi:config nano formatting: disabled[0m
+[0;32mI (595) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (595) wifi:Init management short buffer num: 32[0m
+[0;32mI (605) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (605) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (615) wifi:Init static rx buffer num: 10[0m
+[0;32mI (615) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (625) wifi_init: rx ba win: 6[0m
+[0;32mI (625) wifi_init: accept mbox: 6[0m
+[0;32mI (625) wifi_init: tcpip mbox: 32[0m
+[0;32mI (625) wifi_init: udp mbox: 6[0m
+[0;32mI (635) wifi_init: tcp mbox: 6[0m
+[0;32mI (635) wifi_init: tcp tx win: 5760[0m
+[0;32mI (635) wifi_init: tcp rx win: 5760[0m
+[0;33mW (645) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;32mI (645) wifi_init: tcp mss: 1440[0m
+[0;32mI (645) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (655) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (655) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (665) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;33mW (745) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (755) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (755) wifi:enable tsf[0m
+[0;32mI (765) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (775) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (845) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (1425) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1435) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (2565) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3215) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3225) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3275) wifi:connected with CLIP-2.4GHZ, aid = 4, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3275) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -59, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3285) wifi:pm start, type: 1[0m
+
+[0;32mI (3285) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3295) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3315) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3525) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4335) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4335) WIFI: Conectado! IP: 172.16.1.157[0m
+[0;32mI (4335) WIFI: Wi-Fi conectado com sucesso![0m
+[0;32mI (4335) MAIN: Sistema conectado ao Wi-Fi![0m
+[0;32mI (4345) WEBSERVER: Servidor HTTP iniciado![0m
+[0;32mI (4345) WEBSERVER: Pagina principal: /[0m
+[0;32mI (4345) WEBSERVER: Dados dos sensores: /dados[0m
+[0;32mI (4355) MAIN: Servidor web iniciado![0m
+[0;32mI (4355) MAIN: Inicializacao do sistema concluida![0m
+[0;32mI (4355) main_task: Returned from app_main()[0m
+[0;32mI (5845) MAIN: ================================[0m
+[0;32mI (5845) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (5845) MAIN: ================================[0m
+[0;33mW (5845) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (5945) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (6045) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (6145) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (11145) MAIN: ================================[0m
+[0;32mI (11145) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (11145) MAIN: ================================[0m
+[0;33mW (11145) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (11245) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (11345) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (11445) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (16445) MAIN: ================================[0m
+[0;32mI (16445) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (16445) MAIN: ================================[0m
+[0;33mW (16445) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (16545) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (16645) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+I (16745) MAIN: DIAGNOSTICO FINALIZADO
+[0;32mI (21745) MAIN: ================================[0m
+[0;32mI (21745) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (21745) MAIN: ================================[0m
+[0;33mW (21745) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (21845) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (21945) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (22045) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (27045) MAIN: ================================[0m
+[0;32mI (27045) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (27045) MAIN: ================================[0m
+[0;33mW (27045) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (27145) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (27245) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (27345) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (32345) MAIN: ================================[0m
+[0;32mI (32345) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (32345) MAIN: ================================[0m
+[0;33mW (32345) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (32445) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;32mI (32545) MAIN: DISPOSITIVO RESPONDE NO ENDERECO 0x45[0m
+[0;32mI (32645) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (37645) MAIN: ================================[0m
+[0;32mI (37645) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (37645) MAIN: ================================[0m
+[0;33mW (37645) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (37745) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (37845) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (37945) MAIN: DIAGNOSTICO FINALIZADO[0m
+E BOD: Brownout detector was triggered
+
+
+ I (14) boot: ESP-IDF v6.1 2nd stage bootloader
+[0;32mI (14) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (14) boot: Multicore bootloader[0m
+[0;32mI (15) boot: chip revision: v3.1[0m
+[0;32mI (17) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (21) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (28) boot: Enabling RNG early entropy source...[0m
+[0;32mI (33) boot: Partition Table:[0m
+[0;32mI (35) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (48) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (55) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (61) boot: End of partition table[0m
+[0;32mI (64) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ed6ch (126316) map[0m
+[0;32mI (117) esp_image: segment 1: paddr=0002ed94 vaddr=3ffb0000 size=01284h (  4740) load[0m
+[0;32mI (119) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=96be0h (617440) map[0m
+[0;32mI (341) esp_image: segment 3: paddr=000c6c08 vaddr=3ffb1284 size=03420h ( 13344) load[0m
+[0;32mI (346) esp_image: segment 4: paddr=000ca030 vaddr=40080000 size=15c90h ( 89232) load[0m
+[0;32mI (383) esp_image: segment 5: paddr=000dfcc8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (394) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (394) boot: Disabling RNG early entropy source...[0m
+[0;32mI (405) cpu_start: Multicore app[0m
+[0;32mI (413) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (413) cpu_start: Pro cpu start user code[0m
+[0;32mI (413) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (415) app_init: Application information:[0m
+[0;32mI (419) app_init: Project name:     app-template[0m
+[0;32mI (423) app_init: App version:      1[0m
+[0;32mI (427) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (432) app_init: ELF file SHA256:  6a9a2609d...[0m
+[0;32mI (436) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (440) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (444) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (448) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (452) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (458) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (463) heap_init: At 3FFB9308 len 00026CF8 (155 KiB): DRAM[0m
+[0;32mI (468) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (473) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (479) heap_init: At 40095C90 len 0000A370 (40 KiB): IRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (488) spi_flash: flash io: dio[0m
+[0;33mW (491) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (505) main_task: Started on CPU0[0m
+[0;32mI (505) main_task: Calling app_main()[0m
+[0;32mI (505) MAIN: Iniciando sistema...[0m
+[0;32mI (505) MAIN: ADC inicializado![0m
+[0;32mI (515) MAIN: Barramento I2C iniciado![0m
+[0;32mI (515) MAIN: SDA: GPIO21[0m
+[0;32mI (515) MAIN: SCL: GPIO22[0m
+[0;32mI (515) MAIN: Iniciando diagnostico do sensor...[0m
+[0;32mI (525) MAIN: ================================[0m
+[0;32mI (525) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (535) MAIN: ================================[0m
+[0;33mW (535) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;32mI (575) wifi:wifi driver task: 3ffc2484, prio:23, stack:6656, core=0[0m
+[0;32mI (585) wifi:wifi firmware version: e12a754[0m
+[0;32mI (585) wifi:wifi certification version: v7.0[0m
+[0;32mI (585) wifi:config NVS flash: enabled[0m
+[0;32mI (585) wifi:config nano formatting: disabled[0m
+[0;32mI (595) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (595) wifi:Init management short buffer num: 32[0m
+[0;32mI (605) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (605) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (615) wifi:Init static rx buffer num: 10[0m
+[0;32mI (615) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (625) wifi_init: rx ba win: 6[0m
+[0;32mI (625) wifi_init: accept mbox: 6[0m
+[0;32mI (625) wifi_init: tcpip mbox: 32[0m
+[0;32mI (625) wifi_init: udp mbox: 6[0m
+[0;32mI (635) wifi_init: tcp mbox: 6[0m
+[0;32mI (635) wifi_init: tcp tx win: 5760[0m
+[0;32mI (635) wifi_init: tcp rx win: 5760[0m
+[0;33mW (645) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;32mI (645) wifi_init: tcp mss: 1440[0m
+[0;32mI (645) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (655) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (655) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (665) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;33mW (745) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (745) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (745) wifi:enable tsf[0m
+[0;32mI (765) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (765) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (845) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (1405) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1425) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (2555) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3195) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3215) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3255) wifi:connected with CLIP-2.4GHZ, aid = 4, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3255) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -54, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3265) wifi:pm start, type: 1[0m
+
+[0;32mI (3265) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3295) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3355) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3825) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4315) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4315) WIFI: Conectado! IP: 172.16.1.157[0m
+[0;32mI (4315) WIFI: Wi-Fi conectado com sucesso![0m
+[0;32mI (4315) MAIN: Sistema conectado ao Wi-Fi![0m
+[0;32mI (4325) WEBSERVER: Servidor HTTP iniciado![0m
+[0;32mI (4325) WEBSERVER: Pagina principal: /[0m
+[0;32mI (4325) WEBSERVER: Dados dos sensores: /dados[0m
+[0;32mI (4335) MAIN: Servidor web iniciado![0m
+[0;32mI (4335) MAIN: Inicializacao do sistema concluida![0m
+[0;32mI (4335) main_task: Returned from app_main()[0m
+[0;32mI (5845) MAIN: ================================[0m
+[0;32mI (5845) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (5845) MAIN: ================================[0m
+[0;33mW (5845) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (5945) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (6045) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (6145) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (11145) MAIN: ================================[0m
+[0;32mI (11145) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (11145) MAIN: ================================[0m
+[0;33mW (11145) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (11245) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (11345) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (11445) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (16445) MAIN: ================================[0m
+[0;32mI (16445) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (16445) MAIN: ================================[0m
+[0;33mW (16445) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (16545) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (16645) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (16745) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (21745) MAIN: ================================[0m
+[0;32mI (21745) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (21745) MAIN: ================================[0m
+[0;33mW (21745) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (21845) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (21945) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (22045) MAIN: DIAGNOSTICO FINALIZADO[0m
+E BOD: Brownout detector was triggered
+
+
+  I (14) boot: ESP-IDF v6.1 2nd stage bootloader
+[0;32mI (14) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (14) boot: Multicore bootloader[0m
+[0;32mI (15) boot: chip revision: v3.1[0m
+[0;32mI (17) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (21) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (28) boot: Enabling RNG early entropy source...[0m
+[0;32mI (33) boot: Partition Table:[0m
+[0;32mI (35) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (48) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (55) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (61) boot: End of partition table[0m
+[0;32mI (64) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ed6ch (126316) map[0m
+[0;32mI (117) esp_image: segment 1: paddr=0002ed94 vaddr=3ffb0000 size=01284h (  4740) load[0m
+[0;32mI (119) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=96be0h (617440) map[0m
+[0;32mI (341) esp_image: segment 3: paddr=000c6c08 vaddr=3ffb1284 size=03420h ( 13344) load[0m
+[0;32mI (346) esp_image: segment 4: paddr=000ca030 vaddr=40080000 size=15c90h ( 89232) load[0m
+[0;32mI (383) esp_image: segment 5: paddr=000dfcc8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (394) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (394) boot: Disabling RNG early entropy source...[0m
+[0;32mI (405) cpu_start: Multicore app[0m
+[0;32mI (413) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (413) cpu_start: Pro cpu start user code[0m
+[0;32mI (413) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (415) app_init: Application information:[0m
+[0;32mI (419) app_init: Project name:     app-template[0m
+[0;32mI (423) app_init: App version:      1[0m
+[0;32mI (427) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (432) app_init: ELF file SHA256:  6a9a2609d...[0m
+[0;32mI (436) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (440) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (444) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (448) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (452) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (458) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (463) heap_init: At 3FFB9308 len 00026CF8 (155 KiB): DRAM[0m
+[0;32mI (468) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (473) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (479) heap_init: At 40095C90 len 0000A370 (40 KiB): IRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (488) spi_flash: flash io: dio[0m
+[0;33mW (491) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (505) main_task: Started on CPU0[0m
+[0;32mI (505) main_task: Calling app_main()[0m
+[0;32mI (505) MAIN: Iniciando sistema...[0m
+[0;32mI (505) MAIN: ADC inicializado![0m
+[0;32mI (515) MAIN: Barramento I2C iniciado![0m
+[0;32mI (515) MAIN: SDA: GPIO21[0m
+[0;32mI (515) MAIN: SCL: GPIO22[0m
+[0;32mI (515) MAIN: Iniciando diagnostico do sensor...[0m
+[0;32mI (525) MAIN: ================================[0m
+[0;32mI (525) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (535) MAIN: ================================[0m
+[0;33mW (535) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;32mI (575) wifi:wifi driver task: 3ffc2484, prio:23, stack:6656, core=0[0m
+[0;32mI (585) wifi:wifi firmware version: e12a754[0m
+[0;32mI (585) wifi:wifi certification version: v7.0[0m
+[0;32mI (585) wifi:config NVS flash: enabled[0m
+[0;32mI (585) wifi:config nano formatting: disabled[0m
+[0;32mI (595) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (595) wifi:Init management short buffer num: 32[0m
+[0;32mI (605) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (605) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (615) wifi:Init static rx buffer num: 10[0m
+[0;32mI (615) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (625) wifi_init: rx ba win: 6[0m
+[0;32mI (625) wifi_init: accept mbox: 6[0m
+[0;32mI (625) wifi_init: tcpip mbox: 32[0m
+[0;32mI (625) wifi_init: udp mbox: 6[0m
+[0;32mI (635) wifi_init: tcp mbox: 6[0m
+[0;32mI (635) wifi_init: tcp tx win: 5760[0m
+[0;32mI (635) wifi_init: tcp rx win: 5760[0m
+[0;33mW (645) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;32mI (645) wifi_init: tcp mss: 1440[0m
+[0;32mI (645) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (655) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (655) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (665) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;33mW (745) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (745) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (745) wifi:enable tsf[0m
+[0;32mI (765) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (765) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (845) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (1435) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1445) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (2575) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3225) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3245) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3295) wifi:connected with CLIP-2.4GHZ, aid = 4, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3295) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -57, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3305) wifi:pm start, type: 1[0m
+
+[0;32mI (3305) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3315) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3345) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3735) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4375) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4375) WIFI: Conectado! IP: 172.16.1.157[0m
+[0;32mI (4375) WIFI: Wi-Fi conectado com sucesso![0m
+[0;32mI (4375) MAIN: Sistema conectado ao Wi-Fi![0m
+[0;32mI (4385) WEBSERVER: Servidor HTTP iniciado![0m
+[0;32mI (4385) WEBSERVER: Pagina principal: /[0m
+[0;32mI (4385) WEBSERVER: Dados dos sensores: /dados[0m
+[0;32mI (4395) MAIN: Servidor web iniciado![0m
+[0;32mI (4395) MAIN: Inicializacao do sistema concluida![0m
+[0;32mI (4395) main_task: Returned from app_main()[0m
+[0;32mI (5845) MAIN: ================================[0m
+[0;32mI (5845) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (5845) MAIN: ================================[0m
+[0;33mW (5845) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (5945) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (6045) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (6145) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ed6ch (126316) map[0m
+[0;32mI (116) esp_image: segment 1: paddr=0002ed94 vaddr=3ffb0000 size=01284h (  4740) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=96be0h (617440) map[0m
+[0;32mI (340) esp_image: segment 3: paddr=000c6c08 vaddr=3ffb1284 size=03420h ( 13344) load[0m
+[0;32mI (345) esp_image: segment 4: paddr=000ca030 vaddr=40080000 size=15c90h ( 89232) load[0m
+[0;32mI (382) esp_image: segment 5: paddr=000dfcc8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (393) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (393) boot: Disabling RNG early entropy source...[0m
+[0;32mI (404) cpu_start: Multicore app[0m
+[0;32mI (412) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (412) cpu_start: Pro cpu start user code[0m
+[0;32mI (412) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (414) app_init: Application information:[0m
+[0;32mI (418) app_init: Project name:     app-template[0m
+[0;32mI (422) app_init: App version:      1[0m
+[0;32mI (426) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (431) app_init: ELF file SHA256:  6a9a2609d...[0m
+[0;32mI (435) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (439) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (443) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (447) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (451) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (457) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (462) heap_init: At 3FFB9308 len 00026CF8 (155 KiB): DRAM[0m
+[0;32mI (467) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (472) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (478) heap_init: At 40095C90 len 0000A370 (40 KiB): IRAM[0m
+[0;32mI (485) spi_flash: detected chip: generic[0m
+[0;32mI (487) spi_flash: flash io: dio[0m
+[0;33mW (490) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (504) main_task: Started on CPU0[0m
+[0;32mI (504) main_task: Calling app_main()[0m
+[0;32mI (504) MAIN: Iniciando sistema...[0m
+[0;32mI (504) MAIN: ADC inicializado![0m
+[0;32mI (514) MAIN: Barramento I2C iniciado![0m
+[0;32mI (514) MAIN: SDA: GPIO21[0m
+[0;32mI (514) MAIN: SCL: GPIO22[0m
+[0;32mI (514) MAIN: Iniciando diagnostico do sensor...[0m
+[0;32mI (524) MAIN: ================================[0m
+[0;32mI (524) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (534) MAIN: ================================[0m
+[0;33mW (534) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;32mI (574) wifi:wifi driver task: 3ffc2484, prio:23, stack:6656, core=0[0m
+[0;32mI (584) wifi:wifi firmware version: e12a754[0m
+[0;32mI (584) wifi:wifi certification version: v7.0[0m
+[0;32mI (584) wifi:config NVS flash: enabled[0m
+[0;32mI (584) wifi:config nano formatting: disabled[0m
+[0;32mI (594) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (594) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (594) wifi:Init management short buffer num: 32[0m
+[0;32mI (604) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (604) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (614) wifi:Init static rx buffer num: 10[0m
+[0;32mI (614) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (624) wifi_init: rx ba win: 6[0m
+[0;32mI (624) wifi_init: accept mbox: 6[0m
+[0;32mI (624) wifi_init: tcpip mbox: 32[0m
+[0;32mI (624) wifi_init: udp mbox: 6[0m
+[0;32mI (634) wifi_init: tcp mbox: 6[0m
+[0;32mI (634) wifi_init: tcp tx win: 5760[0m
+[0;32mI (634) wifi_init: tcp rx win: 5760[0m
+[0;33mW (644) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;32mI (644) wifi_init: tcp mss: 1440[0m
+[0;32mI (644) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (654) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (654) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (664) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;33mW (744) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (754) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (754) wifi:enable tsf[0m
+[0;32mI (764) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (774) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (844) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (1404) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1424) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (2554) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3214) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3234) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3294) wifi:connected with CLIP-2.4GHZ, aid = 4, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3294) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -55, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3304) wifi:pm start, type: 1[0m
+
+[0;32mI (3304) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3324) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3444) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3564) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4354) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4354) WIFI: Conectado! IP: 172.16.1.157[0m
+[0;32mI (4354) WIFI: Wi-Fi conectado com sucesso![0m
+[0;32mI (4354) MAIN: Sistema conectado ao Wi-Fi![0m
+[0;32mI (4364) WEBSERVER: Servidor HTTP iniciado![0m
+[0;32mI (4364) WEBSERVER: Pagina principal: /[0m
+[0;32mI (4364) WEBSERVER: Dados dos sensores: /dados[0m
+[0;32mI (4374) MAIN: Servidor web iniciado![0m
+[0;32mI (4374) MAIN: Inicializacao do sistema concluida![0m
+[0;32mI (4374) main_task: Returned from app_main()[0m
+[0;32mI (5844) MAIN: ================================[0m
+[0;32mI (5844) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (5844) MAIN: ================================[0m
+[0;33mW (5844) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (5944) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (6044) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (6144) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (11144) MAIN: ================================[0m
+[0;32mI (11144) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (11144) MAIN: ================================[0m
+[0;33mW (11144) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (11244) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (11344) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (11444) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (16444) MAIN: ================================[0m
+[0;32mI (16444) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (16444) MAIN: ================================[0m
+[0;33mW (16444) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (16544) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (16644) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (16744) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (21744) MAIN: ================================[0m
+[0;32mI (21744) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (21744) MAIN: ================================[0m
+[0;33mW (21744) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (21844) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (21944) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (22044) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (27044) MAIN: ================================[0m
+[0;32mI (27044) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (27044) MAIN: ================================[0m
+[0;33mW (27044) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (27144) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (27244) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (27344) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (32344) MAIN: ================================[0m
+[0;32mI (32344) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (32344) MAIN: ================================[0m
+[0;33mW (32344) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (32444) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (32544) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (32644) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (37644) MAIN: ================================[0m
+[0;32mI (37644) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (37644) MAIN: ================================[0m
+[0;33mW (37644) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (37744) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (37844) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (37944) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (42944) MAIN: ================================[0m
+[0;32mI (42944) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (42944) MAIN: ================================[0m
+[0;33mW (42944) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (43044) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (43144) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (43244) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (48244) MAIN: ================================[0m
+[0;32mI (48244) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (48244) MAIN: ================================[0m
+[0;33mW (48244) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (48344) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (48444) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (48544) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (53544) MAIN: ================================[0m
+[0;32mI (53544) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (53544) MAIN: ================================[0m
+[0;33mW (53544) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (53644) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (53744) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (53844) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (58844) MAIN: ================================[0m
+[0;32mI (58844) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (58844) MAIN: ================================[0m
+[0;33mW (58844) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (58944) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (59044) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (59144) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (64144) MAIN: ================================[0m
+[0;32mI (64144) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (64144) MAIN: ================================[0m
+[0;33mW (64144) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (64244) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (64344) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (64444) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (69444) MAIN: ================================[0m
+[0;32mI (69444) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (69444) MAIN: ================================[0m
+[0;33mW (69444) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (69544) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (69644) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (69744) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (74744) MAIN: ================================[0m
+[0;32mI (74744) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (74744) MAIN: ================================[0m
+[0;33mW (74744) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (74844) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;32mI (74944) MAIN: DISPOSITIVO RESPONDE NO ENDERECO 0x45[0m
+[0;32mI (75044) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (80044) MAIN: ================================[0m
+[0;32mI (80044) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (80044) MAIN: ================================[0m
+[0;33mW (80044) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (80144) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (80244) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (80344) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (85344) MAIN: ================================[0m
+[0;32mI (85344) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (85344) MAIN: ================================[0m
+[0;33mW (85344) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (85444) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (85544) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (85644) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (90644) MAIN: ================================[0m
+[0;32mI (90644) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (90644) MAIN: ================================[0m
+[0;33mW (90644) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (90744) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (90844) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (90944) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (95944) MAIN: ================================[0m
+[0;32mI (95944) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (95944) MAIN: ================================[0m
+[0;33mW (95944) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (96044) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (96144) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (96244) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (101244) MAIN: ================================[0m
+[0;32mI (101244) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (101244) MAIN: ================================[0m
+[0;33mW (101244) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (101344) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (101444) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (101544) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (106544) MAIN: ================================[0m
+[0;32mI (106544) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (106544) MAIN: ================================[0m
+[0;33mW (106544) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (106644) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (106744) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (106844) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (111844) MAIN: ================================[0m
+[0;32mI (111844) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (111844) MAIN: ================================[0m
+[0;33mW (111844) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (111944) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (112044) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (112144) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (117144) MAIN: ================================[0m
+[0;32mI (117144) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (117144) MAIN: ================================[0m
+[0;33mW (117144) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (117244) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+W (117344) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND
+[0;32mI (117444) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (122444) MAIN: ================================[0m
+[0;32mI (122444) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (122444) MAIN: ================================[0m
+[0;33mW (122444) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (122544) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (122644) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+I (122744) MAIN: DIAGNOSTICO FINALIZADO
+[0;32mI (127744) MAIN: ================================[0m
+[0;32mI (127744) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (127744) MAIN: ================================[0m
+[0;33mW (127744) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (127844) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (127944) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (128044) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (133044) MAIN: ================================[0m
+[0;32mI (133044) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (133044) MAIN: ================================[0m
+[0;33mW (133044) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (133144) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (133244) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (133344) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (138344) MAIN: ================================[0m
+[0;32mI (138344) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (138344) MAIN: ================================[0m
+[0;33mW (138344) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (138444) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (138544) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (138644) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (143644) MAIN: ================================[0m
+[0;32mI (143644) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (143644) MAIN: ================================[0m
+[0;33mW (143644) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;33mW (143744) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_NOT_FOUND[0m
+[0;33mW (143844) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_NOT_FOUND[0m
+[0;32mI (143944) MAIN: DIAGNOSTICO FINALIZADO[0m

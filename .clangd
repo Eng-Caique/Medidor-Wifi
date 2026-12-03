@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: C:\Users\Marcelo Junior\workspace\MedidorWifi\build
+  Remove: [-m*, -f*]
+  BuiltinHeaders: QueryDriver

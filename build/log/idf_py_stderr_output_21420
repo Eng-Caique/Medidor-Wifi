@@ -1,0 +1,2 @@
+Command: ninja flash
+WARNING: Detected crystal freq 79.95 MHz is quite different to normalized freq 48 MHz. Unsupported crystal in use?

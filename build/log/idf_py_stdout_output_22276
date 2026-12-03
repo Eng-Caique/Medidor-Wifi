@@ -1,0 +1,233 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (23) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ed6ch (126316) map[0m
+[0;32mI (116) esp_image: segment 1: paddr=0002ed94 vaddr=3ffb0000 size=01284h (  4740) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=96be0h (617440) map[0m
+[0;32mI (340) esp_image: segment 3: paddr=000c6c08 vaddr=3ffb1284 size=03420h ( 13344) load[0m
+[0;32mI (345) esp_image: segment 4: paddr=000ca030 vaddr=40080000 size=15c90h ( 89232) load[0m
+[0;32mI (382) esp_image: segment 5: paddr=000dfcc8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (393) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (393) boot: Disabling RNG early entropy source...[0m
+[0;32mI (404) cpu_start: Multicore app[0m
+[0;32mI (412) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (412) cpu_start: Pro cpu start user code[0m
+[0;32mI (412) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (414) app_init: Application information:[0m
+[0;32mI (418) app_init: Project name:     app-template[0m
+[0;32mI (422) app_init: App version:      1[0m
+[0;32mI (426) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (431) app_init: ELF file SHA256:  6a9a2609d...[0m
+[0;32mI (435) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (439) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (443) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (447) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (451) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (457) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (462) heap_init: At 3FFB9308 len 00026CF8 (155 KiB): DRAM[0m
+[0;32mI (467) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (472) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (478) heap_init: At 40095C90 len 0000A370 (40 KiB): IRAM[0m
+[0;32mI (485) spi_flash: detected chip: generic[0m
+[0;32mI (487) spi_flash: flash io: dio[0m
+[0;33mW (490) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (504) main_task: Started on CPU0[0m
+[0;32mI (504) main_task: Calling app_main()[0m
+[0;32mI (504) MAIN: Iniciando sistema...[0m
+[0;32mI (504) MAIN: ADC inicializado![0m
+[0;32mI (514) MAIN: Barramento I2C iniciado![0m
+[0;32mI (514) MAIN: SDA: GPIO21[0m
+[0;32mI (514) MAIN: SCL: GPIO22[0m
+[0;32mI (514) MAIN: Iniciando diagnostico do sensor...[0m
+[0;32mI (524) MAIN: ================================[0m
+[0;32mI (524) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (534) MAIN: ================================[0m
+[0;33mW (534) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[0;32mI (574) wifi:wifi driver task: 3ffc2484, prio:23, stack:6656, core=0[0m
+[0;32mI (584) wifi:wifi firmware version: e12a754[0m
+[0;32mI (584) wifi:wifi certification version: v7.0[0m
+[0;32mI (584) wifi:config NVS flash: enabled[0m
+[0;32mI (584) wifi:config nano formatting: disabled[0m
+[0;32mI (594) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (594) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (594) wifi:Init management short buffer num: 32[0m
+[0;32mI (604) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (604) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (614) wifi:Init static rx buffer num: 10[0m
+[0;32mI (614) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (624) wifi_init: rx ba win: 6[0m
+[0;32mI (624) wifi_init: accept mbox: 6[0m
+[0;32mI (624) wifi_init: tcpip mbox: 32[0m
+[0;32mI (624) wifi_init: udp mbox: 6[0m
+[0;32mI (634) wifi_init: tcp mbox: 6[0m
+[0;32mI (634) wifi_init: tcp tx win: 5760[0m
+[0;32mI (634) wifi_init: tcp rx win: 5760[0m
+[0;32mI (644) MAIN: DISPOSITIVO RESPONDE NO ENDERECO 0x44[0m
+[0;32mI (644) wifi_init: tcp mss: 1440[0m
+[0;32mI (644) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (654) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (654) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (664) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (744) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (744) wifi:enable tsf[0m
+[0;32mI (764) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (764) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1414) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1424) wifi:Association refused temporarily time 999, comeback time 1099 (TUs)[0m
+[1;31mE (1754) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (1754) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (1754) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (1754) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (1764) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (1874) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (2554) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3204) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3224) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3274) wifi:connected with CLIP-2.4GHZ, aid = 4, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3274) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -55, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3284) wifi:pm start, type: 1[0m
+
+[0;32mI (3284) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3294) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3314) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (4334) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4334) WIFI: Conectado! IP: 172.16.1.157[0m
+[0;32mI (4334) WIFI: Wi-Fi conectado com sucesso![0m
+[0;32mI (4334) MAIN: Sistema conectado ao Wi-Fi![0m
+[0;32mI (4344) WEBSERVER: Servidor HTTP iniciado![0m
+[0;32mI (4344) WEBSERVER: Pagina principal: /[0m
+[0;32mI (4344) WEBSERVER: Dados dos sensores: /dados[0m
+[0;32mI (4354) MAIN: Servidor web iniciado![0m
+[0;32mI (4354) MAIN: Inicializacao do sistema concluida![0m
+[0;32mI (4354) main_task: Returned from app_main()[0m
+[0;32mI (6874) MAIN: ================================[0m
+[0;32mI (6874) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (6874) MAIN: ================================[0m
+[0;33mW (6874) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_NOT_FOUND[0m
+[1;31mE (7974) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (7974) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (9074) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (9074) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (9174) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (14174) MAIN: ================================[0m
+[0;32mI (14174) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (14174) MAIN: ================================[0m
+[1;31mE (15174) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (15174) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (16274) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (16274) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (17374) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (17374) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (17474) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (22474) MAIN: ================================[0m
+[0;32mI (22474) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (22474) MAIN: ================================[0m
+[1;31mE (23474) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (23474) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (24574) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (24574) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (25674) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (25674) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (25774) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (30774) MAIN: ================================[0m
+[0;32mI (30774) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (30774) MAIN: ================================[0m
+[1;31mE (31774) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (31774) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (32874) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (32874) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (33974) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (33974) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (34074) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (39074) MAIN: ================================[0m
+[0;32mI (39074) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (39074) MAIN: ================================[0m
+[1;31mE (40074) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (40074) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (41174) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (41174) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (42274) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (42274) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (42374) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (47374) MAIN: ================================[0m
+[0;32mI (47374) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (47374) MAIN: ================================[0m
+[1;31mE (48374) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (48374) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (49474) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (49474) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (50574) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (50574) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (50674) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (55674) MAIN: ================================[0m
+[0;32mI (55674) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (55674) MAIN: ================================[0m
+[1;31mE (56674) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (56674) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (57774) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (57774) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (58874) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (58874) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (58974) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (63974) MAIN: ================================[0m
+[0;32mI (63974) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (63974) MAIN: ================================[0m
+[1;31mE (64974) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (64974) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (66074) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (66074) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (67174) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (67174) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (67274) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (72274) MAIN: ================================[0m
+[0;32mI (72274) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (72274) MAIN: ================================[0m
+[1;31mE (73274) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (73274) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (74374) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (74374) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (75474) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (75474) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (75574) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (80574) MAIN: ================================[0m
+[0;32mI (80574) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (80574) MAIN: ================================[0m
+[1;31mE (81574) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (81574) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (82674) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (82674) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (83774) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (83774) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (83874) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (88874) MAIN: ================================[0m
+[0;32mI (88874) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (88874) MAIN: ================================[0m
+[1;31mE (89874) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (89874) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (90974) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (90974) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (92074) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (92074) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (92174) MAIN: DIAGNOSTICO FINALIZADO[0m
+[0;32mI (97174) MAIN: ================================[0m
+[0;32mI (97174) MAIN: INICIANDO DIAGNOSTICO I2C[0m
+[0;32mI (97174) MAIN: ================================[0m
+[1;31mE (98174) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (98174) MAIN: SEM RESPOSTA NO ENDERECO 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (99274) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (99274) MAIN: SEM RESPOSTA NO ENDERECO 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (100374) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[0;33mW (100374) MAIN: SEM RESPOSTA NO ENDERECO 0x45: ESP_ERR_TIMEOUT[0m
+[0;32mI (100474) MAIN: DIAGNOSTICO FINALIZADO[0m

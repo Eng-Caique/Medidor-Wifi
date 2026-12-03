@@ -1,0 +1,1839 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (23) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a11ch ( 41244) map[0m
+[0;32mI (86) esp_image: segment 1: paddr=0001a144 vaddr=3ffb0000 size=02b78h ( 11128) load[0m
+[0;32mI (90) esp_image: segment 2: paddr=0001ccc4 vaddr=40080000 size=03354h ( 13140) load[0m
+[0;32mI (96) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=101fch ( 66044) map[0m
+[0;32mI (120) esp_image: segment 4: paddr=00030224 vaddr=40083354 size=08058h ( 32856) load[0m
+[0;32mI (134) esp_image: segment 5: paddr=00038284 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (140) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (140) boot: Disabling RNG early entropy source...[0m
+[0;32mI (152) cpu_start: Multicore app[0m
+[0;32mI (160) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (161) cpu_start: Pro cpu start user code[0m
+[0;32mI (161) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (162) app_init: Application information:[0m
+[0;32mI (166) app_init: Project name:     app-template[0m
+[0;32mI (171) app_init: App version:      1[0m
+[0;32mI (174) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (179) app_init: ELF file SHA256:  ca3192109...[0m
+[0;32mI (183) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (187) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (191) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (195) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (199) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (205) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (210) heap_init: At 3FFB3600 len 0002CA00 (178 KiB): DRAM[0m
+[0;32mI (215) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (221) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (226) heap_init: At 4008B3AC len 00014C54 (83 KiB): IRAM[0m
+[0;32mI (233) spi_flash: detected chip: generic[0m
+[0;32mI (235) spi_flash: flash io: dio[0m
+[0;33mW (238) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (252) main_task: Started on CPU0[0m
+[0;32mI (252) main_task: Calling app_main()[0m
+[0;32mI (252) MAIN: TESTE EXCLUSIVO DO BARRAMENTO I2C[0m
+[0;32mI (262) MAIN: Barramento I2C iniciado![0m
+[0;32mI (262) MAIN: SDA: GPIO21[0m
+[0;32mI (262) MAIN: SCL: GPIO22[0m
+[0;32mI (262) MAIN: ================================[0m
+[0;32mI (272) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (272) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (272) MAIN: ================================[0m
+[0;33mW (282) MAIN: DISPOSITIVO ENCONTRADO: 0x08[0m
+[0;33mW (282) MAIN: DISPOSITIVO ENCONTRADO: 0x15[0m
+[0;33mW (292) MAIN: DISPOSITIVO ENCONTRADO: 0x1C[0m
+[1;31mE (392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (392) MAIN: ERRO em 0x3A: ESP_ERR_TIMEOUT[0m
+[1;31mE (492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (492) MAIN: ERRO em 0x3B: ESP_ERR_TIMEOUT[0m
+[1;31mE (592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (592) MAIN: ERRO em 0x3C: ESP_ERR_TIMEOUT[0m
+[1;31mE (692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (692) MAIN: ERRO em 0x3D: ESP_ERR_TIMEOUT[0m
+[1;31mE (792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (792) MAIN: ERRO em 0x3E: ESP_ERR_TIMEOUT[0m
+[1;31mE (892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (892) MAIN: ERRO em 0x3F: ESP_ERR_TIMEOUT[0m
+[1;31mE (992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (992) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[1;31mE (1092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1092) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+[1;31mE (1192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1192) MAIN: ERRO em 0x42: ESP_ERR_TIMEOUT[0m
+[1;31mE (1292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1292) MAIN: ERRO em 0x43: ESP_ERR_TIMEOUT[0m
+[1;31mE (1392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1392) MAIN: ERRO em 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (1492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1492) MAIN: ERRO em 0x45: ESP_ERR_TIMEOUT[0m
+[1;31mE (1592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1592) MAIN: ERRO em 0x46: ESP_ERR_TIMEOUT[0m
+[1;31mE (1692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1692) MAIN: ERRO em 0x47: ESP_ERR_TIMEOUT[0m
+[1;31mE (1792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1792) MAIN: ERRO em 0x48: ESP_ERR_TIMEOUT[0m
+[1;31mE (1892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1892) MAIN: ERRO em 0x49: ESP_ERR_TIMEOUT[0m
+[1;31mE (1992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (1992) MAIN: ERRO em 0x4A: ESP_ERR_TIMEOUT[0m
+[1;31mE (2092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2092) MAIN: ERRO em 0x4B: ESP_ERR_TIMEOUT[0m
+[1;31mE (2192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2192) MAIN: ERRO em 0x4C: ESP_ERR_TIMEOUT[0m
+[1;31mE (2292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2292) MAIN: ERRO em 0x4D: ESP_ERR_TIMEOUT[0m
+[1;31mE (2392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2392) MAIN: ERRO em 0x4E: ESP_ERR_TIMEOUT[0m
+[1;31mE (2492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2492) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[1;31mE (2592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2592) MAIN: ERRO em 0x50: ESP_ERR_TIMEOUT[0m
+[1;31mE (2692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2692) MAIN: ERRO em 0x51: ESP_ERR_TIMEOUT[0m
+[1;31mE (2792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2792) MAIN: ERRO em 0x52: ESP_ERR_TIMEOUT[0m
+[1;31mE (2892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2892) MAIN: ERRO em 0x53: ESP_ERR_TIMEOUT[0m
+[1;31mE (2992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (2992) MAIN: ERRO em 0x54: ESP_ERR_TIMEOUT[0m
+E (3092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (3092) MAIN: ERRO em 0x55: ESP_ERR_TIMEOUT[0m
+[1;31mE (3192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3192) MAIN: ERRO em 0x56: ESP_ERR_TIMEOUT[0m
+[1;31mE (3292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3292) MAIN: ERRO em 0x57: ESP_ERR_TIMEOUT[0m
+[1;31mE (3392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3392) MAIN: ERRO em 0x58: ESP_ERR_TIMEOUT[0m
+[1;31mE (3492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3492) MAIN: ERRO em 0x59: ESP_ERR_TIMEOUT[0m
+[1;31mE (3592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3592) MAIN: ERRO em 0x5A: ESP_ERR_TIMEOUT[0m
+[1;31mE (3692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3692) MAIN: ERRO em 0x5B: ESP_ERR_TIMEOUT[0m
+[1;31mE (3792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3792) MAIN: ERRO em 0x5C: ESP_ERR_TIMEOUT[0m
+[1;31mE (3892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3892) MAIN: ERRO em 0x5D: ESP_ERR_TIMEOUT[0m
+[1;31mE (3992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (3992) MAIN: ERRO em 0x5E: ESP_ERR_TIMEOUT[0m
+[1;31mE (4092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4092) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (4192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4192) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[1;31mE (4292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4292) MAIN: ERRO em 0x61: ESP_ERR_TIMEOUT[0m
+[1;31mE (4392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4392) MAIN: ERRO em 0x62: ESP_ERR_TIMEOUT[0m
+[1;31mE (4492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4492) MAIN: ERRO em 0x63: ESP_ERR_TIMEOUT[0m
+[1;31mE (4592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4592) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[1;31mE (4692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4692) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[1;31mE (4792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4792) MAIN: ERRO em 0x66: ESP_ERR_TIMEOUT[0m
+[1;31mE (4892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4892) MAIN: ERRO em 0x67: ESP_ERR_TIMEOUT[0m
+[1;31mE (4992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (4992) MAIN: ERRO em 0x68: ESP_ERR_TIMEOUT[0m
+E (5092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (5092) MAIN: ERRO em 0x69: ESP_ERR_TIMEOUT[0m
+[1;31mE (5192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5192) MAIN: ERRO em 0x6A: ESP_ERR_TIMEOUT[0m
+[1;31mE (5292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5292) MAIN: ERRO em 0x6B: ESP_ERR_TIMEOUT[0m
+[1;31mE (5392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5392) MAIN: ERRO em 0x6C: ESP_ERR_TIMEOUT[0m
+[1;31mE (5492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5492) MAIN: ERRO em 0x6D: ESP_ERR_TIMEOUT[0m
+[1;31mE (5592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5592) MAIN: ERRO em 0x6E: ESP_ERR_TIMEOUT[0m
+[1;31mE (5692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5692) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[1;31mE (5792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5792) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (5892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5892) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (5992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5992) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (6092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (6092) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (6192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (6192) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (6292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (6292) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (6392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (6392) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (6492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (6492) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (6492) MAIN: ================================[0m
+[0;32mI (6492) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (6492) MAIN: Dispositivos encontrados: 3[0m
+[0;32mI (6502) MAIN: Erros de comunicacao: 62[0m
+[0;32mI (6502) MAIN: ================================[0m
+[0;32mI (6512) MAIN: Nova varredura em 5 segundos...[0m
+[0;32mI (11512) MAIN: ================================[0m
+[0;32mI (11512) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (11512) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (11512) MAIN: ================================[0m
+[1;31mE (11612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (11612) MAIN: ERRO em 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (11712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (11712) MAIN: ERRO em 0x09: ESP_ERR_TIMEOUT[0m
+[1;31mE (11812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (11812) MAIN: ERRO em 0x0A: ESP_ERR_TIMEOUT[0m
+[1;31mE (11912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (11912) MAIN: ERRO em 0x0B: ESP_ERR_TIMEOUT[0m
+[1;31mE (12012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12012) MAIN: ERRO em 0x0C: ESP_ERR_TIMEOUT[0m
+[1;31mE (12112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12112) MAIN: ERRO em 0x0D: ESP_ERR_TIMEOUT[0m
+[1;31mE (12212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12212) MAIN: ERRO em 0x0E: ESP_ERR_TIMEOUT[0m
+[1;31mE (12312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12312) MAIN: ERRO em 0x0F: ESP_ERR_TIMEOUT[0m
+[1;31mE (12412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12412) MAIN: ERRO em 0x10: ESP_ERR_TIMEOUT[0m
+[1;31mE (12512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12512) MAIN: ERRO em 0x11: ESP_ERR_TIMEOUT[0m
+[1;31mE (12612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12612) MAIN: ERRO em 0x12: ESP_ERR_TIMEOUT[0m
+[1;31mE (12712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12712) MAIN: ERRO em 0x13: ESP_ERR_TIMEOUT[0m
+[1;31mE (12812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12812) MAIN: ERRO em 0x14: ESP_ERR_TIMEOUT[0m
+[1;31mE (12912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (12912) MAIN: ERRO em 0x15: ESP_ERR_TIMEOUT[0m
+[1;31mE (13012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13012) MAIN: ERRO em 0x16: ESP_ERR_TIMEOUT[0m
+[1;31mE (13112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13112) MAIN: ERRO em 0x17: ESP_ERR_TIMEOUT[0m
+[1;31mE (13212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13212) MAIN: ERRO em 0x18: ESP_ERR_TIMEOUT[0m
+[1;31mE (13312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13312) MAIN: ERRO em 0x19: ESP_ERR_TIMEOUT[0m
+[1;31mE (13412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13412) MAIN: ERRO em 0x1A: ESP_ERR_TIMEOUT[0m
+[1;31mE (13512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13512) MAIN: ERRO em 0x1B: ESP_ERR_TIMEOUT[0m
+[1;31mE (13612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13612) MAIN: ERRO em 0x1C: ESP_ERR_TIMEOUT[0m
+[1;31mE (13712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13712) MAIN: ERRO em 0x1D: ESP_ERR_TIMEOUT[0m
+[1;31mE (13812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13812) MAIN: ERRO em 0x1E: ESP_ERR_TIMEOUT[0m
+[1;31mE (13912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (13912) MAIN: ERRO em 0x1F: ESP_ERR_TIMEOUT[0m
+[1;31mE (14012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14012) MAIN: ERRO em 0x20: ESP_ERR_TIMEOUT[0m
+[1;31mE (14112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14112) MAIN: ERRO em 0x21: ESP_ERR_TIMEOUT[0m
+[1;31mE (14212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14212) MAIN: ERRO em 0x22: ESP_ERR_TIMEOUT[0m
+[1;31mE (14312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14312) MAIN: ERRO em 0x23: ESP_ERR_TIMEOUT[0m
+[1;31mE (14412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14412) MAIN: ERRO em 0x24: ESP_ERR_TIMEOUT[0m
+[1;31mE (14512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14512) MAIN: ERRO em 0x25: ESP_ERR_TIMEOUT[0m
+[1;31mE (14612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14612) MAIN: ERRO em 0x26: ESP_ERR_TIMEOUT[0m
+[1;31mE (14712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14712) MAIN: ERRO em 0x27: ESP_ERR_TIMEOUT[0m
+[1;31mE (14812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14812) MAIN: ERRO em 0x28: ESP_ERR_TIMEOUT[0m
+[1;31mE (14912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (14912) MAIN: ERRO em 0x29: ESP_ERR_TIMEOUT[0m
+[1;31mE (15012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15012) MAIN: ERRO em 0x2A: ESP_ERR_TIMEOUT[0m
+[1;31mE (15112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15112) MAIN: ERRO em 0x2B: ESP_ERR_TIMEOUT[0m
+[1;31mE (15212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15212) MAIN: ERRO em 0x2C: ESP_ERR_TIMEOUT[0m
+[1;31mE (15312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15312) MAIN: ERRO em 0x2D: ESP_ERR_TIMEOUT[0m
+[1;31mE (15412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15412) MAIN: ERRO em 0x2E: ESP_ERR_TIMEOUT[0m
+[1;31mE (15512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15512) MAIN: ERRO em 0x2F: ESP_ERR_TIMEOUT[0m
+[1;31mE (15612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15612) MAIN: ERRO em 0x30: ESP_ERR_TIMEOUT[0m
+[1;31mE (15712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15712) MAIN: ERRO em 0x31: ESP_ERR_TIMEOUT[0m
+[1;31mE (15812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15812) MAIN: ERRO em 0x32: ESP_ERR_TIMEOUT[0m
+[1;31mE (15912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (15912) MAIN: ERRO em 0x33: ESP_ERR_TIMEOUT[0m
+[1;31mE (16012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16012) MAIN: ERRO em 0x34: ESP_ERR_TIMEOUT[0m
+[1;31mE (16112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16112) MAIN: ERRO em 0x35: ESP_ERR_TIMEOUT[0m
+[1;31mE (16212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16212) MAIN: ERRO em 0x36: ESP_ERR_TIMEOUT[0m
+[1;31mE (16312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16312) MAIN: ERRO em 0x37: ESP_ERR_TIMEOUT[0m
+[1;31mE (16412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16412) MAIN: ERRO em 0x38: ESP_ERR_TIMEOUT[0m
+[1;31mE (16512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16512) MAIN: ERRO em 0x39: ESP_ERR_TIMEOUT[0m
+[1;31mE (16612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16612) MAIN: ERRO em 0x3A: ESP_ERR_TIMEOUT[0m
+[1;31mE (16712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16712) MAIN: ERRO em 0x3B: ESP_ERR_TIMEOUT[0m
+[1;31mE (16812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16812) MAIN: ERRO em 0x3C: ESP_ERR_TIMEOUT[0m
+[1;31mE (16912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (16912) MAIN: ERRO em 0x3D: ESP_ERR_TIMEOUT[0m
+[1;31mE (17012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17012) MAIN: ERRO em 0x3E: ESP_ERR_TIMEOUT[0m
+[1;31mE (17112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17112) MAIN: ERRO em 0x3F: ESP_ERR_TIMEOUT[0m
+[1;31mE (17212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17212) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[1;31mE (17312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17312) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+[1;31mE (17412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17412) MAIN: ERRO em 0x42: ESP_ERR_TIMEOUT[0m
+[1;31mE (17512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17512) MAIN: ERRO em 0x43: ESP_ERR_TIMEOUT[0m
+[1;31mE (17612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17612) MAIN: ERRO em 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (17712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17712) MAIN: ERRO em 0x45: ESP_ERR_TIMEOUT[0m
+[1;31mE (17812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17812) MAIN: ERRO em 0x46: ESP_ERR_TIMEOUT[0m
+[1;31mE (17912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (17912) MAIN: ERRO em 0x47: ESP_ERR_TIMEOUT[0m
+[1;31mE (18012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18012) MAIN: ERRO em 0x48: ESP_ERR_TIMEOUT[0m
+[1;31mE (18112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18112) MAIN: ERRO em 0x49: ESP_ERR_TIMEOUT[0m
+[1;31mE (18212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18212) MAIN: ERRO em 0x4A: ESP_ERR_TIMEOUT[0m
+[1;31mE (18312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18312) MAIN: ERRO em 0x4B: ESP_ERR_TIMEOUT[0m
+[1;31mE (18412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18412) MAIN: ERRO em 0x4C: ESP_ERR_TIMEOUT[0m
+[1;31mE (18512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18512) MAIN: ERRO em 0x4D: ESP_ERR_TIMEOUT[0m
+[1;31mE (18612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18612) MAIN: ERRO em 0x4E: ESP_ERR_TIMEOUT[0m
+[1;31mE (18712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18712) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[1;31mE (18812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18812) MAIN: ERRO em 0x50: ESP_ERR_TIMEOUT[0m
+[1;31mE (18912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (18912) MAIN: ERRO em 0x51: ESP_ERR_TIMEOUT[0m
+[1;31mE (19012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19012) MAIN: ERRO em 0x52: ESP_ERR_TIMEOUT[0m
+[1;31mE (19112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19112) MAIN: ERRO em 0x53: ESP_ERR_TIMEOUT[0m
+[1;31mE (19212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19212) MAIN: ERRO em 0x54: ESP_ERR_TIMEOUT[0m
+[1;31mE (19312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19312) MAIN: ERRO em 0x55: ESP_ERR_TIMEOUT[0m
+[1;31mE (19412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19412) MAIN: ERRO em 0x56: ESP_ERR_TIMEOUT[0m
+[1;31mE (19512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19512) MAIN: ERRO em 0x57: ESP_ERR_TIMEOUT[0m
+[1;31mE (19612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19612) MAIN: ERRO em 0x58: ESP_ERR_TIMEOUT[0m
+[1;31mE (19712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19712) MAIN: ERRO em 0x59: ESP_ERR_TIMEOUT[0m
+[1;31mE (19812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19812) MAIN: ERRO em 0x5A: ESP_ERR_TIMEOUT[0m
+[1;31mE (19912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (19912) MAIN: ERRO em 0x5B: ESP_ERR_TIMEOUT[0m
+[1;31mE (20012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20012) MAIN: ERRO em 0x5C: ESP_ERR_TIMEOUT[0m
+[1;31mE (20112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20112) MAIN: ERRO em 0x5D: ESP_ERR_TIMEOUT[0m
+[1;31mE (20212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20212) MAIN: ERRO em 0x5E: ESP_ERR_TIMEOUT[0m
+[1;31mE (20312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20312) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (20412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20412) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[1;31mE (20512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20512) MAIN: ERRO em 0x61: ESP_ERR_TIMEOUT[0m
+[1;31mE (20612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20612) MAIN: ERRO em 0x62: ESP_ERR_TIMEOUT[0m
+[1;31mE (20712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20712) MAIN: ERRO em 0x63: ESP_ERR_TIMEOUT[0m
+[1;31mE (20812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20812) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[1;31mE (20912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (20912) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[1;31mE (21012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21012) MAIN: ERRO em 0x66: ESP_ERR_TIMEOUT[0m
+[1;31mE (21112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21112) MAIN: ERRO em 0x67: ESP_ERR_TIMEOUT[0m
+[1;31mE (21212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21212) MAIN: ERRO em 0x68: ESP_ERR_TIMEOUT[0m
+[1;31mE (21312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21312) MAIN: ERRO em 0x69: ESP_ERR_TIMEOUT[0m
+[1;31mE (21412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21412) MAIN: ERRO em 0x6A: ESP_ERR_TIMEOUT[0m
+E (21512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (21512) MAIN: ERRO em 0x6B: ESP_ERR_TIMEOUT[0m
+[1;31mE (21612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21612) MAIN: ERRO em 0x6C: ESP_ERR_TIMEOUT[0m
+[1;31mE (21712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21712) MAIN: ERRO em 0x6D: ESP_ERR_TIMEOUT[0m
+[1;31mE (21812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21812) MAIN: ERRO em 0x6E: ESP_ERR_TIMEOUT[0m
+[1;31mE (21912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21912) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[1;31mE (22012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (22012) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (22112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (22112) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (22212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (22212) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (22312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (22312) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (22412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (22412) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (22512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (22512) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (22612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (22612) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (22712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (22712) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (22712) MAIN: ================================[0m
+[0;32mI (22712) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (22722) MAIN: Dispositivos encontrados: 0[0m
+[0;32mI (22722) MAIN: Erros de comunicacao: 112[0m
+[0;32mI (22722) MAIN: ================================[0m
+[0;32mI (22732) MAIN: Nova varredura em 5 segundos...[0m
+[0;32mI (32792) MAIN: ================================[0m
+[0;32mI (32792) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (32792) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (32792) MAIN: ================================[0m
+[0;33mW (32812) MAIN: DISPOSITIVO ENCONTRADO: 0x6C[0m
+[1;31mE (32912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (32912) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (33012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (33012) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (33112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (33112) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (33212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (33212) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (33312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (33312) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (33412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (33412) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (33512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (33512) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (33612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (33612) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (33612) MAIN: ================================[0m
+[0;32mI (33612) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (33622) MAIN: Dispositivos encontrados: 1[0m
+[0;32mI (33622) MAIN: Erros de comunicacao: 8[0m
+[0;32mI (33622) MAIN: ================================[0m
+[0;32mI (33632) MAIN: Nova varredura em 5 segundos...[0m
+[1;31mE (45352) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (45352) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (45352) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (45352) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (45362) MAIN: ERRO em 0x0E: ESP_ERR_TIMEOUT[0m
+[0;33mW (45372) MAIN: DISPOSITIVO ENCONTRADO: 0x13[0m
+[1;31mE (45472) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (45472) MAIN: ERRO em 0x29: ESP_ERR_TIMEOUT[0m
+[1;31mE (45572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (45572) MAIN: ERRO em 0x2A: ESP_ERR_TIMEOUT[0m
+[1;31mE (45672) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (45672) MAIN: ERRO em 0x2B: ESP_ERR_TIMEOUT[0m
+[1;31mE (45772) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (45772) MAIN: ERRO em 0x2C: ESP_ERR_TIMEOUT[0m
+[1;31mE (45872) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (45872) MAIN: ERRO em 0x2D: ESP_ERR_TIMEOUT[0m
+[1;31mE (45972) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (45972) MAIN: ERRO em 0x2E: ESP_ERR_TIMEOUT[0m
+[1;31mE (46072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46072) MAIN: ERRO em 0x2F: ESP_ERR_TIMEOUT[0m
+[1;31mE (46172) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46172) MAIN: ERRO em 0x30: ESP_ERR_TIMEOUT[0m
+[1;31mE (46272) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46272) MAIN: ERRO em 0x31: ESP_ERR_TIMEOUT[0m
+[1;31mE (46372) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46372) MAIN: ERRO em 0x32: ESP_ERR_TIMEOUT[0m
+[1;31mE (46472) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46472) MAIN: ERRO em 0x33: ESP_ERR_TIMEOUT[0m
+[1;31mE (46572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46572) MAIN: ERRO em 0x34: ESP_ERR_TIMEOUT[0m
+[1;31mE (46672) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46672) MAIN: ERRO em 0x35: ESP_ERR_TIMEOUT[0m
+[1;31mE (46772) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46772) MAIN: ERRO em 0x36: ESP_ERR_TIMEOUT[0m
+[1;31mE (46872) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46872) MAIN: ERRO em 0x37: ESP_ERR_TIMEOUT[0m
+[1;31mE (46972) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (46972) MAIN: ERRO em 0x38: ESP_ERR_TIMEOUT[0m
+[1;31mE (47072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47072) MAIN: ERRO em 0x39: ESP_ERR_TIMEOUT[0m
+[1;31mE (47172) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47172) MAIN: ERRO em 0x3A: ESP_ERR_TIMEOUT[0m
+[1;31mE (47272) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47272) MAIN: ERRO em 0x3B: ESP_ERR_TIMEOUT[0m
+[1;31mE (47372) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47372) MAIN: ERRO em 0x3C: ESP_ERR_TIMEOUT[0m
+[1;31mE (47472) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47472) MAIN: ERRO em 0x3D: ESP_ERR_TIMEOUT[0m
+[1;31mE (47572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47572) MAIN: ERRO em 0x3E: ESP_ERR_TIMEOUT[0m
+[1;31mE (47672) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47672) MAIN: ERRO em 0x3F: ESP_ERR_TIMEOUT[0m
+[1;31mE (47772) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47772) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[1;31mE (47872) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47872) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+[1;31mE (47972) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (47972) MAIN: ERRO em 0x42: ESP_ERR_TIMEOUT[0m
+[1;31mE (48072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48072) MAIN: ERRO em 0x43: ESP_ERR_TIMEOUT[0m
+[1;31mE (48172) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48172) MAIN: ERRO em 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (48272) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48272) MAIN: ERRO em 0x45: ESP_ERR_TIMEOUT[0m
+[1;31mE (48372) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48372) MAIN: ERRO em 0x46: ESP_ERR_TIMEOUT[0m
+[1;31mE (48472) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48472) MAIN: ERRO em 0x47: ESP_ERR_TIMEOUT[0m
+[1;31mE (48572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48572) MAIN: ERRO em 0x48: ESP_ERR_TIMEOUT[0m
+[1;31mE (48672) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48672) MAIN: ERRO em 0x49: ESP_ERR_TIMEOUT[0m
+[1;31mE (48772) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48772) MAIN: ERRO em 0x4A: ESP_ERR_TIMEOUT[0m
+[1;31mE (48872) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48872) MAIN: ERRO em 0x4B: ESP_ERR_TIMEOUT[0m
+[1;31mE (48972) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (48972) MAIN: ERRO em 0x4C: ESP_ERR_TIMEOUT[0m
+[1;31mE (49072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49072) MAIN: ERRO em 0x4D: ESP_ERR_TIMEOUT[0m
+[1;31mE (49172) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49172) MAIN: ERRO em 0x4E: ESP_ERR_TIMEOUT[0m
+[1;31mE (49272) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49272) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[1;31mE (49372) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49372) MAIN: ERRO em 0x50: ESP_ERR_TIMEOUT[0m
+[1;31mE (49472) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49472) MAIN: ERRO em 0x51: ESP_ERR_TIMEOUT[0m
+[1;31mE (49572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49572) MAIN: ERRO em 0x52: ESP_ERR_TIMEOUT[0m
+[1;31mE (49672) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49672) MAIN: ERRO em 0x53: ESP_ERR_TIMEOUT[0m
+[1;31mE (49772) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49772) MAIN: ERRO em 0x54: ESP_ERR_TIMEOUT[0m
+[1;31mE (49872) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49872) MAIN: ERRO em 0x55: ESP_ERR_TIMEOUT[0m
+[1;31mE (49972) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (49972) MAIN: ERRO em 0x56: ESP_ERR_TIMEOUT[0m
+[1;31mE (50072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50072) MAIN: ERRO em 0x57: ESP_ERR_TIMEOUT[0m
+[1;31mE (50172) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50172) MAIN: ERRO em 0x58: ESP_ERR_TIMEOUT[0m
+[1;31mE (50272) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50272) MAIN: ERRO em 0x59: ESP_ERR_TIMEOUT[0m
+[1;31mE (50372) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50372) MAIN: ERRO em 0x5A: ESP_ERR_TIMEOUT[0m
+[1;31mE (50472) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50472) MAIN: ERRO em 0x5B: ESP_ERR_TIMEOUT[0m
+[1;31mE (50572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50572) MAIN: ERRO em 0x5C: ESP_ERR_TIMEOUT[0m
+[1;31mE (50672) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50672) MAIN: ERRO em 0x5D: ESP_ERR_TIMEOUT[0m
+[1;31mE (50772) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50772) MAIN: ERRO em 0x5E: ESP_ERR_TIMEOUT[0m
+[1;31mE (50872) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50872) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (50972) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (50972) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[1;31mE (51072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51072) MAIN: ERRO em 0x61: ESP_ERR_TIMEOUT[0m
+[1;31mE (51172) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51172) MAIN: ERRO em 0x62: ESP_ERR_TIMEOUT[0m
+[1;31mE (51272) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51272) MAIN: ERRO em 0x63: ESP_ERR_TIMEOUT[0m
+[1;31mE (51372) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51372) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[1;31mE (51472) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51472) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[1;31mE (51572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51572) MAIN: ERRO em 0x66: ESP_ERR_TIMEOUT[0m
+[1;31mE (51672) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51672) MAIN: ERRO em 0x67: ESP_ERR_TIMEOUT[0m
+[1;31mE (51772) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51772) MAIN: ERRO em 0x68: ESP_ERR_TIMEOUT[0m
+[1;31mE (51872) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51872) MAIN: ERRO em 0x69: ESP_ERR_TIMEOUT[0m
+[1;31mE (51972) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (51972) MAIN: ERRO em 0x6A: ESP_ERR_TIMEOUT[0m
+[1;31mE (52072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52072) MAIN: ERRO em 0x6B: ESP_ERR_TIMEOUT[0m
+[1;31mE (52172) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52172) MAIN: ERRO em 0x6C: ESP_ERR_TIMEOUT[0m
+[1;31mE (52272) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52272) MAIN: ERRO em 0x6D: ESP_ERR_TIMEOUT[0m
+[1;31mE (52372) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52372) MAIN: ERRO em 0x6E: ESP_ERR_TIMEOUT[0m
+[1;31mE (52472) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52472) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[1;31mE (52572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52572) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (52672) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52672) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (52772) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52772) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (52872) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52872) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (52972) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (52972) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (53072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (53072) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (53172) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (53172) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (53272) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (53272) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (53272) MAIN: ================================[0m
+[0;32mI (53272) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (53282) MAIN: Dispositivos encontrados: 1[0m
+[0;32mI (53282) MAIN: Erros de comunicacao: 81[0m
+[0;32mI (53282) MAIN: ================================[0m
+[0;32mI (53292) MAIN: Nova varredura em 5 segundos...[0m
+[0;32mI (58292) MAIN: ================================[0m
+[0;32mI (58292) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (58292) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (58292) MAIN: ================================[0m
+[1;31mE (58392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (58392) MAIN: ERRO em 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (58492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (58492) MAIN: ERRO em 0x09: ESP_ERR_TIMEOUT[0m
+[1;31mE (58592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (58592) MAIN: ERRO em 0x0A: ESP_ERR_TIMEOUT[0m
+[1;31mE (58692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (58692) MAIN: ERRO em 0x0B: ESP_ERR_TIMEOUT[0m
+[1;31mE (58792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (58792) MAIN: ERRO em 0x0C: ESP_ERR_TIMEOUT[0m
+[1;31mE (58892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (58892) MAIN: ERRO em 0x0D: ESP_ERR_TIMEOUT[0m
+[1;31mE (58992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (58992) MAIN: ERRO em 0x0E: ESP_ERR_TIMEOUT[0m
+[1;31mE (59092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59092) MAIN: ERRO em 0x0F: ESP_ERR_TIMEOUT[0m
+[1;31mE (59192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59192) MAIN: ERRO em 0x10: ESP_ERR_TIMEOUT[0m
+[1;31mE (59292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59292) MAIN: ERRO em 0x11: ESP_ERR_TIMEOUT[0m
+[1;31mE (59392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59392) MAIN: ERRO em 0x12: ESP_ERR_TIMEOUT[0m
+[1;31mE (59492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59492) MAIN: ERRO em 0x13: ESP_ERR_TIMEOUT[0m
+[1;31mE (59592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59592) MAIN: ERRO em 0x14: ESP_ERR_TIMEOUT[0m
+[1;31mE (59692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59692) MAIN: ERRO em 0x15: ESP_ERR_TIMEOUT[0m
+[1;31mE (59792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59792) MAIN: ERRO em 0x16: ESP_ERR_TIMEOUT[0m
+[1;31mE (59892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59892) MAIN: ERRO em 0x17: ESP_ERR_TIMEOUT[0m
+[1;31mE (59992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (59992) MAIN: ERRO em 0x18: ESP_ERR_TIMEOUT[0m
+[1;31mE (60092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60092) MAIN: ERRO em 0x19: ESP_ERR_TIMEOUT[0m
+[1;31mE (60192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60192) MAIN: ERRO em 0x1A: ESP_ERR_TIMEOUT[0m
+[1;31mE (60292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60292) MAIN: ERRO em 0x1B: ESP_ERR_TIMEOUT[0m
+[1;31mE (60392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60392) MAIN: ERRO em 0x1C: ESP_ERR_TIMEOUT[0m
+[1;31mE (60492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60492) MAIN: ERRO em 0x1D: ESP_ERR_TIMEOUT[0m
+[1;31mE (60592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60592) MAIN: ERRO em 0x1E: ESP_ERR_TIMEOUT[0m
+[1;31mE (60692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60692) MAIN: ERRO em 0x1F: ESP_ERR_TIMEOUT[0m
+[1;31mE (60792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60792) MAIN: ERRO em 0x20: ESP_ERR_TIMEOUT[0m
+[1;31mE (60892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60892) MAIN: ERRO em 0x21: ESP_ERR_TIMEOUT[0m
+[1;31mE (60992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (60992) MAIN: ERRO em 0x22: ESP_ERR_TIMEOUT[0m
+[1;31mE (61092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61092) MAIN: ERRO em 0x23: ESP_ERR_TIMEOUT[0m
+[1;31mE (61192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61192) MAIN: ERRO em 0x24: ESP_ERR_TIMEOUT[0m
+[1;31mE (61292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61292) MAIN: ERRO em 0x25: ESP_ERR_TIMEOUT[0m
+[1;31mE (61392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61392) MAIN: ERRO em 0x26: ESP_ERR_TIMEOUT[0m
+[1;31mE (61492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61492) MAIN: ERRO em 0x27: ESP_ERR_TIMEOUT[0m
+[1;31mE (61592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61592) MAIN: ERRO em 0x28: ESP_ERR_TIMEOUT[0m
+[1;31mE (61692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61692) MAIN: ERRO em 0x29: ESP_ERR_TIMEOUT[0m
+[1;31mE (61792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61792) MAIN: ERRO em 0x2A: ESP_ERR_TIMEOUT[0m
+[1;31mE (61892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61892) MAIN: ERRO em 0x2B: ESP_ERR_TIMEOUT[0m
+[1;31mE (61992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (61992) MAIN: ERRO em 0x2C: ESP_ERR_TIMEOUT[0m
+[1;31mE (62092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62092) MAIN: ERRO em 0x2D: ESP_ERR_TIMEOUT[0m
+[1;31mE (62192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62192) MAIN: ERRO em 0x2E: ESP_ERR_TIMEOUT[0m
+[1;31mE (62292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62292) MAIN: ERRO em 0x2F: ESP_ERR_TIMEOUT[0m
+[1;31mE (62392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62392) MAIN: ERRO em 0x30: ESP_ERR_TIMEOUT[0m
+[1;31mE (62492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62492) MAIN: ERRO em 0x31: ESP_ERR_TIMEOUT[0m
+[1;31mE (62592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62592) MAIN: ERRO em 0x32: ESP_ERR_TIMEOUT[0m
+[1;31mE (62692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62692) MAIN: ERRO em 0x33: ESP_ERR_TIMEOUT[0m
+[1;31mE (62792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62792) MAIN: ERRO em 0x34: ESP_ERR_TIMEOUT[0m
+[1;31mE (62892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62892) MAIN: ERRO em 0x35: ESP_ERR_TIMEOUT[0m
+[1;31mE (62992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (62992) MAIN: ERRO em 0x36: ESP_ERR_TIMEOUT[0m
+[1;31mE (63092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63092) MAIN: ERRO em 0x37: ESP_ERR_TIMEOUT[0m
+[1;31mE (63192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63192) MAIN: ERRO em 0x38: ESP_ERR_TIMEOUT[0m
+[1;31mE (63292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63292) MAIN: ERRO em 0x39: ESP_ERR_TIMEOUT[0m
+[1;31mE (63392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63392) MAIN: ERRO em 0x3A: ESP_ERR_TIMEOUT[0m
+[1;31mE (63492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63492) MAIN: ERRO em 0x3B: ESP_ERR_TIMEOUT[0m
+[1;31mE (63592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63592) MAIN: ERRO em 0x3C: ESP_ERR_TIMEOUT[0m
+[1;31mE (63692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63692) MAIN: ERRO em 0x3D: ESP_ERR_TIMEOUT[0m
+[1;31mE (63792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63792) MAIN: ERRO em 0x3E: ESP_ERR_TIMEOUT[0m
+[1;31mE (63892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63892) MAIN: ERRO em 0x3F: ESP_ERR_TIMEOUT[0m
+[1;31mE (63992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (63992) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[1;31mE (64092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64092) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+[1;31mE (64192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64192) MAIN: ERRO em 0x42: ESP_ERR_TIMEOUT[0m
+[1;31mE (64292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64292) MAIN: ERRO em 0x43: ESP_ERR_TIMEOUT[0m
+[1;31mE (64392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64392) MAIN: ERRO em 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (64492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64492) MAIN: ERRO em 0x45: ESP_ERR_TIMEOUT[0m
+[1;31mE (64592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64592) MAIN: ERRO em 0x46: ESP_ERR_TIMEOUT[0m
+[1;31mE (64692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64692) MAIN: ERRO em 0x47: ESP_ERR_TIMEOUT[0m
+[1;31mE (64792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64792) MAIN: ERRO em 0x48: ESP_ERR_TIMEOUT[0m
+[1;31mE (64892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64892) MAIN: ERRO em 0x49: ESP_ERR_TIMEOUT[0m
+[1;31mE (64992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (64992) MAIN: ERRO em 0x4A: ESP_ERR_TIMEOUT[0m
+[1;31mE (65092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65092) MAIN: ERRO em 0x4B: ESP_ERR_TIMEOUT[0m
+[1;31mE (65192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65192) MAIN: ERRO em 0x4C: ESP_ERR_TIMEOUT[0m
+[1;31mE (65292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65292) MAIN: ERRO em 0x4D: ESP_ERR_TIMEOUT[0m
+[1;31mE (65392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65392) MAIN: ERRO em 0x4E: ESP_ERR_TIMEOUT[0m
+[1;31mE (65492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65492) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[1;31mE (65592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65592) MAIN: ERRO em 0x50: ESP_ERR_TIMEOUT[0m
+[1;31mE (65692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65692) MAIN: ERRO em 0x51: ESP_ERR_TIMEOUT[0m
+[1;31mE (65792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65792) MAIN: ERRO em 0x52: ESP_ERR_TIMEOUT[0m
+[1;31mE (65892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65892) MAIN: ERRO em 0x53: ESP_ERR_TIMEOUT[0m
+[1;31mE (65992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (65992) MAIN: ERRO em 0x54: ESP_ERR_TIMEOUT[0m
+[1;31mE (66092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66092) MAIN: ERRO em 0x55: ESP_ERR_TIMEOUT[0m
+[1;31mE (66192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66192) MAIN: ERRO em 0x56: ESP_ERR_TIMEOUT[0m
+[1;31mE (66292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66292) MAIN: ERRO em 0x57: ESP_ERR_TIMEOUT[0m
+[1;31mE (66392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66392) MAIN: ERRO em 0x58: ESP_ERR_TIMEOUT[0m
+[1;31mE (66492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66492) MAIN: ERRO em 0x59: ESP_ERR_TIMEOUT[0m
+[1;31mE (66592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66592) MAIN: ERRO em 0x5A: ESP_ERR_TIMEOUT[0m
+[1;31mE (66692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66692) MAIN: ERRO em 0x5B: ESP_ERR_TIMEOUT[0m
+[1;31mE (66792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66792) MAIN: ERRO em 0x5C: ESP_ERR_TIMEOUT[0m
+[1;31mE (66892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66892) MAIN: ERRO em 0x5D: ESP_ERR_TIMEOUT[0m
+[1;31mE (66992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (66992) MAIN: ERRO em 0x5E: ESP_ERR_TIMEOUT[0m
+[1;31mE (67092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67092) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (67192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67192) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[1;31mE (67292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67292) MAIN: ERRO em 0x61: ESP_ERR_TIMEOUT[0m
+[1;31mE (67392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67392) MAIN: ERRO em 0x62: ESP_ERR_TIMEOUT[0m
+[1;31mE (67492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67492) MAIN: ERRO em 0x63: ESP_ERR_TIMEOUT[0m
+[1;31mE (67592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67592) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[1;31mE (67692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67692) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[1;31mE (67792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67792) MAIN: ERRO em 0x66: ESP_ERR_TIMEOUT[0m
+[1;31mE (67892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67892) MAIN: ERRO em 0x67: ESP_ERR_TIMEOUT[0m
+[1;31mE (67992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (67992) MAIN: ERRO em 0x68: ESP_ERR_TIMEOUT[0m
+[1;31mE (68092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68092) MAIN: ERRO em 0x69: ESP_ERR_TIMEOUT[0m
+[1;31mE (68192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68192) MAIN: ERRO em 0x6A: ESP_ERR_TIMEOUT[0m
+[1;31mE (68292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68292) MAIN: ERRO em 0x6B: ESP_ERR_TIMEOUT[0m
+[1;31mE (68392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68392) MAIN: ERRO em 0x6C: ESP_ERR_TIMEOUT[0m
+[1;31mE (68492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68492) MAIN: ERRO em 0x6D: ESP_ERR_TIMEOUT[0m
+[1;31mE (68592) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68592) MAIN: ERRO em 0x6E: ESP_ERR_TIMEOUT[0m
+[1;31mE (68692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68692) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[1;31mE (68792) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68792) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (68892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68892) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (68992) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (68992) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (69092) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (69092) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (69192) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (69192) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (69292) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (69292) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (69392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (69392) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (69492) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (69492) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (69492) MAIN: ================================[0m
+[0;32mI (69492) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (69502) MAIN: Dispositivos encontrados: 0[0m
+[0;32mI (69502) MAIN: Erros de comunicacao: 112[0m
+[0;32mI (69502) MAIN: ================================[0m
+[0;32mI (69512) MAIN: Nova varredura em 5 segundos...[0m
+[0;32mI (74512) MAIN: ================================[0m
+[0;32mI (74512) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (74512) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (74512) MAIN: ================================[0m
+[1;31mE (74612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (74612) MAIN: ERRO em 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (74712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (74712) MAIN: ERRO em 0x09: ESP_ERR_TIMEOUT[0m
+[1;31mE (74812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (74812) MAIN: ERRO em 0x0A: ESP_ERR_TIMEOUT[0m
+[1;31mE (74912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (74912) MAIN: ERRO em 0x0B: ESP_ERR_TIMEOUT[0m
+[1;31mE (75012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75012) MAIN: ERRO em 0x0C: ESP_ERR_TIMEOUT[0m
+[1;31mE (75112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75112) MAIN: ERRO em 0x0D: ESP_ERR_TIMEOUT[0m
+[1;31mE (75212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75212) MAIN: ERRO em 0x0E: ESP_ERR_TIMEOUT[0m
+[1;31mE (75312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75312) MAIN: ERRO em 0x0F: ESP_ERR_TIMEOUT[0m
+[1;31mE (75412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75412) MAIN: ERRO em 0x10: ESP_ERR_TIMEOUT[0m
+[1;31mE (75512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75512) MAIN: ERRO em 0x11: ESP_ERR_TIMEOUT[0m
+[1;31mE (75612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75612) MAIN: ERRO em 0x12: ESP_ERR_TIMEOUT[0m
+[1;31mE (75712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75712) MAIN: ERRO em 0x13: ESP_ERR_TIMEOUT[0m
+[1;31mE (75812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75812) MAIN: ERRO em 0x14: ESP_ERR_TIMEOUT[0m
+[1;31mE (75912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (75912) MAIN: ERRO em 0x15: ESP_ERR_TIMEOUT[0m
+[1;31mE (76012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76012) MAIN: ERRO em 0x16: ESP_ERR_TIMEOUT[0m
+[1;31mE (76112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76112) MAIN: ERRO em 0x17: ESP_ERR_TIMEOUT[0m
+[1;31mE (76212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76212) MAIN: ERRO em 0x18: ESP_ERR_TIMEOUT[0m
+[1;31mE (76312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76312) MAIN: ERRO em 0x19: ESP_ERR_TIMEOUT[0m
+[1;31mE (76412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76412) MAIN: ERRO em 0x1A: ESP_ERR_TIMEOUT[0m
+[1;31mE (76512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76512) MAIN: ERRO em 0x1B: ESP_ERR_TIMEOUT[0m
+[1;31mE (76612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76612) MAIN: ERRO em 0x1C: ESP_ERR_TIMEOUT[0m
+[1;31mE (76712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76712) MAIN: ERRO em 0x1D: ESP_ERR_TIMEOUT[0m
+[1;31mE (76812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76812) MAIN: ERRO em 0x1E: ESP_ERR_TIMEOUT[0m
+[1;31mE (76912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (76912) MAIN: ERRO em 0x1F: ESP_ERR_TIMEOUT[0m
+[1;31mE (77012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77012) MAIN: ERRO em 0x20: ESP_ERR_TIMEOUT[0m
+[1;31mE (77112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77112) MAIN: ERRO em 0x21: ESP_ERR_TIMEOUT[0m
+[1;31mE (77212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77212) MAIN: ERRO em 0x22: ESP_ERR_TIMEOUT[0m
+[1;31mE (77312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77312) MAIN: ERRO em 0x23: ESP_ERR_TIMEOUT[0m
+[1;31mE (77412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77412) MAIN: ERRO em 0x24: ESP_ERR_TIMEOUT[0m
+[1;31mE (77512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77512) MAIN: ERRO em 0x25: ESP_ERR_TIMEOUT[0m
+[1;31mE (77612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77612) MAIN: ERRO em 0x26: ESP_ERR_TIMEOUT[0m
+[1;31mE (77712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77712) MAIN: ERRO em 0x27: ESP_ERR_TIMEOUT[0m
+[1;31mE (77812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77812) MAIN: ERRO em 0x28: ESP_ERR_TIMEOUT[0m
+[1;31mE (77912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (77912) MAIN: ERRO em 0x29: ESP_ERR_TIMEOUT[0m
+[1;31mE (78012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78012) MAIN: ERRO em 0x2A: ESP_ERR_TIMEOUT[0m
+[1;31mE (78112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78112) MAIN: ERRO em 0x2B: ESP_ERR_TIMEOUT[0m
+[1;31mE (78212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78212) MAIN: ERRO em 0x2C: ESP_ERR_TIMEOUT[0m
+[1;31mE (78312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78312) MAIN: ERRO em 0x2D: ESP_ERR_TIMEOUT[0m
+[1;31mE (78412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78412) MAIN: ERRO em 0x2E: ESP_ERR_TIMEOUT[0m
+[1;31mE (78512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78512) MAIN: ERRO em 0x2F: ESP_ERR_TIMEOUT[0m
+[1;31mE (78612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78612) MAIN: ERRO em 0x30: ESP_ERR_TIMEOUT[0m
+[1;31mE (78712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78712) MAIN: ERRO em 0x31: ESP_ERR_TIMEOUT[0m
+[1;31mE (78812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78812) MAIN: ERRO em 0x32: ESP_ERR_TIMEOUT[0m
+[1;31mE (78912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (78912) MAIN: ERRO em 0x33: ESP_ERR_TIMEOUT[0m
+[1;31mE (79012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79012) MAIN: ERRO em 0x34: ESP_ERR_TIMEOUT[0m
+[1;31mE (79112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79112) MAIN: ERRO em 0x35: ESP_ERR_TIMEOUT[0m
+[1;31mE (79212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79212) MAIN: ERRO em 0x36: ESP_ERR_TIMEOUT[0m
+[1;31mE (79312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79312) MAIN: ERRO em 0x37: ESP_ERR_TIMEOUT[0m
+[1;31mE (79412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79412) MAIN: ERRO em 0x38: ESP_ERR_TIMEOUT[0m
+[1;31mE (79512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79512) MAIN: ERRO em 0x39: ESP_ERR_TIMEOUT[0m
+[1;31mE (79612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79612) MAIN: ERRO em 0x3A: ESP_ERR_TIMEOUT[0m
+[1;31mE (79712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79712) MAIN: ERRO em 0x3B: ESP_ERR_TIMEOUT[0m
+[1;31mE (79812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79812) MAIN: ERRO em 0x3C: ESP_ERR_TIMEOUT[0m
+[1;31mE (79912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (79912) MAIN: ERRO em 0x3D: ESP_ERR_TIMEOUT[0m
+[1;31mE (80012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80012) MAIN: ERRO em 0x3E: ESP_ERR_TIMEOUT[0m
+[1;31mE (80112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80112) MAIN: ERRO em 0x3F: ESP_ERR_TIMEOUT[0m
+[1;31mE (80212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80212) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[1;31mE (80312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80312) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+[1;31mE (80412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80412) MAIN: ERRO em 0x42: ESP_ERR_TIMEOUT[0m
+[1;31mE (80512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80512) MAIN: ERRO em 0x43: ESP_ERR_TIMEOUT[0m
+[1;31mE (80612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80612) MAIN: ERRO em 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (80712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80712) MAIN: ERRO em 0x45: ESP_ERR_TIMEOUT[0m
+[1;31mE (80812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80812) MAIN: ERRO em 0x46: ESP_ERR_TIMEOUT[0m
+[1;31mE (80912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (80912) MAIN: ERRO em 0x47: ESP_ERR_TIMEOUT[0m
+[1;31mE (81012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81012) MAIN: ERRO em 0x48: ESP_ERR_TIMEOUT[0m
+[1;31mE (81112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81112) MAIN: ERRO em 0x49: ESP_ERR_TIMEOUT[0m
+[1;31mE (81212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81212) MAIN: ERRO em 0x4A: ESP_ERR_TIMEOUT[0m
+[1;31mE (81312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81312) MAIN: ERRO em 0x4B: ESP_ERR_TIMEOUT[0m
+[1;31mE (81412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81412) MAIN: ERRO em 0x4C: ESP_ERR_TIMEOUT[0m
+[1;31mE (81512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81512) MAIN: ERRO em 0x4D: ESP_ERR_TIMEOUT[0m
+[1;31mE (81612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81612) MAIN: ERRO em 0x4E: ESP_ERR_TIMEOUT[0m
+[1;31mE (81712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81712) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[1;31mE (81812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81812) MAIN: ERRO em 0x50: ESP_ERR_TIMEOUT[0m
+[1;31mE (81912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (81912) MAIN: ERRO em 0x51: ESP_ERR_TIMEOUT[0m
+[1;31mE (82012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82012) MAIN: ERRO em 0x52: ESP_ERR_TIMEOUT[0m
+[1;31mE (82112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82112) MAIN: ERRO em 0x53: ESP_ERR_TIMEOUT[0m
+[1;31mE (82212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82212) MAIN: ERRO em 0x54: ESP_ERR_TIMEOUT[0m
+[1;31mE (82312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82312) MAIN: ERRO em 0x55: ESP_ERR_TIMEOUT[0m
+[1;31mE (82412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82412) MAIN: ERRO em 0x56: ESP_ERR_TIMEOUT[0m
+[1;31mE (82512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82512) MAIN: ERRO em 0x57: ESP_ERR_TIMEOUT[0m
+[1;31mE (82612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82612) MAIN: ERRO em 0x58: ESP_ERR_TIMEOUT[0m
+[1;31mE (82712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82712) MAIN: ERRO em 0x59: ESP_ERR_TIMEOUT[0m
+[1;31mE (82812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82812) MAIN: ERRO em 0x5A: ESP_ERR_TIMEOUT[0m
+[1;31mE (82912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (82912) MAIN: ERRO em 0x5B: ESP_ERR_TIMEOUT[0m
+[1;31mE (83012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83012) MAIN: ERRO em 0x5C: ESP_ERR_TIMEOUT[0m
+[1;31mE (83112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83112) MAIN: ERRO em 0x5D: ESP_ERR_TIMEOUT[0m
+[1;31mE (83212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83212) MAIN: ERRO em 0x5E: ESP_ERR_TIMEOUT[0m
+[1;31mE (83312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83312) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (83412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83412) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[1;31mE (83512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83512) MAIN: ERRO em 0x61: ESP_ERR_TIMEOUT[0m
+[1;31mE (83612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83612) MAIN: ERRO em 0x62: ESP_ERR_TIMEOUT[0m
+[1;31mE (83712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83712) MAIN: ERRO em 0x63: ESP_ERR_TIMEOUT[0m
+[1;31mE (83812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83812) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[1;31mE (83912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (83912) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[1;31mE (84012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84012) MAIN: ERRO em 0x66: ESP_ERR_TIMEOUT[0m
+[1;31mE (84112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84112) MAIN: ERRO em 0x67: ESP_ERR_TIMEOUT[0m
+[1;31mE (84212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84212) MAIN: ERRO em 0x68: ESP_ERR_TIMEOUT[0m
+[1;31mE (84312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84312) MAIN: ERRO em 0x69: ESP_ERR_TIMEOUT[0m
+[1;31mE (84412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84412) MAIN: ERRO em 0x6A: ESP_ERR_TIMEOUT[0m
+[1;31mE (84512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84512) MAIN: ERRO em 0x6B: ESP_ERR_TIMEOUT[0m
+[1;31mE (84612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84612) MAIN: ERRO em 0x6C: ESP_ERR_TIMEOUT[0m
+[1;31mE (84712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84712) MAIN: ERRO em 0x6D: ESP_ERR_TIMEOUT[0m
+[1;31mE (84812) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84812) MAIN: ERRO em 0x6E: ESP_ERR_TIMEOUT[0m
+[1;31mE (84912) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (84912) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[1;31mE (85012) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85012) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (85112) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85112) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (85212) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85212) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (85312) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85312) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (85412) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85412) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (85512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85512) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (85612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85612) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (85712) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85712) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (85712) MAIN: ================================[0m
+[0;32mI (85712) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (85722) MAIN: Dispositivos encontrados: 0[0m
+[0;32mI (85722) MAIN: Erros de comunicacao: 112[0m
+[0;32mI (85722) MAIN: ================================[0m
+[0;32mI (85732) MAIN: Nova varredura em 5 segundos...[0m
+[0;32mI (90732) MAIN: ================================[0m
+[0;32mI (90732) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (90732) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (90732) MAIN: ================================[0m
+[1;31mE (90832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (90832) MAIN: ERRO em 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (90932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (90932) MAIN: ERRO em 0x09: ESP_ERR_TIMEOUT[0m
+[1;31mE (91032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91032) MAIN: ERRO em 0x0A: ESP_ERR_TIMEOUT[0m
+[1;31mE (91132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91132) MAIN: ERRO em 0x0B: ESP_ERR_TIMEOUT[0m
+[1;31mE (91232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91232) MAIN: ERRO em 0x0C: ESP_ERR_TIMEOUT[0m
+[1;31mE (91332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91332) MAIN: ERRO em 0x0D: ESP_ERR_TIMEOUT[0m
+[1;31mE (91432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91432) MAIN: ERRO em 0x0E: ESP_ERR_TIMEOUT[0m
+[1;31mE (91532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91532) MAIN: ERRO em 0x0F: ESP_ERR_TIMEOUT[0m
+[1;31mE (91632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91632) MAIN: ERRO em 0x10: ESP_ERR_TIMEOUT[0m
+[1;31mE (91732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91732) MAIN: ERRO em 0x11: ESP_ERR_TIMEOUT[0m
+[1;31mE (91832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91832) MAIN: ERRO em 0x12: ESP_ERR_TIMEOUT[0m
+[1;31mE (91932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91932) MAIN: ERRO em 0x13: ESP_ERR_TIMEOUT[0m
+[1;31mE (92032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92032) MAIN: ERRO em 0x14: ESP_ERR_TIMEOUT[0m
+[1;31mE (92132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92132) MAIN: ERRO em 0x15: ESP_ERR_TIMEOUT[0m
+[1;31mE (92232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92232) MAIN: ERRO em 0x16: ESP_ERR_TIMEOUT[0m
+[1;31mE (92332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92332) MAIN: ERRO em 0x17: ESP_ERR_TIMEOUT[0m
+[1;31mE (92432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92432) MAIN: ERRO em 0x18: ESP_ERR_TIMEOUT[0m
+[1;31mE (92532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92532) MAIN: ERRO em 0x19: ESP_ERR_TIMEOUT[0m
+[1;31mE (92632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92632) MAIN: ERRO em 0x1A: ESP_ERR_TIMEOUT[0m
+[1;31mE (92732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92732) MAIN: ERRO em 0x1B: ESP_ERR_TIMEOUT[0m
+[1;31mE (92832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92832) MAIN: ERRO em 0x1C: ESP_ERR_TIMEOUT[0m
+[1;31mE (92932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (92932) MAIN: ERRO em 0x1D: ESP_ERR_TIMEOUT[0m
+[1;31mE (93032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93032) MAIN: ERRO em 0x1E: ESP_ERR_TIMEOUT[0m
+[1;31mE (93132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93132) MAIN: ERRO em 0x1F: ESP_ERR_TIMEOUT[0m
+[1;31mE (93232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93232) MAIN: ERRO em 0x20: ESP_ERR_TIMEOUT[0m
+[1;31mE (93332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93332) MAIN: ERRO em 0x21: ESP_ERR_TIMEOUT[0m
+[1;31mE (93432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93432) MAIN: ERRO em 0x22: ESP_ERR_TIMEOUT[0m
+[1;31mE (93532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93532) MAIN: ERRO em 0x23: ESP_ERR_TIMEOUT[0m
+[1;31mE (93632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93632) MAIN: ERRO em 0x24: ESP_ERR_TIMEOUT[0m
+[1;31mE (93732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93732) MAIN: ERRO em 0x25: ESP_ERR_TIMEOUT[0m
+[1;31mE (93832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93832) MAIN: ERRO em 0x26: ESP_ERR_TIMEOUT[0m
+[1;31mE (93932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (93932) MAIN: ERRO em 0x27: ESP_ERR_TIMEOUT[0m
+[1;31mE (94032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94032) MAIN: ERRO em 0x28: ESP_ERR_TIMEOUT[0m
+[1;31mE (94132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94132) MAIN: ERRO em 0x29: ESP_ERR_TIMEOUT[0m
+[1;31mE (94232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94232) MAIN: ERRO em 0x2A: ESP_ERR_TIMEOUT[0m
+[1;31mE (94332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94332) MAIN: ERRO em 0x2B: ESP_ERR_TIMEOUT[0m
+[1;31mE (94432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94432) MAIN: ERRO em 0x2C: ESP_ERR_TIMEOUT[0m
+[1;31mE (94532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94532) MAIN: ERRO em 0x2D: ESP_ERR_TIMEOUT[0m
+[1;31mE (94632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94632) MAIN: ERRO em 0x2E: ESP_ERR_TIMEOUT[0m
+[1;31mE (94732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94732) MAIN: ERRO em 0x2F: ESP_ERR_TIMEOUT[0m
+[1;31mE (94832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94832) MAIN: ERRO em 0x30: ESP_ERR_TIMEOUT[0m
+[1;31mE (94932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (94932) MAIN: ERRO em 0x31: ESP_ERR_TIMEOUT[0m
+[1;31mE (95032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95032) MAIN: ERRO em 0x32: ESP_ERR_TIMEOUT[0m
+E (95132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (95132) MAIN: ERRO em 0x33: ESP_ERR_TIMEOUT[0m
+[1;31mE (95232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95232) MAIN: ERRO em 0x34: ESP_ERR_TIMEOUT[0m
+[1;31mE (95332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95332) MAIN: ERRO em 0x35: ESP_ERR_TIMEOUT[0m
+[1;31mE (95432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95432) MAIN: ERRO em 0x36: ESP_ERR_TIMEOUT[0m
+[1;31mE (95532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95532) MAIN: ERRO em 0x37: ESP_ERR_TIMEOUT[0m
+[1;31mE (95632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95632) MAIN: ERRO em 0x38: ESP_ERR_TIMEOUT[0m
+[1;31mE (95732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95732) MAIN: ERRO em 0x39: ESP_ERR_TIMEOUT[0m
+[1;31mE (95832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95832) MAIN: ERRO em 0x3A: ESP_ERR_TIMEOUT[0m
+[1;31mE (95932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (95932) MAIN: ERRO em 0x3B: ESP_ERR_TIMEOUT[0m
+[1;31mE (96032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96032) MAIN: ERRO em 0x3C: ESP_ERR_TIMEOUT[0m
+[1;31mE (96132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96132) MAIN: ERRO em 0x3D: ESP_ERR_TIMEOUT[0m
+[1;31mE (96232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96232) MAIN: ERRO em 0x3E: ESP_ERR_TIMEOUT[0m
+[1;31mE (96332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96332) MAIN: ERRO em 0x3F: ESP_ERR_TIMEOUT[0m
+[1;31mE (96432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96432) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[1;31mE (96532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96532) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+[1;31mE (96632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96632) MAIN: ERRO em 0x42: ESP_ERR_TIMEOUT[0m
+[1;31mE (96732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96732) MAIN: ERRO em 0x43: ESP_ERR_TIMEOUT[0m
+[1;31mE (96832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96832) MAIN: ERRO em 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (96932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (96932) MAIN: ERRO em 0x45: ESP_ERR_TIMEOUT[0m
+[1;31mE (97032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97032) MAIN: ERRO em 0x46: ESP_ERR_TIMEOUT[0m
+[1;31mE (97132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97132) MAIN: ERRO em 0x47: ESP_ERR_TIMEOUT[0m
+[1;31mE (97232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97232) MAIN: ERRO em 0x48: ESP_ERR_TIMEOUT[0m
+[1;31mE (97332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97332) MAIN: ERRO em 0x49: ESP_ERR_TIMEOUT[0m
+[1;31mE (97432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97432) MAIN: ERRO em 0x4A: ESP_ERR_TIMEOUT[0m
+[1;31mE (97532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97532) MAIN: ERRO em 0x4B: ESP_ERR_TIMEOUT[0m
+[1;31mE (97632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97632) MAIN: ERRO em 0x4C: ESP_ERR_TIMEOUT[0m
+[1;31mE (97732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97732) MAIN: ERRO em 0x4D: ESP_ERR_TIMEOUT[0m
+[1;31mE (97832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97832) MAIN: ERRO em 0x4E: ESP_ERR_TIMEOUT[0m
+[1;31mE (97932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97932) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[1;31mE (98032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98032) MAIN: ERRO em 0x50: ESP_ERR_TIMEOUT[0m
+[1;31mE (98132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98132) MAIN: ERRO em 0x51: ESP_ERR_TIMEOUT[0m
+[1;31mE (98232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98232) MAIN: ERRO em 0x52: ESP_ERR_TIMEOUT[0m
+[1;31mE (98332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98332) MAIN: ERRO em 0x53: ESP_ERR_TIMEOUT[0m
+[1;31mE (98432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98432) MAIN: ERRO em 0x54: ESP_ERR_TIMEOUT[0m
+[1;31mE (98532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98532) MAIN: ERRO em 0x55: ESP_ERR_TIMEOUT[0m
+[1;31mE (98632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98632) MAIN: ERRO em 0x56: ESP_ERR_TIMEOUT[0m
+[1;31mE (98732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98732) MAIN: ERRO em 0x57: ESP_ERR_TIMEOUT[0m
+[1;31mE (98832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98832) MAIN: ERRO em 0x58: ESP_ERR_TIMEOUT[0m
+[1;31mE (98932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (98932) MAIN: ERRO em 0x59: ESP_ERR_TIMEOUT[0m
+[1;31mE (99032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99032) MAIN: ERRO em 0x5A: ESP_ERR_TIMEOUT[0m
+[1;31mE (99132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99132) MAIN: ERRO em 0x5B: ESP_ERR_TIMEOUT[0m
+[1;31mE (99232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99232) MAIN: ERRO em 0x5C: ESP_ERR_TIMEOUT[0m
+[1;31mE (99332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99332) MAIN: ERRO em 0x5D: ESP_ERR_TIMEOUT[0m
+[1;31mE (99432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99432) MAIN: ERRO em 0x5E: ESP_ERR_TIMEOUT[0m
+[1;31mE (99532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99532) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (99632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99632) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[1;31mE (99732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99732) MAIN: ERRO em 0x61: ESP_ERR_TIMEOUT[0m
+[1;31mE (99832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99832) MAIN: ERRO em 0x62: ESP_ERR_TIMEOUT[0m
+[1;31mE (99932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (99932) MAIN: ERRO em 0x63: ESP_ERR_TIMEOUT[0m
+[1;31mE (100032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100032) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[1;31mE (100132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100132) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[1;31mE (100232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100232) MAIN: ERRO em 0x66: ESP_ERR_TIMEOUT[0m
+[1;31mE (100332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100332) MAIN: ERRO em 0x67: ESP_ERR_TIMEOUT[0m
+[1;31mE (100432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100432) MAIN: ERRO em 0x68: ESP_ERR_TIMEOUT[0m
+[1;31mE (100532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100532) MAIN: ERRO em 0x69: ESP_ERR_TIMEOUT[0m
+[1;31mE (100632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100632) MAIN: ERRO em 0x6A: ESP_ERR_TIMEOUT[0m
+[1;31mE (100732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100732) MAIN: ERRO em 0x6B: ESP_ERR_TIMEOUT[0m
+[1;31mE (100832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100832) MAIN: ERRO em 0x6C: ESP_ERR_TIMEOUT[0m
+[1;31mE (100932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (100932) MAIN: ERRO em 0x6D: ESP_ERR_TIMEOUT[0m
+[1;31mE (101032) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101032) MAIN: ERRO em 0x6E: ESP_ERR_TIMEOUT[0m
+[1;31mE (101132) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101132) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[1;31mE (101232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101232) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (101332) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101332) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (101432) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101432) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (101532) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101532) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (101632) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101632) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (101732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101732) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (101832) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101832) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (101932) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (101932) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (101932) MAIN: ================================[0m
+[0;32mI (101932) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (101942) MAIN: Dispositivos encontrados: 0[0m
+[0;32mI (101942) MAIN: Erros de comunicacao: 112[0m
+[0;32mI (101942) MAIN: ================================[0m
+[0;32mI (101952) MAIN: Nova varredura em 5 segundos...[0m
+[0;32mI (106952) MAIN: ================================[0m
+[0;32mI (106952) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (106952) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (106952) MAIN: ================================[0m
+[1;31mE (107052) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107052) MAIN: ERRO em 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (107152) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107152) MAIN: ERRO em 0x09: ESP_ERR_TIMEOUT[0m
+[1;31mE (107252) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107252) MAIN: ERRO em 0x0A: ESP_ERR_TIMEOUT[0m
+[1;31mE (107352) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107352) MAIN: ERRO em 0x0B: ESP_ERR_TIMEOUT[0m
+[0;33mW (107352) MAIN: DISPOSITIVO ENCONTRADO: 0x0C[0m
+[1;31mE (107362) i2c.master: I2C transaction timeout detected[0m
+[1;31mE (107362) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107372) MAIN: ERRO em 0x0D: ESP_ERR_TIMEOUT[0m
+[0;33mW (107372) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107382) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107382) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107402) MAIN: ERRO em 0x0E: ESP_ERR_TIMEOUT[0m
+[0;33mW (107402) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107412) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107422) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107422) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107432) MAIN: ERRO em 0x0F: ESP_ERR_TIMEOUT[0m
+[0;33mW (107432) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107442) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107452) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107452) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107462) MAIN: ERRO em 0x10: ESP_ERR_TIMEOUT[0m
+[0;33mW (107472) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107472) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107482) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107492) MAIN: ERRO em 0x11: ESP_ERR_TIMEOUT[0m
+[0;33mW (107502) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107502) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107512) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107512) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107522) MAIN: ERRO em 0x12: ESP_ERR_TIMEOUT[0m
+[0;33mW (107532) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107532) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107542) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107552) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107562) MAIN: ERRO em 0x13: ESP_ERR_TIMEOUT[0m
+[0;33mW (107562) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107572) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107572) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107592) MAIN: ERRO em 0x14: ESP_ERR_TIMEOUT[0m
+[0;33mW (107592) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107602) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107602) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107612) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107622) MAIN: ERRO em 0x15: ESP_ERR_TIMEOUT[0m
+[0;33mW (107632) MAIN: DISPOSITIVO ENCONTRADO: 0x18[0m
+[0;33mW (107632) MAIN: DISPOSITIVO ENCONTRADO: 0x19[0m
+[0;33mW (107632) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (107642) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (107642) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (107652) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107662) MAIN: ERRO em 0x1A: ESP_ERR_TIMEOUT[0m
+[1;31mE (107762) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107762) MAIN: ERRO em 0x1B: ESP_ERR_TIMEOUT[0m
+[1;31mE (107862) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107862) MAIN: ERRO em 0x1C: ESP_ERR_TIMEOUT[0m
+[1;31mE (107962) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (107962) MAIN: ERRO em 0x1D: ESP_ERR_TIMEOUT[0m
+[1;31mE (108062) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108062) MAIN: ERRO em 0x1E: ESP_ERR_TIMEOUT[0m
+[1;31mE (108162) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108162) MAIN: ERRO em 0x1F: ESP_ERR_TIMEOUT[0m
+[1;31mE (108262) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108262) MAIN: ERRO em 0x20: ESP_ERR_TIMEOUT[0m
+[1;31mE (108362) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108362) MAIN: ERRO em 0x21: ESP_ERR_TIMEOUT[0m
+[1;31mE (108462) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108462) MAIN: ERRO em 0x22: ESP_ERR_TIMEOUT[0m
+[1;31mE (108562) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108562) MAIN: ERRO em 0x23: ESP_ERR_TIMEOUT[0m
+[1;31mE (108662) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108662) MAIN: ERRO em 0x24: ESP_ERR_TIMEOUT[0m
+[0;33mW (108702) MAIN: DISPOSITIVO ENCONTRADO: 0x25[0m
+[1;31mE (108702) i2c.master: I2C transaction timeout detected[0m
+[1;31mE (108702) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108712) MAIN: ERRO em 0x26: ESP_ERR_TIMEOUT[0m
+[0;33mW (108722) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (108722) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (108732) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (108732) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108742) MAIN: ERRO em 0x27: ESP_ERR_TIMEOUT[0m
+[0;33mW (108752) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (108752) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (108762) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (108762) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108772) MAIN: ERRO em 0x28: ESP_ERR_TIMEOUT[0m
+[0;33mW (108782) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (108782) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (108792) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (108802) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108812) MAIN: ERRO em 0x29: ESP_ERR_TIMEOUT[0m
+[0;33mW (108892) MAIN: DISPOSITIVO ENCONTRADO: 0x2C[0m
+[1;31mE (108892) i2c.master: I2C transaction timeout detected[0m
+[1;31mE (108892) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108902) MAIN: ERRO em 0x2E: ESP_ERR_TIMEOUT[0m
+[0;33mW (108902) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (108912) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (108912) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (108922) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (108932) MAIN: ERRO em 0x2F: ESP_ERR_TIMEOUT[0m
+[0;33mW (108942) MAIN: DISPOSITIVO ENCONTRADO: 0x36[0m
+[0;33mW (108942) MAIN: DISPOSITIVO ENCONTRADO: 0x38[0m
+[0;33mW (108942) MAIN: DISPOSITIVO ENCONTRADO: 0x3C[0m
+[1;31mE (109052) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109052) MAIN: ERRO em 0x3D: ESP_ERR_TIMEOUT[0m
+E (109152) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (109152) MAIN: ERRO em 0x3E: ESP_ERR_TIMEOUT[0m
+[0;33mW (109222) MAIN: DISPOSITIVO ENCONTRADO: 0x3F[0m
+[1;31mE (109232) i2c.master: I2C transaction timeout detected[0m
+[1;31mE (109232) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109232) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[0;33mW (109242) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (109242) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (109252) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (109252) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109262) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+[1;31mE (109372) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109372) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[0;33mW (109372) MAIN: DISPOSITIVO ENCONTRADO: 0x50[0m
+[0;33mW (109382) MAIN: DISPOSITIVO ENCONTRADO: 0x54[0m
+[0;33mW (109382) MAIN: DISPOSITIVO ENCONTRADO: 0x57[0m
+[0;33mW (109392) MAIN: DISPOSITIVO ENCONTRADO: 0x5E[0m
+[1;31mE (109392) i2c.master: I2C transaction timeout detected[0m
+[1;31mE (109392) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109402) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (109502) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109502) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[0;33mW (109562) MAIN: DISPOSITIVO ENCONTRADO: 0x61[0m
+[0;33mW (109562) MAIN: DISPOSITIVO ENCONTRADO: 0x62[0m
+[0;33mW (109562) MAIN: DISPOSITIVO ENCONTRADO: 0x63[0m
+[1;31mE (109572) i2c.master: I2C transaction timeout detected[0m
+[1;31mE (109572) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109582) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[0;33mW (109582) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (109592) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (109592) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (109602) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109612) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[0;33mW (109612) MAIN: DISPOSITIVO ENCONTRADO: 0x6B[0m
+[1;31mE (109652) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109652) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[0;32mI (109652) MAIN: ================================[0m
+[0;32mI (109652) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (109662) MAIN: Dispositivos encontrados: 17[0m
+[0;32mI (109662) MAIN: Erros de comunicacao: 40[0m
+[0;32mI (109662) MAIN: ================================[0m
+[0;32mI (109672) MAIN: Nova varredura em 5 segundos...[0m
+[0;32mI (114672) MAIN: ================================[0m
+[0;32mI (114672) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (114672) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (114672) MAIN: ================================[0m
+[0;33mW (114672) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (114682) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (114682) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (114692) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (114702) MAIN: ERRO em 0x08: ESP_ERR_TIMEOUT[0m
+[0;33mW (114702) MAIN: DISPOSITIVO ENCONTRADO: 0x0A[0m
+[0;33mW (114712) MAIN: DISPOSITIVO ENCONTRADO: 0x17[0m
+[1;31mE (114822) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (114822) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (114822) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (114822) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (114832) MAIN: ERRO em 0x18: ESP_ERR_TIMEOUT[0m
+[1;31mE (114952) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (114952) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (114952) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (114952) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (114962) MAIN: ERRO em 0x37: ESP_ERR_TIMEOUT[0m
+[1;31mE (115082) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (115082) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (115082) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (115082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115092) MAIN: ERRO em 0x38: ESP_ERR_TIMEOUT[0m
+[1;31mE (115202) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115202) MAIN: ERRO em 0x3F: ESP_ERR_TIMEOUT[0m
+[1;31mE (115302) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115302) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[1;31mE (115402) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115402) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+E (115502) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (115502) MAIN: ERRO em 0x42: ESP_ERR_TIMEOUT[0m
+[1;31mE (115602) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115602) MAIN: ERRO em 0x43: ESP_ERR_TIMEOUT[0m
+[1;31mE (115702) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115702) MAIN: ERRO em 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (115802) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115802) MAIN: ERRO em 0x45: ESP_ERR_TIMEOUT[0m
+[1;31mE (115902) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115902) MAIN: ERRO em 0x46: ESP_ERR_TIMEOUT[0m
+[1;31mE (116002) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116002) MAIN: ERRO em 0x47: ESP_ERR_TIMEOUT[0m
+[1;31mE (116102) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116102) MAIN: ERRO em 0x48: ESP_ERR_TIMEOUT[0m
+[1;31mE (116202) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116202) MAIN: ERRO em 0x49: ESP_ERR_TIMEOUT[0m
+[1;31mE (116302) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116302) MAIN: ERRO em 0x4A: ESP_ERR_TIMEOUT[0m
+[1;31mE (116402) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116402) MAIN: ERRO em 0x4B: ESP_ERR_TIMEOUT[0m
+[1;31mE (116502) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116502) MAIN: ERRO em 0x4C: ESP_ERR_TIMEOUT[0m
+[1;31mE (116602) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116602) MAIN: ERRO em 0x4D: ESP_ERR_TIMEOUT[0m
+[1;31mE (116702) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116702) MAIN: ERRO em 0x4E: ESP_ERR_TIMEOUT[0m
+[1;31mE (116802) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116802) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[1;31mE (116902) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (116902) MAIN: ERRO em 0x50: ESP_ERR_TIMEOUT[0m
+[0;33mW (116972) MAIN: DISPOSITIVO ENCONTRADO: 0x51[0m
+[1;31mE (117072) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117072) MAIN: ERRO em 0x52: ESP_ERR_TIMEOUT[0m
+[0;33mW (117152) MAIN: DISPOSITIVO ENCONTRADO: 0x53[0m
+[1;31mE (117252) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117252) MAIN: ERRO em 0x54: ESP_ERR_TIMEOUT[0m
+[0;33mW (117252) MAIN: DISPOSITIVO ENCONTRADO: 0x5B[0m
+[0;33mW (117252) MAIN: DISPOSITIVO ENCONTRADO: 0x5C[0m
+[1;31mE (117362) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117362) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (117462) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117462) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[1;31mE (117562) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117562) MAIN: ERRO em 0x61: ESP_ERR_TIMEOUT[0m
+[1;31mE (117662) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117662) MAIN: ERRO em 0x62: ESP_ERR_TIMEOUT[0m
+[1;31mE (117762) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117762) MAIN: ERRO em 0x63: ESP_ERR_TIMEOUT[0m
+[1;31mE (117862) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117862) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[1;31mE (117962) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (117962) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[1;31mE (118062) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118062) MAIN: ERRO em 0x66: ESP_ERR_TIMEOUT[0m
+[1;31mE (118162) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118162) MAIN: ERRO em 0x67: ESP_ERR_TIMEOUT[0m
+[1;31mE (118262) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118262) MAIN: ERRO em 0x68: ESP_ERR_TIMEOUT[0m
+[1;31mE (118362) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118362) MAIN: ERRO em 0x69: ESP_ERR_TIMEOUT[0m
+[1;31mE (118462) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118462) MAIN: ERRO em 0x6A: ESP_ERR_TIMEOUT[0m
+[1;31mE (118562) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118562) MAIN: ERRO em 0x6B: ESP_ERR_TIMEOUT[0m
+[1;31mE (118662) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118662) MAIN: ERRO em 0x6C: ESP_ERR_TIMEOUT[0m
+[1;31mE (118762) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118762) MAIN: ERRO em 0x6D: ESP_ERR_TIMEOUT[0m
+[1;31mE (118862) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118862) MAIN: ERRO em 0x6E: ESP_ERR_TIMEOUT[0m
+[1;31mE (118962) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (118962) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[1;31mE (119062) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (119062) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (119162) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (119162) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (119262) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (119262) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (119362) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (119362) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (119462) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (119462) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (119562) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (119562) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (119662) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (119662) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (119762) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (119762) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (119762) MAIN: ================================[0m
+[0;32mI (119762) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (119772) MAIN: Dispositivos encontrados: 6[0m
+[0;32mI (119772) MAIN: Erros de comunicacao: 49[0m
+[0;32mI (119772) MAIN: ================================[0m
+[0;32mI (119782) MAIN: Nova varredura em 5 segundos...[0m
+[0;32mI (124782) MAIN: ================================[0m
+[0;32mI (124782) MAIN: INICIANDO VARREDURA I2C[0m
+[0;32mI (124782) MAIN: Enderecos: 0x08 ate 0x77[0m
+[0;32mI (124782) MAIN: ================================[0m
+[1;31mE (124882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (124882) MAIN: ERRO em 0x08: ESP_ERR_TIMEOUT[0m
+[1;31mE (124982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (124982) MAIN: ERRO em 0x09: ESP_ERR_TIMEOUT[0m
+[1;31mE (125082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125082) MAIN: ERRO em 0x0A: ESP_ERR_TIMEOUT[0m
+[1;31mE (125182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125182) MAIN: ERRO em 0x0B: ESP_ERR_TIMEOUT[0m
+[1;31mE (125282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125282) MAIN: ERRO em 0x0C: ESP_ERR_TIMEOUT[0m
+[1;31mE (125382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125382) MAIN: ERRO em 0x0D: ESP_ERR_TIMEOUT[0m
+[1;31mE (125482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125482) MAIN: ERRO em 0x0E: ESP_ERR_TIMEOUT[0m
+[1;31mE (125582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125582) MAIN: ERRO em 0x0F: ESP_ERR_TIMEOUT[0m
+[1;31mE (125682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125682) MAIN: ERRO em 0x10: ESP_ERR_TIMEOUT[0m
+[1;31mE (125782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125782) MAIN: ERRO em 0x11: ESP_ERR_TIMEOUT[0m
+[1;31mE (125882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125882) MAIN: ERRO em 0x12: ESP_ERR_TIMEOUT[0m
+[1;31mE (125982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (125982) MAIN: ERRO em 0x13: ESP_ERR_TIMEOUT[0m
+[1;31mE (126082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126082) MAIN: ERRO em 0x14: ESP_ERR_TIMEOUT[0m
+[1;31mE (126182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126182) MAIN: ERRO em 0x15: ESP_ERR_TIMEOUT[0m
+[1;31mE (126282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126282) MAIN: ERRO em 0x16: ESP_ERR_TIMEOUT[0m
+[1;31mE (126382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126382) MAIN: ERRO em 0x17: ESP_ERR_TIMEOUT[0m
+[1;31mE (126482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126482) MAIN: ERRO em 0x18: ESP_ERR_TIMEOUT[0m
+[1;31mE (126582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126582) MAIN: ERRO em 0x19: ESP_ERR_TIMEOUT[0m
+[1;31mE (126682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126682) MAIN: ERRO em 0x1A: ESP_ERR_TIMEOUT[0m
+[1;31mE (126782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126782) MAIN: ERRO em 0x1B: ESP_ERR_TIMEOUT[0m
+E (126882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (126882) MAIN: ERRO em 0x1C: ESP_ERR_TIMEOUT[0m
+[1;31mE (126982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (126982) MAIN: ERRO em 0x1D: ESP_ERR_TIMEOUT[0m
+[1;31mE (127082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127082) MAIN: ERRO em 0x1E: ESP_ERR_TIMEOUT[0m
+[1;31mE (127182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127182) MAIN: ERRO em 0x1F: ESP_ERR_TIMEOUT[0m
+[1;31mE (127282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127282) MAIN: ERRO em 0x20: ESP_ERR_TIMEOUT[0m
+[1;31mE (127382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127382) MAIN: ERRO em 0x21: ESP_ERR_TIMEOUT[0m
+[1;31mE (127482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127482) MAIN: ERRO em 0x22: ESP_ERR_TIMEOUT[0m
+[1;31mE (127582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127582) MAIN: ERRO em 0x23: ESP_ERR_TIMEOUT[0m
+[1;31mE (127682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127682) MAIN: ERRO em 0x24: ESP_ERR_TIMEOUT[0m
+[1;31mE (127782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127782) MAIN: ERRO em 0x25: ESP_ERR_TIMEOUT[0m
+[1;31mE (127882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127882) MAIN: ERRO em 0x26: ESP_ERR_TIMEOUT[0m
+[1;31mE (127982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (127982) MAIN: ERRO em 0x27: ESP_ERR_TIMEOUT[0m
+[1;31mE (128082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128082) MAIN: ERRO em 0x28: ESP_ERR_TIMEOUT[0m
+[1;31mE (128182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128182) MAIN: ERRO em 0x29: ESP_ERR_TIMEOUT[0m
+[1;31mE (128282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128282) MAIN: ERRO em 0x2A: ESP_ERR_TIMEOUT[0m
+[1;31mE (128382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128382) MAIN: ERRO em 0x2B: ESP_ERR_TIMEOUT[0m
+[1;31mE (128482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128482) MAIN: ERRO em 0x2C: ESP_ERR_TIMEOUT[0m
+[1;31mE (128582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128582) MAIN: ERRO em 0x2D: ESP_ERR_TIMEOUT[0m
+[1;31mE (128682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128682) MAIN: ERRO em 0x2E: ESP_ERR_TIMEOUT[0m
+E (128782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (128782) MAIN: ERRO em 0x2F: ESP_ERR_TIMEOUT[0m
+[1;31mE (128882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128882) MAIN: ERRO em 0x30: ESP_ERR_TIMEOUT[0m
+[1;31mE (128982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (128982) MAIN: ERRO em 0x31: ESP_ERR_TIMEOUT[0m
+[1;31mE (129082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129082) MAIN: ERRO em 0x32: ESP_ERR_TIMEOUT[0m
+[1;31mE (129182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129182) MAIN: ERRO em 0x33: ESP_ERR_TIMEOUT[0m
+[1;31mE (129282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129282) MAIN: ERRO em 0x34: ESP_ERR_TIMEOUT[0m
+[1;31mE (129382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129382) MAIN: ERRO em 0x35: ESP_ERR_TIMEOUT[0m
+[1;31mE (129482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129482) MAIN: ERRO em 0x36: ESP_ERR_TIMEOUT[0m
+[1;31mE (129582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129582) MAIN: ERRO em 0x37: ESP_ERR_TIMEOUT[0m
+[1;31mE (129682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129682) MAIN: ERRO em 0x38: ESP_ERR_TIMEOUT[0m
+[1;31mE (129782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129782) MAIN: ERRO em 0x39: ESP_ERR_TIMEOUT[0m
+[1;31mE (129882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129882) MAIN: ERRO em 0x3A: ESP_ERR_TIMEOUT[0m
+[1;31mE (129982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (129982) MAIN: ERRO em 0x3B: ESP_ERR_TIMEOUT[0m
+[1;31mE (130082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130082) MAIN: ERRO em 0x3C: ESP_ERR_TIMEOUT[0m
+[1;31mE (130182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130182) MAIN: ERRO em 0x3D: ESP_ERR_TIMEOUT[0m
+[1;31mE (130282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130282) MAIN: ERRO em 0x3E: ESP_ERR_TIMEOUT[0m
+[1;31mE (130382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130382) MAIN: ERRO em 0x3F: ESP_ERR_TIMEOUT[0m
+[1;31mE (130482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130482) MAIN: ERRO em 0x40: ESP_ERR_TIMEOUT[0m
+[1;31mE (130582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130582) MAIN: ERRO em 0x41: ESP_ERR_TIMEOUT[0m
+[1;31mE (130682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130682) MAIN: ERRO em 0x42: ESP_ERR_TIMEOUT[0m
+[1;31mE (130782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130782) MAIN: ERRO em 0x43: ESP_ERR_TIMEOUT[0m
+[1;31mE (130882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130882) MAIN: ERRO em 0x44: ESP_ERR_TIMEOUT[0m
+[1;31mE (130982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (130982) MAIN: ERRO em 0x45: ESP_ERR_TIMEOUT[0m
+[1;31mE (131082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131082) MAIN: ERRO em 0x46: ESP_ERR_TIMEOUT[0m
+[1;31mE (131182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131182) MAIN: ERRO em 0x47: ESP_ERR_TIMEOUT[0m
+[1;31mE (131282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131282) MAIN: ERRO em 0x48: ESP_ERR_TIMEOUT[0m
+[1;31mE (131382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131382) MAIN: ERRO em 0x49: ESP_ERR_TIMEOUT[0m
+[1;31mE (131482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131482) MAIN: ERRO em 0x4A: ESP_ERR_TIMEOUT[0m
+[1;31mE (131582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131582) MAIN: ERRO em 0x4B: ESP_ERR_TIMEOUT[0m
+[1;31mE (131682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131682) MAIN: ERRO em 0x4C: ESP_ERR_TIMEOUT[0m
+[1;31mE (131782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131782) MAIN: ERRO em 0x4D: ESP_ERR_TIMEOUT[0m
+[1;31mE (131882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131882) MAIN: ERRO em 0x4E: ESP_ERR_TIMEOUT[0m
+[1;31mE (131982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (131982) MAIN: ERRO em 0x4F: ESP_ERR_TIMEOUT[0m
+[1;31mE (132082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132082) MAIN: ERRO em 0x50: ESP_ERR_TIMEOUT[0m
+[1;31mE (132182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132182) MAIN: ERRO em 0x51: ESP_ERR_TIMEOUT[0m
+[1;31mE (132282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132282) MAIN: ERRO em 0x52: ESP_ERR_TIMEOUT[0m
+[1;31mE (132382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132382) MAIN: ERRO em 0x53: ESP_ERR_TIMEOUT[0m
+[1;31mE (132482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132482) MAIN: ERRO em 0x54: ESP_ERR_TIMEOUT[0m
+[1;31mE (132582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132582) MAIN: ERRO em 0x55: ESP_ERR_TIMEOUT[0m
+E (132682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up
+[1;31mE (132682) MAIN: ERRO em 0x56: ESP_ERR_TIMEOUT[0m
+[1;31mE (132782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132782) MAIN: ERRO em 0x57: ESP_ERR_TIMEOUT[0m
+[1;31mE (132882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132882) MAIN: ERRO em 0x58: ESP_ERR_TIMEOUT[0m
+[1;31mE (132982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (132982) MAIN: ERRO em 0x59: ESP_ERR_TIMEOUT[0m
+[1;31mE (133082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133082) MAIN: ERRO em 0x5A: ESP_ERR_TIMEOUT[0m
+[1;31mE (133182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133182) MAIN: ERRO em 0x5B: ESP_ERR_TIMEOUT[0m
+[1;31mE (133282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133282) MAIN: ERRO em 0x5C: ESP_ERR_TIMEOUT[0m
+[1;31mE (133382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133382) MAIN: ERRO em 0x5D: ESP_ERR_TIMEOUT[0m
+[1;31mE (133482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133482) MAIN: ERRO em 0x5E: ESP_ERR_TIMEOUT[0m
+[1;31mE (133582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133582) MAIN: ERRO em 0x5F: ESP_ERR_TIMEOUT[0m
+[1;31mE (133682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133682) MAIN: ERRO em 0x60: ESP_ERR_TIMEOUT[0m
+[1;31mE (133782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133782) MAIN: ERRO em 0x61: ESP_ERR_TIMEOUT[0m
+[1;31mE (133882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133882) MAIN: ERRO em 0x62: ESP_ERR_TIMEOUT[0m
+[1;31mE (133982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (133982) MAIN: ERRO em 0x63: ESP_ERR_TIMEOUT[0m
+[1;31mE (134082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134082) MAIN: ERRO em 0x64: ESP_ERR_TIMEOUT[0m
+[1;31mE (134182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134182) MAIN: ERRO em 0x65: ESP_ERR_TIMEOUT[0m
+[1;31mE (134282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134282) MAIN: ERRO em 0x66: ESP_ERR_TIMEOUT[0m
+[1;31mE (134382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134382) MAIN: ERRO em 0x67: ESP_ERR_TIMEOUT[0m
+[1;31mE (134482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134482) MAIN: ERRO em 0x68: ESP_ERR_TIMEOUT[0m
+[1;31mE (134582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134582) MAIN: ERRO em 0x69: ESP_ERR_TIMEOUT[0m
+[1;31mE (134682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134682) MAIN: ERRO em 0x6A: ESP_ERR_TIMEOUT[0m
+[1;31mE (134782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134782) MAIN: ERRO em 0x6B: ESP_ERR_TIMEOUT[0m
+[1;31mE (134882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134882) MAIN: ERRO em 0x6C: ESP_ERR_TIMEOUT[0m
+[1;31mE (134982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (134982) MAIN: ERRO em 0x6D: ESP_ERR_TIMEOUT[0m
+[1;31mE (135082) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135082) MAIN: ERRO em 0x6E: ESP_ERR_TIMEOUT[0m
+[1;31mE (135182) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135182) MAIN: ERRO em 0x6F: ESP_ERR_TIMEOUT[0m
+[1;31mE (135282) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135282) MAIN: ERRO em 0x70: ESP_ERR_TIMEOUT[0m
+[1;31mE (135382) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135382) MAIN: ERRO em 0x71: ESP_ERR_TIMEOUT[0m
+[1;31mE (135482) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135482) MAIN: ERRO em 0x72: ESP_ERR_TIMEOUT[0m
+[1;31mE (135582) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135582) MAIN: ERRO em 0x73: ESP_ERR_TIMEOUT[0m
+[1;31mE (135682) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135682) MAIN: ERRO em 0x74: ESP_ERR_TIMEOUT[0m
+[1;31mE (135782) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135782) MAIN: ERRO em 0x75: ESP_ERR_TIMEOUT[0m
+[1;31mE (135882) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135882) MAIN: ERRO em 0x76: ESP_ERR_TIMEOUT[0m
+[1;31mE (135982) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (135982) MAIN: ERRO em 0x77: ESP_ERR_TIMEOUT[0m
+[0;32mI (135982) MAIN: ================================[0m
+[0;32mI (135982) MAIN: VARREDURA FINALIZADA[0m
+[0;32mI (135992) MAIN: Dispositivos encontrados: 0[0m
+[0;32mI (135992) MAIN: Erros de comunicacao: 112[0m
+[0;32mI (135992) MAIN: ================================[0m
+[0;32mI (136002) MAIN: Nova varredura em 5 segundos...[0m

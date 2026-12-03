@@ -1,0 +1,2467 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=2061ch (132636) map[0m
+[0;32mI (118) esp_image: segment 1: paddr=00030644 vaddr=3ffb0000 size=04658h ( 18008) load[0m
+[0;32mI (125) esp_image: segment 2: paddr=00034ca4 vaddr=40080000 size=0b374h ( 45940) load[0m
+[0;32mI (144) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a4728h (673576) map[0m
+[0;32mI (385) esp_image: segment 4: paddr=000e4750 vaddr=4008b374 size=0a3f0h ( 41968) load[0m
+[0;32mI (402) esp_image: segment 5: paddr=000eeb48 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (413) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (413) boot: Disabling RNG early entropy source...[0m
+[0;32mI (424) cpu_start: Multicore app[0m
+[0;32mI (432) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (432) cpu_start: Pro cpu start user code[0m
+[0;32mI (432) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (434) app_init: Application information:[0m
+[0;32mI (438) app_init: Project name:     app-template[0m
+[0;32mI (442) app_init: App version:      1[0m
+[0;32mI (446) app_init: Compile time:     Nov 25 2026 08:28:47[0m
+[0;32mI (451) app_init: ELF file SHA256:  830bbe52b...[0m
+[0;32mI (455) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (459) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (463) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (467) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (471) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (477) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (482) heap_init: At 3FFB97A0 len 00026860 (154 KiB): DRAM[0m
+[0;32mI (487) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (493) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (498) heap_init: At 40095764 len 0000A89C (42 KiB): IRAM[0m
+[0;32mI (505) spi_flash: detected chip: generic[0m
+[0;32mI (507) spi_flash: flash io: dio[0m
+[0;33mW (510) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (524) main_task: Started on CPU0[0m
+[0;32mI (524) main_task: Calling app_main()[0m
+[0;32mI (524) MAIN: ================================[0m
+[0;32mI (524) MAIN:    MEDIDOR 4-20 mA - ESP32[0m
+[0;32mI (534) MAIN: ================================[0m
+[0;32mI (534) ADC: Inicializando ADC...[0m
+[0;32mI (544) ADC: Calibracao ADC ativada![0m
+[0;32mI (544) ADC: ADC inicializado![0m
+[0;32mI (544) ADC: Sensor 1: GPIO34[0m
+[0;32mI (544) ADC: Sensor 2: GPIO35[0m
+[0;32mI (584) wifi:wifi driver task: 3ffc12d8, prio:23, stack:6656, core=0[0m
+[0;32mI (594) wifi:wifi firmware version: e12a754[0m
+[0;32mI (594) wifi:wifi certification version: v7.0[0m
+[0;32mI (594) wifi:config NVS flash: enabled[0m
+[0;32mI (594) wifi:config nano formatting: disabled[0m
+[0;32mI (604) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (604) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (604) wifi:Init management short buffer num: 32[0m
+[0;32mI (614) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (614) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (624) wifi:Init static rx buffer num: 10[0m
+[0;32mI (624) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi_init: rx ba win: 6[0m
+[0;32mI (634) wifi_init: accept mbox: 6[0m
+[0;32mI (634) wifi_init: tcpip mbox: 32[0m
+[0;32mI (634) wifi_init: udp mbox: 6[0m
+[0;32mI (644) wifi_init: tcp mbox: 6[0m
+[0;32mI (644) wifi_init: tcp tx win: 5760[0m
+[0;32mI (644) wifi_init: tcp rx win: 5760[0m
+[0;32mI (654) wifi_init: tcp mss: 1440[0m
+[0;32mI (654) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (654) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (664) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (674) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (754) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (754) wifi:enable tsf[0m
+[0;32mI (754) MAIN: Conectando ao Wi-Fi...[0m
+[0;32mI (764) MAIN: -------------------------------[0m
+[0;32mI (764) MAIN: SENSOR 1[0m
+[0;32mI (764) MAIN: RAW: 192[0m
+[0;32mI (764) MAIN: Tensao: 300 mV[0m
+[0;32mI (764) MAIN: Corrente: 2.05 mA[0m
+[0;32mI (764) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (764) MAIN: -------------------------------[0m
+[0;32mI (774) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (784) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1084) MAIN: SENSOR 2[0m
+[0;32mI (1084) MAIN: RAW: 1509[0m
+[0;32mI (1084) MAIN: Tensao: 1381 mV[0m
+[0;32mI (1084) MAIN: Corrente: 9.42 mA[0m
+[0;32mI (1084) MAIN: Porcentagem: 33.8 %[0m
+[0;33mW (1084) MAIN: Aguardando conexao MQTT...[0m
+[0;32mI (1464) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1484) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (2084) MAIN: -------------------------------[0m
+[0;32mI (2084) MAIN: SENSOR 1[0m
+[0;32mI (2084) MAIN: RAW: 1558[0m
+[0;32mI (2084) MAIN: Tensao: 1421 mV[0m
+[0;32mI (2084) MAIN: Corrente: 9.69 mA[0m
+[0;32mI (2084) MAIN: Porcentagem: 35.6 %[0m
+[0;32mI (2084) MAIN: -------------------------------[0m
+[0;32mI (2094) MAIN: SENSOR 2[0m
+[0;32mI (2094) MAIN: RAW: 2218[0m
+[0;32mI (2094) MAIN: Tensao: 1963 mV[0m
+[0;32mI (2104) MAIN: Corrente: 13.38 mA[0m
+[0;32mI (2104) MAIN: Porcentagem: 58.7 %[0m
+[0;33mW (2104) MAIN: Aguardando conexao MQTT...[0m
+[0;32mI (2614) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3274) MAIN: -------------------------------[0m
+[0;32mI (3274) MAIN: SENSOR 1[0m
+[0;32mI (3274) MAIN: RAW: 2446[0m
+[0;32mI (3274) MAIN: Tensao: 2150 mV[0m
+[0;32mI (3274) MAIN: Corrente: 14.66 mA[0m
+[0;32mI (3274) MAIN: Porcentagem: 66.6 %[0m
+[0;32mI (3274) MAIN: -------------------------------[0m
+[0;32mI (3284) MAIN: SENSOR 2[0m
+[0;32mI (3284) MAIN: RAW: 2328[0m
+[0;32mI (3284) MAIN: Tensao: 2053 mV[0m
+[0;32mI (3284) MAIN: Corrente: 14.00 mA[0m
+[0;32mI (3294) MAIN: Porcentagem: 62.5 %[0m
+[0;33mW (3294) MAIN: Aguardando conexao MQTT...[0m
+[0;32mI (3304) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3314) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3364) wifi:connected with CLIP-2.4GHZ, aid = 12, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3364) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -56, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3374) wifi:pm start, type: 1[0m
+
+[0;32mI (3374) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3394) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3424) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4294) MAIN: -------------------------------[0m
+[0;32mI (4294) MAIN: SENSOR 1[0m
+[0;32mI (4294) MAIN: RAW: 1590[0m
+[0;32mI (4294) MAIN: Tensao: 1447 mV[0m
+[0;32mI (4294) MAIN: Corrente: 9.87 mA[0m
+[0;32mI (4294) MAIN: Porcentagem: 36.7 %[0m
+[0;32mI (4294) MAIN: -------------------------------[0m
+[0;32mI (4304) MAIN: SENSOR 2[0m
+[0;32mI (4304) MAIN: RAW: 1782[0m
+[0;32mI (4304) MAIN: Tensao: 1605 mV[0m
+[0;32mI (4314) MAIN: Corrente: 10.94 mA[0m
+[0;32mI (4314) MAIN: Porcentagem: 43.4 %[0m
+[0;33mW (4314) MAIN: Aguardando conexao MQTT...[0m
+[0;32mI (4404) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4404) MAIN: Wi-Fi conectado![0m
+[0;32mI (4404) MAIN: IP do ESP32: 172.16.1.157[0m
+[0;32mI (4474) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4514) MAIN: MQTT conectado![0m
+[0;32mI (5324) MAIN: -------------------------------[0m
+[0;32mI (5324) MAIN: SENSOR 1[0m
+[0;32mI (5324) MAIN: RAW: 2467[0m
+[0;32mI (5324) MAIN: Tensao: 2167 mV[0m
+[0;32mI (5324) MAIN: Corrente: 14.78 mA[0m
+[0;32mI (5324) MAIN: Porcentagem: 67.3 %[0m
+[0;32mI (5324) MAIN: -------------------------------[0m
+[0;32mI (5334) MAIN: SENSOR 2[0m
+[0;32mI (5334) MAIN: RAW: 2592[0m
+[0;32mI (5334) MAIN: Tensao: 2270 mV[0m
+[0;32mI (5344) MAIN: Corrente: 15.48 mA[0m
+[0;32mI (5344) MAIN: Porcentagem: 71.7 %[0m
+[0;32mI (5354) MAIN: MQTT enviado. ID: 51633[0m
+[0;32mI (6354) MAIN: -------------------------------[0m
+[0;32mI (6354) MAIN: SENSOR 1[0m
+[0;32mI (6354) MAIN: RAW: 2785[0m
+[0;32mI (6354) MAIN: Tensao: 2429 mV[0m
+[0;32mI (6354) MAIN: Corrente: 16.56 mA[0m
+[0;32mI (6354) MAIN: Porcentagem: 78.5 %[0m
+[0;32mI (6354) MAIN: -------------------------------[0m
+[0;32mI (6364) MAIN: SENSOR 2[0m
+[0;32mI (6364) MAIN: RAW: 2765[0m
+[0;32mI (6364) MAIN: Tensao: 2412 mV[0m
+[0;32mI (6374) MAIN: Corrente: 16.45 mA[0m
+[0;32mI (6374) MAIN: Porcentagem: 77.8 %[0m
+[0;32mI (6384) MAIN: MQTT enviado. ID: 14993[0m
+[0;32mI (7384) MAIN: -------------------------------[0m
+[0;32mI (7384) MAIN: SENSOR 1[0m
+[0;32mI (7384) MAIN: RAW: 1810[0m
+[0;32mI (7384) MAIN: Tensao: 1628 mV[0m
+[0;32mI (7384) MAIN: Corrente: 11.10 mA[0m
+[0;32mI (7384) MAIN: Porcentagem: 44.4 %[0m
+[0;32mI (7384) MAIN: -------------------------------[0m
+[0;32mI (7394) MAIN: SENSOR 2[0m
+[0;32mI (7394) MAIN: RAW: 1938[0m
+[0;32mI (7394) MAIN: Tensao: 1733 mV[0m
+[0;32mI (7404) MAIN: Corrente: 11.82 mA[0m
+[0;32mI (7404) MAIN: Porcentagem: 48.8 %[0m
+[0;32mI (7414) MAIN: MQTT enviado. ID: 56336[0m
+[0;32mI (8414) MAIN: -------------------------------[0m
+[0;32mI (8414) MAIN: SENSOR 1[0m
+[0;32mI (8414) MAIN: RAW: 1177[0m
+[0;32mI (8414) MAIN: Tensao: 1108 mV[0m
+[0;32mI (8414) MAIN: Corrente: 7.55 mA[0m
+[0;32mI (8414) MAIN: Porcentagem: 22.2 %[0m
+[0;32mI (8414) MAIN: -------------------------------[0m
+[0;32mI (8424) MAIN: SENSOR 2[0m
+[0;32mI (8424) MAIN: RAW: 1259[0m
+[0;32mI (8424) MAIN: Tensao: 1176 mV[0m
+[0;32mI (8434) MAIN: Corrente: 8.02 mA[0m
+[0;32mI (8434) MAIN: Porcentagem: 25.1 %[0m
+[0;32mI (8444) MAIN: MQTT enviado. ID: 28373[0m
+[0;32mI (9444) MAIN: -------------------------------[0m
+[0;32mI (9444) MAIN: SENSOR 1[0m
+[0;32mI (9444) MAIN: RAW: 2198[0m
+[0;32mI (9444) MAIN: Tensao: 1947 mV[0m
+[0;32mI (9444) MAIN: Corrente: 13.28 mA[0m
+[0;32mI (9444) MAIN: Porcentagem: 58.0 %[0m
+[0;32mI (9444) MAIN: -------------------------------[0m
+[0;32mI (9454) MAIN: SENSOR 2[0m
+[0;32mI (9454) MAIN: RAW: 1256[0m
+[0;32mI (9454) MAIN: Tensao: 1173 mV[0m
+[0;32mI (9464) MAIN: Corrente: 8.00 mA[0m
+[0;32mI (9464) MAIN: Porcentagem: 25.0 %[0m
+[0;32mI (9474) MAIN: MQTT enviado. ID: 18602[0m
+[0;32mI (10474) MAIN: -------------------------------[0m
+[0;32mI (10474) MAIN: SENSOR 1[0m
+[0;32mI (10474) MAIN: RAW: 1535[0m
+[0;32mI (10474) MAIN: Tensao: 1402 mV[0m
+[0;32mI (10474) MAIN: Corrente: 9.56 mA[0m
+[0;32mI (10474) MAIN: Porcentagem: 34.7 %[0m
+[0;32mI (10474) MAIN: -------------------------------[0m
+[0;32mI (10484) MAIN: SENSOR 2[0m
+[0;32mI (10484) MAIN: RAW: 2250[0m
+[0;32mI (10484) MAIN: Tensao: 1989 mV[0m
+[0;32mI (10494) MAIN: Corrente: 13.56 mA[0m
+[0;32mI (10494) MAIN: Porcentagem: 59.8 %[0m
+[0;32mI (10504) MAIN: MQTT enviado. ID: 46305[0m
+[0;32mI (11504) MAIN: -------------------------------[0m
+[0;32mI (11504) MAIN: SENSOR 1[0m
+[0;32mI (11504) MAIN: RAW: 1048[0m
+[0;32mI (11504) MAIN: Tensao: 1002 mV[0m
+[0;32mI (11504) MAIN: Corrente: 6.83 mA[0m
+[0;32mI (11504) MAIN: Porcentagem: 17.7 %[0m
+[0;32mI (11504) MAIN: -------------------------------[0m
+[0;32mI (11514) MAIN: SENSOR 2[0m
+[0;32mI (11514) MAIN: RAW: 2438[0m
+[0;32mI (11514) MAIN: Tensao: 2144 mV[0m
+[0;32mI (11524) MAIN: Corrente: 14.62 mA[0m
+[0;32mI (11524) MAIN: Porcentagem: 66.4 %[0m
+[0;32mI (11534) MAIN: MQTT enviado. ID: 5369[0m
+[0;32mI (12534) MAIN: -------------------------------[0m
+[0;32mI (12534) MAIN: SENSOR 1[0m
+[0;32mI (12534) MAIN: RAW: 681[0m
+[0;32mI (12534) MAIN: Tensao: 701 mV[0m
+[0;32mI (12534) MAIN: Corrente: 4.78 mA[0m
+[0;32mI (12534) MAIN: Porcentagem: 4.9 %[0m
+[0;32mI (12544) MAIN: -------------------------------[0m
+[0;32mI (12544) MAIN: SENSOR 2[0m
+[0;32mI (12544) MAIN: RAW: 1584[0m
+[0;32mI (12544) MAIN: Tensao: 1442 mV[0m
+[0;32mI (12554) MAIN: Corrente: 9.83 mA[0m
+[0;32mI (12554) MAIN: Porcentagem: 36.4 %[0m
+[0;32mI (12564) MAIN: MQTT enviado. ID: 62326[0m
+[0;32mI (13564) MAIN: -------------------------------[0m
+[0;32mI (13564) MAIN: SENSOR 1[0m
+[0;32mI (13564) MAIN: RAW: 443[0m
+[0;32mI (13564) MAIN: Tensao: 506 mV[0m
+[0;32mI (13564) MAIN: Corrente: 3.45 mA[0m
+[0;32mI (13564) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (13574) MAIN: -------------------------------[0m
+[0;32mI (13574) MAIN: SENSOR 2[0m
+[0;32mI (13574) MAIN: RAW: 1152[0m
+[0;32mI (13574) MAIN: Tensao: 1088 mV[0m
+[0;32mI (13584) MAIN: Corrente: 7.42 mA[0m
+[0;32mI (13584) MAIN: Porcentagem: 21.4 %[0m
+[0;32mI (13594) MAIN: MQTT enviado. ID: 58166[0m
+[0;32mI (14594) MAIN: -------------------------------[0m
+[0;32mI (14594) MAIN: SENSOR 1[0m
+[0;32mI (14594) MAIN: RAW: 1721[0m
+[0;32mI (14594) MAIN: Tensao: 1555 mV[0m
+[0;32mI (14594) MAIN: Corrente: 10.60 mA[0m
+[0;32mI (14594) MAIN: Porcentagem: 41.3 %[0m
+[0;32mI (14604) MAIN: -------------------------------[0m
+[0;32mI (14604) MAIN: SENSOR 2[0m
+[0;32mI (14604) MAIN: RAW: 1484[0m
+[0;32mI (14604) MAIN: Tensao: 1360 mV[0m
+[0;32mI (14614) MAIN: Corrente: 9.27 mA[0m
+[0;32mI (14614) MAIN: Porcentagem: 33.0 %[0m
+[0;32mI (14624) MAIN: MQTT enviado. ID: 460[0m
+[0;32mI (15624) MAIN: -------------------------------[0m
+[0;32mI (15624) MAIN: SENSOR 1[0m
+[0;32mI (15624) MAIN: RAW: 1192[0m
+[0;32mI (15624) MAIN: Tensao: 1121 mV[0m
+[0;32mI (15624) MAIN: Corrente: 7.64 mA[0m
+[0;32mI (15624) MAIN: Porcentagem: 22.8 %[0m
+[0;32mI (15624) MAIN: -------------------------------[0m
+[0;32mI (15634) MAIN: SENSOR 2[0m
+[0;32mI (15634) MAIN: RAW: 2398[0m
+[0;32mI (15634) MAIN: Tensao: 2111 mV[0m
+[0;32mI (15644) MAIN: Corrente: 14.39 mA[0m
+[0;32mI (15644) MAIN: Porcentagem: 65.0 %[0m
+[0;32mI (15654) MAIN: MQTT enviado. ID: 43021[0m
+[0;32mI (16654) MAIN: -------------------------------[0m
+[0;32mI (16654) MAIN: SENSOR 1[0m
+[0;32mI (16654) MAIN: RAW: 775[0m
+[0;32mI (16654) MAIN: Tensao: 778 mV[0m
+[0;32mI (16654) MAIN: Corrente: 5.30 mA[0m
+[0;32mI (16654) MAIN: Porcentagem: 8.2 %[0m
+[0;32mI (16654) MAIN: -------------------------------[0m
+[0;32mI (16664) MAIN: SENSOR 2[0m
+[0;32mI (16664) MAIN: RAW: 2408[0m
+[0;32mI (16664) MAIN: Tensao: 2119 mV[0m
+[0;32mI (16674) MAIN: Corrente: 14.45 mA[0m
+[0;32mI (16674) MAIN: Porcentagem: 65.3 %[0m
+[0;32mI (16684) MAIN: MQTT enviado. ID: 37833[0m
+[0;32mI (17684) MAIN: -------------------------------[0m
+[0;32mI (17684) MAIN: SENSOR 1[0m
+[0;32mI (17684) MAIN: RAW: 504[0m
+[0;32mI (17684) MAIN: Tensao: 556 mV[0m
+[0;32mI (17684) MAIN: Corrente: 3.79 mA[0m
+[0;32mI (17684) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (17684) MAIN: -------------------------------[0m
+[0;32mI (17694) MAIN: SENSOR 2[0m
+[0;32mI (17694) MAIN: RAW: 1565[0m
+[0;32mI (17694) MAIN: Tensao: 1427 mV[0m
+[0;32mI (17704) MAIN: Corrente: 9.73 mA[0m
+[0;32mI (17704) MAIN: Porcentagem: 35.8 %[0m
+[0;32mI (17714) MAIN: MQTT enviado. ID: 29479[0m
+[0;32mI (18714) MAIN: -------------------------------[0m
+[0;32mI (18714) MAIN: SENSOR 1[0m
+[0;32mI (18714) MAIN: RAW: 327[0m
+[0;32mI (18714) MAIN: Tensao: 410 mV[0m
+[0;32mI (18714) MAIN: Corrente: 2.80 mA[0m
+[0;32mI (18714) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (18714) MAIN: -------------------------------[0m
+[0;32mI (18724) MAIN: SENSOR 2[0m
+[0;32mI (18724) MAIN: RAW: 1172[0m
+[0;32mI (18724) MAIN: Tensao: 1104 mV[0m
+[0;32mI (18734) MAIN: Corrente: 7.53 mA[0m
+[0;32mI (18734) MAIN: Porcentagem: 22.0 %[0m
+[0;32mI (18744) MAIN: MQTT enviado. ID: 11788[0m
+[0;32mI (19744) MAIN: -------------------------------[0m
+[0;32mI (19744) MAIN: SENSOR 1[0m
+[0;32mI (19744) MAIN: RAW: 402[0m
+[0;32mI (19744) MAIN: Tensao: 472 mV[0m
+[0;32mI (19744) MAIN: Corrente: 3.22 mA[0m
+[0;32mI (19744) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (19744) MAIN: -------------------------------[0m
+[0;32mI (19754) MAIN: SENSOR 2[0m
+[0;32mI (19754) MAIN: RAW: 2195[0m
+[0;32mI (19754) MAIN: Tensao: 1944 mV[0m
+[0;32mI (19764) MAIN: Corrente: 13.25 mA[0m
+[0;32mI (19764) MAIN: Porcentagem: 57.8 %[0m
+[0;32mI (19774) MAIN: MQTT enviado. ID: 6448[0m
+[0;32mI (20774) MAIN: -------------------------------[0m
+[0;32mI (20774) MAIN: SENSOR 1[0m
+[0;32mI (20774) MAIN: RAW: 372[0m
+[0;32mI (20774) MAIN: Tensao: 447 mV[0m
+[0;32mI (20774) MAIN: Corrente: 3.05 mA[0m
+[0;32mI (20774) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (20774) MAIN: -------------------------------[0m
+[0;32mI (20784) MAIN: SENSOR 2[0m
+[0;32mI (20784) MAIN: RAW: 2723[0m
+[0;32mI (20784) MAIN: Tensao: 2378 mV[0m
+[0;32mI (20794) MAIN: Corrente: 16.21 mA[0m
+[0;32mI (20794) MAIN: Porcentagem: 76.3 %[0m
+[0;32mI (20804) MAIN: MQTT enviado. ID: 4878[0m
+[0;32mI (21804) MAIN: -------------------------------[0m
+[0;32mI (21804) MAIN: SENSOR 1[0m
+[0;32mI (21804) MAIN: RAW: 242[0m
+[0;32mI (21804) MAIN: Tensao: 341 mV[0m
+[0;32mI (21804) MAIN: Corrente: 2.33 mA[0m
+[0;32mI (21804) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (21804) MAIN: -------------------------------[0m
+[0;32mI (21814) MAIN: SENSOR 2[0m
+[0;32mI (21814) MAIN: RAW: 1770[0m
+[0;32mI (21814) MAIN: Tensao: 1595 mV[0m
+[0;32mI (21824) MAIN: Corrente: 10.88 mA[0m
+[0;32mI (21824) MAIN: Porcentagem: 43.0 %[0m
+[0;32mI (21834) MAIN: MQTT enviado. ID: 43807[0m
+[0;32mI (22834) MAIN: -------------------------------[0m
+[0;32mI (22834) MAIN: SENSOR 1[0m
+[0;32mI (22834) MAIN: RAW: 157[0m
+[0;32mI (22834) MAIN: Tensao: 271 mV[0m
+[0;32mI (22834) MAIN: Corrente: 1.85 mA[0m
+[0;32mI (22834) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (22834) MAIN: -------------------------------[0m
+[0;32mI (22844) MAIN: SENSOR 2[0m
+[0;32mI (22844) MAIN: RAW: 1151[0m
+[0;32mI (22844) MAIN: Tensao: 1087 mV[0m
+[0;32mI (22854) MAIN: Corrente: 7.41 mA[0m
+[0;32mI (22854) MAIN: Porcentagem: 21.3 %[0m
+[0;32mI (22864) MAIN: MQTT enviado. ID: 51401[0m
+[0;32mI (23864) MAIN: -------------------------------[0m
+[0;32mI (23864) MAIN: SENSOR 1[0m
+[0;32mI (23864) MAIN: RAW: 1535[0m
+[0;32mI (23864) MAIN: Tensao: 1402 mV[0m
+[0;32mI (23864) MAIN: Corrente: 9.56 mA[0m
+[0;32mI (23864) MAIN: Porcentagem: 34.7 %[0m
+[0;32mI (23864) MAIN: -------------------------------[0m
+[0;32mI (23874) MAIN: SENSOR 2[0m
+[0;32mI (23874) MAIN: RAW: 1268[0m
+[0;32mI (23874) MAIN: Tensao: 1183 mV[0m
+[0;32mI (23884) MAIN: Corrente: 8.07 mA[0m
+[0;32mI (23884) MAIN: Porcentagem: 25.4 %[0m
+[0;32mI (23894) MAIN: MQTT enviado. ID: 11773[0m
+[0;32mI (24894) MAIN: -------------------------------[0m
+[0;32mI (24894) MAIN: SENSOR 1[0m
+[0;32mI (24894) MAIN: RAW: 1111[0m
+[0;32mI (24894) MAIN: Tensao: 1054 mV[0m
+[0;32mI (24894) MAIN: Corrente: 7.19 mA[0m
+[0;32mI (24894) MAIN: Porcentagem: 19.9 %[0m
+[0;32mI (24894) MAIN: -------------------------------[0m
+[0;32mI (24904) MAIN: SENSOR 2[0m
+[0;32mI (24904) MAIN: RAW: 2258[0m
+[0;32mI (24904) MAIN: Tensao: 1996 mV[0m
+[0;32mI (24914) MAIN: Corrente: 13.61 mA[0m
+[0;32mI (24914) MAIN: Porcentagem: 60.1 %[0m
+[0;32mI (24924) MAIN: MQTT enviado. ID: 52232[0m
+[0;32mI (25924) MAIN: -------------------------------[0m
+[0;32mI (25924) MAIN: SENSOR 1[0m
+[0;32mI (25924) MAIN: RAW: 776[0m
+[0;32mI (25924) MAIN: Tensao: 779 mV[0m
+[0;32mI (25924) MAIN: Corrente: 5.31 mA[0m
+[0;32mI (25924) MAIN: Porcentagem: 8.2 %[0m
+[0;32mI (25924) MAIN: -------------------------------[0m
+[0;32mI (25934) MAIN: SENSOR 2[0m
+[0;32mI (25934) MAIN: RAW: 2536[0m
+[0;32mI (25934) MAIN: Tensao: 2224 mV[0m
+[0;32mI (25944) MAIN: Corrente: 15.16 mA[0m
+[0;32mI (25944) MAIN: Porcentagem: 69.8 %[0m
+[0;32mI (25954) MAIN: MQTT enviado. ID: 53919[0m
+[0;32mI (26954) MAIN: -------------------------------[0m
+[0;32mI (26954) MAIN: SENSOR 1[0m
+[0;32mI (26954) MAIN: RAW: 504[0m
+[0;32mI (26954) MAIN: Tensao: 556 mV[0m
+[0;32mI (26954) MAIN: Corrente: 3.79 mA[0m
+[0;32mI (26954) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (26954) MAIN: -------------------------------[0m
+[0;32mI (26964) MAIN: SENSOR 2[0m
+[0;32mI (26964) MAIN: RAW: 1649[0m
+[0;32mI (26964) MAIN: Tensao: 1496 mV[0m
+[0;32mI (26974) MAIN: Corrente: 10.20 mA[0m
+[0;32mI (26974) MAIN: Porcentagem: 38.8 %[0m
+[0;32mI (26984) MAIN: MQTT enviado. ID: 29786[0m
+[0;32mI (27984) MAIN: -------------------------------[0m
+[0;32mI (27984) MAIN: SENSOR 1[0m
+[0;32mI (27984) MAIN: RAW: 328[0m
+[0;32mI (27984) MAIN: Tensao: 411 mV[0m
+[0;32mI (27984) MAIN: Corrente: 2.80 mA[0m
+[0;32mI (27984) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (27984) MAIN: -------------------------------[0m
+[0;32mI (27994) MAIN: SENSOR 2[0m
+[0;32mI (27994) MAIN: RAW: 1278[0m
+[0;32mI (27994) MAIN: Tensao: 1191 mV[0m
+[0;32mI (28004) MAIN: Corrente: 8.12 mA[0m
+[0;32mI (28004) MAIN: Porcentagem: 25.8 %[0m
+[0;32mI (28014) MAIN: MQTT enviado. ID: 41328[0m
+[0;32mI (29014) MAIN: -------------------------------[0m
+[0;32mI (29014) MAIN: SENSOR 1[0m
+[0;32mI (29014) MAIN: RAW: 1646[0m
+[0;32mI (29014) MAIN: Tensao: 1493 mV[0m
+[0;32mI (29014) MAIN: Corrente: 10.18 mA[0m
+[0;32mI (29014) MAIN: Porcentagem: 38.6 %[0m
+[0;32mI (29014) MAIN: -------------------------------[0m
+[0;32mI (29024) MAIN: SENSOR 2[0m
+[0;32mI (29024) MAIN: RAW: 2186[0m
+[0;32mI (29024) MAIN: Tensao: 1937 mV[0m
+[0;32mI (29034) MAIN: Corrente: 13.21 mA[0m
+[0;32mI (29034) MAIN: Porcentagem: 57.5 %[0m
+[0;32mI (29044) MAIN: MQTT enviado. ID: 54606[0m
+[0;32mI (30044) MAIN: -------------------------------[0m
+[0;32mI (30044) MAIN: SENSOR 1[0m
+[0;32mI (30044) MAIN: RAW: 1184[0m
+[0;32mI (30044) MAIN: Tensao: 1114 mV[0m
+[0;32mI (30044) MAIN: Corrente: 7.60 mA[0m
+[0;32mI (30044) MAIN: Porcentagem: 22.5 %[0m
+[0;32mI (30054) MAIN: -------------------------------[0m
+[0;32mI (30054) MAIN: SENSOR 2[0m
+[0;32mI (30054) MAIN: RAW: 2854[0m
+[0;32mI (30054) MAIN: Tensao: 2485 mV[0m
+[0;32mI (30064) MAIN: Corrente: 16.94 mA[0m
+[0;32mI (30064) MAIN: Porcentagem: 80.9 %[0m
+[0;32mI (30074) MAIN: MQTT enviado. ID: 23721[0m
+[0;32mI (31074) MAIN: -------------------------------[0m
+[0;32mI (31074) MAIN: SENSOR 1[0m
+[0;32mI (31074) MAIN: RAW: 776[0m
+[0;32mI (31074) MAIN: Tensao: 779 mV[0m
+[0;32mI (31074) MAIN: Corrente: 5.31 mA[0m
+[0;32mI (31074) MAIN: Porcentagem: 8.2 %[0m
+[0;32mI (31084) MAIN: -------------------------------[0m
+[0;32mI (31084) MAIN: SENSOR 2[0m
+[0;32mI (31084) MAIN: RAW: 3048[0m
+[0;32mI (31084) MAIN: Tensao: 2616 mV[0m
+[0;32mI (31094) MAIN: Corrente: 17.84 mA[0m
+[0;32mI (31094) MAIN: Porcentagem: 86.5 %[0m
+[0;32mI (31104) MAIN: MQTT enviado. ID: 30285[0m
+[0;32mI (32104) MAIN: -------------------------------[0m
+[0;32mI (32104) MAIN: SENSOR 1[0m
+[0;32mI (32104) MAIN: RAW: 505[0m
+[0;32mI (32104) MAIN: Tensao: 557 mV[0m
+[0;32mI (32104) MAIN: Corrente: 3.80 mA[0m
+[0;32mI (32104) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (32104) MAIN: -------------------------------[0m
+[0;32mI (32114) MAIN: SENSOR 2[0m
+[0;32mI (32114) MAIN: RAW: 1981[0m
+[0;32mI (32114) MAIN: Tensao: 1768 mV[0m
+[0;32mI (32124) MAIN: Corrente: 12.05 mA[0m
+[0;32mI (32124) MAIN: Porcentagem: 50.3 %[0m
+[0;32mI (32134) MAIN: MQTT enviado. ID: 59407[0m
+[0;32mI (33134) MAIN: -------------------------------[0m
+[0;32mI (33134) MAIN: SENSOR 1[0m
+[0;32mI (33134) MAIN: RAW: 328[0m
+[0;32mI (33134) MAIN: Tensao: 411 mV[0m
+[0;32mI (33134) MAIN: Corrente: 2.80 mA[0m
+[0;32mI (33134) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (33134) MAIN: -------------------------------[0m
+[0;32mI (33144) MAIN: SENSOR 2[0m
+[0;32mI (33144) MAIN: RAW: 1426[0m
+[0;32mI (33144) MAIN: Tensao: 1313 mV[0m
+[0;32mI (33154) MAIN: Corrente: 8.95 mA[0m
+[0;32mI (33154) MAIN: Porcentagem: 31.0 %[0m
+[0;32mI (33164) MAIN: MQTT enviado. ID: 28653[0m
+[0;32mI (34164) MAIN: -------------------------------[0m
+[0;32mI (34164) MAIN: SENSOR 1[0m
+[0;32mI (34164) MAIN: RAW: 1646[0m
+[0;32mI (34164) MAIN: Tensao: 1493 mV[0m
+[0;32mI (34164) MAIN: Corrente: 10.18 mA[0m
+[0;32mI (34164) MAIN: Porcentagem: 38.6 %[0m
+[0;32mI (34164) MAIN: -------------------------------[0m
+[0;32mI (34174) MAIN: SENSOR 2[0m
+[0;32mI (34174) MAIN: RAW: 2360[0m
+[0;32mI (34174) MAIN: Tensao: 2080 mV[0m
+[0;32mI (34184) MAIN: Corrente: 14.18 mA[0m
+[0;32mI (34184) MAIN: Porcentagem: 63.6 %[0m
+[0;32mI (34194) MAIN: MQTT enviado. ID: 23209[0m
+[0;32mI (35194) MAIN: -------------------------------[0m
+[0;32mI (35194) MAIN: SENSOR 1[0m
+[0;32mI (35194) MAIN: RAW: 1543[0m
+[0;32mI (35194) MAIN: Tensao: 1409 mV[0m
+[0;32mI (35194) MAIN: Corrente: 9.61 mA[0m
+[0;32mI (35194) MAIN: Porcentagem: 35.0 %[0m
+[0;32mI (35194) MAIN: -------------------------------[0m
+[0;32mI (35204) MAIN: SENSOR 2[0m
+[0;32mI (35204) MAIN: RAW: 2749[0m
+[0;32mI (35204) MAIN: Tensao: 2399 mV[0m
+[0;32mI (35214) MAIN: Corrente: 16.36 mA[0m
+[0;32mI (35214) MAIN: Porcentagem: 77.2 %[0m
+[0;32mI (35224) MAIN: MQTT enviado. ID: 21946[0m
+[0;32mI (36224) MAIN: -------------------------------[0m
+[0;32mI (36224) MAIN: SENSOR 1[0m
+[0;32mI (36224) MAIN: RAW: 1003[0m
+[0;32mI (36224) MAIN: Tensao: 965 mV[0m
+[0;32mI (36224) MAIN: Corrente: 6.58 mA[0m
+[0;32mI (36224) MAIN: Porcentagem: 16.1 %[0m
+[0;32mI (36224) MAIN: -------------------------------[0m
+[0;32mI (36234) MAIN: SENSOR 2[0m
+[0;32mI (36234) MAIN: RAW: 1787[0m
+[0;32mI (36234) MAIN: Tensao: 1609 mV[0m
+[0;32mI (36244) MAIN: Corrente: 10.97 mA[0m
+[0;32mI (36244) MAIN: Porcentagem: 43.6 %[0m
+[0;32mI (36254) MAIN: MQTT enviado. ID: 18631[0m
+[0;32mI (37254) MAIN: -------------------------------[0m
+[0;32mI (37254) MAIN: SENSOR 1[0m
+[0;32mI (37254) MAIN: RAW: 652[0m
+[0;32mI (37254) MAIN: Tensao: 677 mV[0m
+[0;32mI (37254) MAIN: Corrente: 4.62 mA[0m
+[0;32mI (37254) MAIN: Porcentagem: 3.8 %[0m
+[0;32mI (37254) MAIN: -------------------------------[0m
+[0;32mI (37264) MAIN: SENSOR 2[0m
+[0;32mI (37264) MAIN: RAW: 1275[0m
+[0;32mI (37264) MAIN: Tensao: 1189 mV[0m
+[0;32mI (37274) MAIN: Corrente: 8.11 mA[0m
+[0;32mI (37274) MAIN: Porcentagem: 25.7 %[0m
+[0;32mI (37284) MAIN: MQTT enviado. ID: 41133[0m
+[0;32mI (38284) MAIN: -------------------------------[0m
+[0;32mI (38284) MAIN: SENSOR 1[0m
+[0;32mI (38284) MAIN: RAW: 1857[0m
+[0;32mI (38284) MAIN: Tensao: 1667 mV[0m
+[0;32mI (38284) MAIN: Corrente: 11.37 mA[0m
+[0;32mI (38284) MAIN: Porcentagem: 46.0 %[0m
+[0;32mI (38284) MAIN: -------------------------------[0m
+[0;32mI (38294) MAIN: SENSOR 2[0m
+[0;32mI (38294) MAIN: RAW: 1440[0m
+[0;32mI (38294) MAIN: Tensao: 1324 mV[0m
+[0;32mI (38304) MAIN: Corrente: 9.03 mA[0m
+[0;32mI (38304) MAIN: Porcentagem: 31.4 %[0m
+[0;32mI (38314) MAIN: MQTT enviado. ID: 33221[0m
+[0;32mI (39314) MAIN: -------------------------------[0m
+[0;32mI (39314) MAIN: SENSOR 1[0m
+[0;32mI (39314) MAIN: RAW: 1312[0m
+[0;32mI (39314) MAIN: Tensao: 1219 mV[0m
+[0;32mI (39314) MAIN: Corrente: 8.31 mA[0m
+[0;32mI (39314) MAIN: Porcentagem: 26.9 %[0m
+[0;32mI (39314) MAIN: -------------------------------[0m
+[0;32mI (39324) MAIN: SENSOR 2[0m
+[0;32mI (39324) MAIN: RAW: 2369[0m
+[0;32mI (39324) MAIN: Tensao: 2087 mV[0m
+[0;32mI (39334) MAIN: Corrente: 14.23 mA[0m
+[0;32mI (39334) MAIN: Porcentagem: 63.9 %[0m
+[0;32mI (39344) MAIN: MQTT enviado. ID: 26955[0m
+[0;32mI (40344) MAIN: -------------------------------[0m
+[0;32mI (40344) MAIN: SENSOR 1[0m
+[0;32mI (40344) MAIN: RAW: 2286[0m
+[0;32mI (40344) MAIN: Tensao: 2019 mV[0m
+[0;32mI (40344) MAIN: Corrente: 13.77 mA[0m
+[0;32mI (40344) MAIN: Porcentagem: 61.0 %[0m
+[0;32mI (40344) MAIN: -------------------------------[0m
+[0;32mI (40354) MAIN: SENSOR 2[0m
+[0;32mI (40354) MAIN: RAW: 2507[0m
+[0;32mI (40354) MAIN: Tensao: 2200 mV[0m
+[0;32mI (40364) MAIN: Corrente: 15.00 mA[0m
+[0;32mI (40364) MAIN: Porcentagem: 68.8 %[0m
+[0;32mI (40374) MAIN: MQTT enviado. ID: 56800[0m
+[0;32mI (41374) MAIN: -------------------------------[0m
+[0;32mI (41374) MAIN: SENSOR 1[0m
+[0;32mI (41374) MAIN: RAW: 1486[0m
+[0;32mI (41374) MAIN: Tensao: 1362 mV[0m
+[0;32mI (41374) MAIN: Corrente: 9.29 mA[0m
+[0;32mI (41374) MAIN: Porcentagem: 33.0 %[0m
+[0;32mI (41374) MAIN: -------------------------------[0m
+[0;32mI (41384) MAIN: SENSOR 2[0m
+[0;32mI (41384) MAIN: RAW: 1629[0m
+[0;32mI (41384) MAIN: Tensao: 1479 mV[0m
+[0;32mI (41394) MAIN: Corrente: 10.08 mA[0m
+[0;32mI (41394) MAIN: Porcentagem: 38.0 %[0m
+[0;32mI (41404) MAIN: MQTT enviado. ID: 14090[0m
+[0;32mI (42404) MAIN: -------------------------------[0m
+[0;32mI (42404) MAIN: SENSOR 1[0m
+[0;32mI (42404) MAIN: RAW: 1102[0m
+[0;32mI (42404) MAIN: Tensao: 1047 mV[0m
+[0;32mI (42404) MAIN: Corrente: 7.14 mA[0m
+[0;32mI (42404) MAIN: Porcentagem: 19.6 %[0m
+[0;32mI (42404) MAIN: -------------------------------[0m
+[0;32mI (42414) MAIN: SENSOR 2[0m
+[0;32mI (42414) MAIN: RAW: 1227[0m
+[0;32mI (42414) MAIN: Tensao: 1149 mV[0m
+[0;32mI (42424) MAIN: Corrente: 7.83 mA[0m
+[0;32mI (42424) MAIN: Porcentagem: 24.0 %[0m
+[0;32mI (42434) MAIN: MQTT enviado. ID: 36533[0m
+[0;32mI (43434) MAIN: -------------------------------[0m
+[0;32mI (43434) MAIN: SENSOR 1[0m
+[0;32mI (43434) MAIN: RAW: 2149[0m
+[0;32mI (43434) MAIN: Tensao: 1906 mV[0m
+[0;32mI (43434) MAIN: Corrente: 13.00 mA[0m
+[0;32mI (43434) MAIN: Porcentagem: 56.2 %[0m
+[0;32mI (43434) MAIN: -------------------------------[0m
+[0;32mI (43444) MAIN: SENSOR 2[0m
+[0;32mI (43444) MAIN: RAW: 2231[0m
+[0;32mI (43444) MAIN: Tensao: 1974 mV[0m
+[0;32mI (43454) MAIN: Corrente: 13.46 mA[0m
+[0;32mI (43454) MAIN: Porcentagem: 59.1 %[0m
+[0;32mI (43464) MAIN: MQTT enviado. ID: 1384[0m
+[0;32mI (44464) MAIN: -------------------------------[0m
+[0;32mI (44464) MAIN: SENSOR 1[0m
+[0;32mI (44464) MAIN: RAW: 2830[0m
+[0;32mI (44464) MAIN: Tensao: 2465 mV[0m
+[0;32mI (44464) MAIN: Corrente: 16.81 mA[0m
+[0;32mI (44464) MAIN: Porcentagem: 80.0 %[0m
+[0;32mI (44464) MAIN: -------------------------------[0m
+[0;32mI (44474) MAIN: SENSOR 2[0m
+[0;32mI (44474) MAIN: RAW: 2584[0m
+[0;32mI (44474) MAIN: Tensao: 2264 mV[0m
+[0;32mI (44484) MAIN: Corrente: 15.44 mA[0m
+[0;32mI (44484) MAIN: Porcentagem: 71.5 %[0m
+[0;32mI (44494) MAIN: MQTT enviado. ID: 4028[0m
+[0;32mI (45494) MAIN: -------------------------------[0m
+[0;32mI (45494) MAIN: SENSOR 1[0m
+[0;32mI (45494) MAIN: RAW: 3172[0m
+[0;32mI (45494) MAIN: Tensao: 2695 mV[0m
+[0;32mI (45494) MAIN: Corrente: 18.38 mA[0m
+[0;32mI (45494) MAIN: Porcentagem: 89.8 %[0m
+[0;32mI (45494) MAIN: -------------------------------[0m
+[0;32mI (45504) MAIN: SENSOR 2[0m
+[0;32mI (45504) MAIN: RAW: 1679[0m
+[0;32mI (45504) MAIN: Tensao: 1520 mV[0m
+[0;32mI (45514) MAIN: Corrente: 10.36 mA[0m
+[0;32mI (45514) MAIN: Porcentagem: 39.8 %[0m
+[0;32mI (45524) MAIN: MQTT enviado. ID: 60402[0m
+[0;32mI (46524) MAIN: -------------------------------[0m
+[0;32mI (46524) MAIN: SENSOR 1[0m
+[0;32mI (46524) MAIN: RAW: 3067[0m
+[0;32mI (46524) MAIN: Tensao: 2629 mV[0m
+[0;32mI (46524) MAIN: Corrente: 17.92 mA[0m
+[0;32mI (46524) MAIN: Porcentagem: 87.0 %[0m
+[0;32mI (46524) MAIN: -------------------------------[0m
+[0;32mI (46534) MAIN: SENSOR 2[0m
+[0;32mI (46534) MAIN: RAW: 1302[0m
+[0;32mI (46534) MAIN: Tensao: 1211 mV[0m
+[0;32mI (46544) MAIN: Corrente: 8.26 mA[0m
+[0;32mI (46544) MAIN: Porcentagem: 26.6 %[0m
+[0;32mI (46554) MAIN: MQTT enviado. ID: 1015[0m
+[0;32mI (47554) MAIN: -------------------------------[0m
+[0;32mI (47554) MAIN: SENSOR 1[0m
+[0;32mI (47554) MAIN: RAW: 3427[0m
+[0;32mI (47554) MAIN: Tensao: 2843 mV[0m
+[0;32mI (47554) MAIN: Corrente: 19.38 mA[0m
+[0;32mI (47554) MAIN: Porcentagem: 96.2 %[0m
+[0;32mI (47564) MAIN: -------------------------------[0m
+[0;32mI (47564) MAIN: SENSOR 2[0m
+[0;32mI (47564) MAIN: RAW: 1114[0m
+[0;32mI (47564) MAIN: Tensao: 1057 mV[0m
+[0;32mI (47574) MAIN: Corrente: 7.21 mA[0m
+[0;32mI (47574) MAIN: Porcentagem: 20.0 %[0m
+[0;32mI (47584) MAIN: MQTT enviado. ID: 19306[0m
+[0;32mI (48584) MAIN: -------------------------------[0m
+[0;32mI (48584) MAIN: SENSOR 1[0m
+[0;32mI (48584) MAIN: RAW: 2273[0m
+[0;32mI (48584) MAIN: Tensao: 2008 mV[0m
+[0;32mI (48584) MAIN: Corrente: 13.69 mA[0m
+[0;32mI (48584) MAIN: Porcentagem: 60.6 %[0m
+[0;32mI (48594) MAIN: -------------------------------[0m
+[0;32mI (48594) MAIN: SENSOR 2[0m
+[0;32mI (48594) MAIN: RAW: 2157[0m
+[0;32mI (48594) MAIN: Tensao: 1913 mV[0m
+[0;32mI (48604) MAIN: Corrente: 13.04 mA[0m
+[0;32mI (48604) MAIN: Porcentagem: 56.5 %[0m
+[0;32mI (48614) MAIN: MQTT enviado. ID: 26971[0m
+[0;32mI (49614) MAIN: -------------------------------[0m
+[0;32mI (49614) MAIN: SENSOR 1[0m
+[0;32mI (49614) MAIN: RAW: 2748[0m
+[0;32mI (49614) MAIN: Tensao: 2398 mV[0m
+[0;32mI (49614) MAIN: Corrente: 16.35 mA[0m
+[0;32mI (49614) MAIN: Porcentagem: 77.2 %[0m
+[0;32mI (49614) MAIN: -------------------------------[0m
+[0;32mI (49624) MAIN: SENSOR 2[0m
+[0;32mI (49624) MAIN: RAW: 2144[0m
+[0;32mI (49624) MAIN: Tensao: 1902 mV[0m
+[0;32mI (49634) MAIN: Corrente: 12.97 mA[0m
+[0;32mI (49634) MAIN: Porcentagem: 56.1 %[0m
+[0;32mI (49644) MAIN: MQTT enviado. ID: 60064[0m
+[0;32mI (50644) MAIN: -------------------------------[0m
+[0;32mI (50644) MAIN: SENSOR 1[0m
+[0;32mI (50644) MAIN: RAW: 1786[0m
+[0;32mI (50644) MAIN: Tensao: 1608 mV[0m
+[0;32mI (50644) MAIN: Corrente: 10.96 mA[0m
+[0;32mI (50644) MAIN: Porcentagem: 43.5 %[0m
+[0;32mI (50644) MAIN: -------------------------------[0m
+[0;32mI (50654) MAIN: SENSOR 2[0m
+[0;32mI (50654) MAIN: RAW: 1393[0m
+[0;32mI (50654) MAIN: Tensao: 1286 mV[0m
+[0;32mI (50664) MAIN: Corrente: 8.77 mA[0m
+[0;32mI (50664) MAIN: Porcentagem: 29.8 %[0m
+[0;32mI (50674) MAIN: MQTT enviado. ID: 13912[0m
+[0;32mI (51674) MAIN: -------------------------------[0m
+[0;32mI (51674) MAIN: SENSOR 1[0m
+[0;32mI (51674) MAIN: RAW: 2555[0m
+[0;32mI (51674) MAIN: Tensao: 2240 mV[0m
+[0;32mI (51674) MAIN: Corrente: 15.27 mA[0m
+[0;32mI (51674) MAIN: Porcentagem: 70.5 %[0m
+[0;32mI (51674) MAIN: -------------------------------[0m
+[0;32mI (51684) MAIN: SENSOR 2[0m
+[0;32mI (51684) MAIN: RAW: 1130[0m
+[0;32mI (51684) MAIN: Tensao: 1070 mV[0m
+[0;32mI (51694) MAIN: Corrente: 7.30 mA[0m
+[0;32mI (51694) MAIN: Porcentagem: 20.6 %[0m
+[0;32mI (51704) MAIN: MQTT enviado. ID: 15538[0m
+[0;32mI (52704) MAIN: -------------------------------[0m
+[0;32mI (52704) MAIN: SENSOR 1[0m
+[0;32mI (52704) MAIN: RAW: 1774[0m
+[0;32mI (52704) MAIN: Tensao: 1598 mV[0m
+[0;32mI (52704) MAIN: Corrente: 10.90 mA[0m
+[0;32mI (52704) MAIN: Porcentagem: 43.1 %[0m
+[0;32mI (52704) MAIN: -------------------------------[0m
+[0;32mI (52714) MAIN: SENSOR 2[0m
+[0;32mI (52714) MAIN: RAW: 2168[0m
+[0;32mI (52714) MAIN: Tensao: 1922 mV[0m
+[0;32mI (52724) MAIN: Corrente: 13.10 mA[0m
+[0;32mI (52724) MAIN: Porcentagem: 56.9 %[0m
+[0;32mI (52734) MAIN: MQTT enviado. ID: 42575[0m
+[0;32mI (53734) MAIN: -------------------------------[0m
+[0;32mI (53734) MAIN: SENSOR 1[0m
+[0;32mI (53734) MAIN: RAW: 2586[0m
+[0;32mI (53734) MAIN: Tensao: 2265 mV[0m
+[0;32mI (53734) MAIN: Corrente: 15.44 mA[0m
+[0;32mI (53734) MAIN: Porcentagem: 71.5 %[0m
+[0;32mI (53734) MAIN: -------------------------------[0m
+[0;32mI (53744) MAIN: SENSOR 2[0m
+[0;32mI (53744) MAIN: RAW: 2414[0m
+[0;32mI (53744) MAIN: Tensao: 2124 mV[0m
+[0;32mI (53754) MAIN: Corrente: 14.48 mA[0m
+[0;32mI (53754) MAIN: Porcentagem: 65.5 %[0m
+[0;32mI (53764) MAIN: MQTT enviado. ID: 32053[0m
+[0;32mI (54764) MAIN: -------------------------------[0m
+[0;32mI (54764) MAIN: SENSOR 1[0m
+[0;32mI (54764) MAIN: RAW: 1715[0m
+[0;32mI (54764) MAIN: Tensao: 1550 mV[0m
+[0;32mI (54764) MAIN: Corrente: 10.57 mA[0m
+[0;32mI (54764) MAIN: Porcentagem: 41.1 %[0m
+[0;32mI (54764) MAIN: -------------------------------[0m
+[0;32mI (54774) MAIN: SENSOR 2[0m
+[0;32mI (54774) MAIN: RAW: 1569[0m
+[0;32mI (54774) MAIN: Tensao: 1430 mV[0m
+[0;32mI (54784) MAIN: Corrente: 9.75 mA[0m
+[0;32mI (54784) MAIN: Porcentagem: 35.9 %[0m
+[0;32mI (54794) MAIN: MQTT enviado. ID: 12749[0m
+[0;32mI (55794) MAIN: -------------------------------[0m
+[0;32mI (55794) MAIN: SENSOR 1[0m
+[0;32mI (55794) MAIN: RAW: 1135[0m
+[0;32mI (55794) MAIN: Tensao: 1074 mV[0m
+[0;32mI (55794) MAIN: Corrente: 7.32 mA[0m
+[0;32mI (55794) MAIN: Porcentagem: 20.8 %[0m
+[0;32mI (55794) MAIN: -------------------------------[0m
+[0;32mI (55804) MAIN: SENSOR 2[0m
+[0;32mI (55804) MAIN: RAW: 1020[0m
+[0;32mI (55804) MAIN: Tensao: 979 mV[0m
+[0;32mI (55814) MAIN: Corrente: 6.67 mA[0m
+[0;32mI (55814) MAIN: Porcentagem: 16.7 %[0m
+[0;32mI (55824) MAIN: MQTT enviado. ID: 26935[0m
+[0;32mI (56824) MAIN: -------------------------------[0m
+[0;32mI (56824) MAIN: SENSOR 1[0m
+[0;32mI (56824) MAIN: RAW: 738[0m
+[0;32mI (56824) MAIN: Tensao: 748 mV[0m
+[0;32mI (56824) MAIN: Corrente: 5.10 mA[0m
+[0;32mI (56824) MAIN: Porcentagem: 6.9 %[0m
+[0;32mI (56824) MAIN: -------------------------------[0m
+[0;32mI (56834) MAIN: SENSOR 2[0m
+[0;32mI (56834) MAIN: RAW: 663[0m
+[0;32mI (56834) MAIN: Tensao: 686 mV[0m
+[0;32mI (56844) MAIN: Corrente: 4.68 mA[0m
+[0;32mI (56844) MAIN: Porcentagem: 4.2 %[0m
+[0;32mI (56854) MAIN: MQTT enviado. ID: 5379[0m
+[0;32mI (57854) MAIN: -------------------------------[0m
+[0;32mI (57854) MAIN: SENSOR 1[0m
+[0;32mI (57854) MAIN: RAW: 479[0m
+[0;32mI (57854) MAIN: Tensao: 535 mV[0m
+[0;32mI (57854) MAIN: Corrente: 3.65 mA[0m
+[0;32mI (57854) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (57854) MAIN: -------------------------------[0m
+[0;32mI (57864) MAIN: SENSOR 2[0m
+[0;32mI (57864) MAIN: RAW: 431[0m
+[0;32mI (57864) MAIN: Tensao: 496 mV[0m
+[0;32mI (57874) MAIN: Corrente: 3.38 mA[0m
+[0;32mI (57874) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (57884) MAIN: MQTT enviado. ID: 27379[0m
+[0;32mI (58884) MAIN: -------------------------------[0m
+[0;32mI (58884) MAIN: SENSOR 1[0m
+[0;32mI (58884) MAIN: RAW: 312[0m
+[0;32mI (58884) MAIN: Tensao: 398 mV[0m
+[0;32mI (58884) MAIN: Corrente: 2.71 mA[0m
+[0;32mI (58884) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (58884) MAIN: -------------------------------[0m
+[0;32mI (58894) MAIN: SENSOR 2[0m
+[0;32mI (58894) MAIN: RAW: 280[0m
+[0;32mI (58894) MAIN: Tensao: 372 mV[0m
+[0;32mI (58904) MAIN: Corrente: 2.54 mA[0m
+[0;32mI (58904) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (58914) MAIN: MQTT enviado. ID: 50417[0m
+[0;32mI (59914) MAIN: -------------------------------[0m
+[0;32mI (59914) MAIN: SENSOR 1[0m
+[0;32mI (59914) MAIN: RAW: 203[0m
+[0;32mI (59914) MAIN: Tensao: 309 mV[0m
+[0;32mI (59914) MAIN: Corrente: 2.11 mA[0m
+[0;32mI (59914) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (59914) MAIN: -------------------------------[0m
+[0;32mI (59924) MAIN: SENSOR 2[0m
+[0;32mI (59924) MAIN: RAW: 182[0m
+[0;32mI (59924) MAIN: Tensao: 291 mV[0m
+[0;32mI (59934) MAIN: Corrente: 1.98 mA[0m
+[0;32mI (59934) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (59944) MAIN: MQTT enviado. ID: 61517[0m
+[0;32mI (60944) MAIN: -------------------------------[0m
+[0;32mI (60944) MAIN: SENSOR 1[0m
+[0;32mI (60944) MAIN: RAW: 210[0m
+[0;32mI (60944) MAIN: Tensao: 314 mV[0m
+[0;32mI (60944) MAIN: Corrente: 2.14 mA[0m
+[0;32mI (60944) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (60944) MAIN: -------------------------------[0m
+[0;32mI (60954) MAIN: SENSOR 2[0m
+[0;32mI (60954) MAIN: RAW: 331[0m
+[0;32mI (60954) MAIN: Tensao: 414 mV[0m
+[0;32mI (60964) MAIN: Corrente: 2.82 mA[0m
+[0;32mI (60964) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (60974) MAIN: MQTT enviado. ID: 22678[0m
+[0;32mI (61974) MAIN: -------------------------------[0m
+[0;32mI (61974) MAIN: SENSOR 1[0m
+[0;32mI (61974) MAIN: RAW: 150[0m
+[0;32mI (61974) MAIN: Tensao: 265 mV[0m
+[0;32mI (61974) MAIN: Corrente: 1.81 mA[0m
+[0;32mI (61974) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (61974) MAIN: -------------------------------[0m
+[0;32mI (61984) MAIN: SENSOR 2[0m
+[0;32mI (61984) MAIN: RAW: 312[0m
+[0;32mI (61984) MAIN: Tensao: 398 mV[0m
+[0;32mI (61994) MAIN: Corrente: 2.71 mA[0m
+[0;32mI (61994) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (62004) MAIN: MQTT enviado. ID: 26246[0m
+[0;32mI (63004) MAIN: -------------------------------[0m
+[0;32mI (63004) MAIN: SENSOR 1[0m
+[0;32mI (63004) MAIN: RAW: 98[0m
+[0;32mI (63004) MAIN: Tensao: 222 mV[0m
+[0;32mI (63004) MAIN: Corrente: 1.51 mA[0m
+[0;32mI (63004) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (63004) MAIN: -------------------------------[0m
+[0;32mI (63014) MAIN: SENSOR 2[0m
+[0;32mI (63014) MAIN: RAW: 212[0m
+[0;32mI (63014) MAIN: Tensao: 316 mV[0m
+[0;32mI (63024) MAIN: Corrente: 2.15 mA[0m
+[0;32mI (63024) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (63034) MAIN: MQTT enviado. ID: 1513[0m
+[0;32mI (64034) MAIN: -------------------------------[0m
+[0;32mI (64034) MAIN: SENSOR 1[0m
+[0;32mI (64034) MAIN: RAW: 753[0m
+[0;32mI (64034) MAIN: Tensao: 760 mV[0m
+[0;32mI (64034) MAIN: Corrente: 5.18 mA[0m
+[0;32mI (64034) MAIN: Porcentagem: 7.4 %[0m
+[0;32mI (64034) MAIN: -------------------------------[0m
+[0;32mI (64044) MAIN: SENSOR 2[0m
+[0;32mI (64044) MAIN: RAW: 490[0m
+[0;32mI (64044) MAIN: Tensao: 544 mV[0m
+[0;32mI (64054) MAIN: Corrente: 3.71 mA[0m
+[0;32mI (64054) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (64064) MAIN: MQTT enviado. ID: 54886[0m
+[0;32mI (65064) MAIN: -------------------------------[0m
+[0;32mI (65064) MAIN: SENSOR 1[0m
+[0;32mI (65064) MAIN: RAW: 490[0m
+[0;32mI (65064) MAIN: Tensao: 544 mV[0m
+[0;32mI (65064) MAIN: Corrente: 3.71 mA[0m
+[0;32mI (65064) MAIN: Porcentagem: 0.0 %[0m
+[0;32mI (65074) MAIN: -------------------------------[0m
+[0;32mI (65074) MAIN: SENSOR 2[0m
+[0;32mI (65074) MAIN: RAW: 627[0m
+[0;32mI (65074) MAIN: Tensao: 657 mV[0m
+[0;32mI (65084) MAIN: Corrente: 4.48 mA[0m
+[0;32mI (65084) MAIN: Porcentagem: 3.0 %[0m
+[0;32mI (65094) MAIN: MQTT enviado. ID: 3488[0m
+[0;32mI (66094) MAIN: -------------------------------[0m
+[0;32mI (66094) MAIN: SENSOR 1[0m
+[0;32mI (66094) MAIN: RAW: 553[0m
+[0;32mI (66094) MAIN: Tensao: 596 mV[0m
+[0;32mI (66094) MAIN: Corrente: 4.06 mA[0m
+[0;32mI (66094) MAIN: Porcentagem: 0.4 %[0m
+[0;32mI (66104) MAIN: -------------------------------[0m
+[0;32mI (66104) MAIN: SENSOR 2[0m
+[0;32mI (66104) MAIN: RAW: 1070[0m
+[0;32mI (66104) MAIN: Tensao: 1020 mV[0m
+[0;32mI (66114) MAIN: Corrente: 6.95 mA[0m
+[0;32mI (66114) MAIN: Porcentagem: 18.5 %[0m
+[0;32mI (66124) MAIN: MQTT enviado. ID: 45584[0m
+[0;32mI (67124) MAIN: -------------------------------[0m
+[0;32mI (67124) MAIN: SENSOR 1[0m
+[0;32mI (67124) MAIN: RAW: 1793[0m
+[0;32mI (67124) MAIN: Tensao: 1614 mV[0m
+[0;32mI (67124) MAIN: Corrente: 11.00 mA[0m
+[0;32mI (67124) MAIN: Porcentagem: 43.8 %[0m
+[0;32mI (67124) MAIN: -------------------------------[0m
+[0;32mI (67134) MAIN: SENSOR 2[0m
+[0;32mI (67134) MAIN: RAW: 2129[0m
+[0;32mI (67134) MAIN: Tensao: 1890 mV[0m
+[0;32mI (67144) MAIN: Corrente: 12.89 mA[0m
+[0;32mI (67144) MAIN: Porcentagem: 55.5 %[0m
+[0;32mI (67154) MAIN: MQTT enviado. ID: 32009[0m
+[0;32mI (68154) MAIN: -------------------------------[0m
+[0;32mI (68154) MAIN: SENSOR 1[0m
+[0;32mI (68154) MAIN: RAW: 2598[0m
+[0;32mI (68154) MAIN: Tensao: 2275 mV[0m
+[0;32mI (68154) MAIN: Corrente: 15.51 mA[0m
+[0;32mI (68154) MAIN: Porcentagem: 71.9 %[0m
+[0;32mI (68164) MAIN: -------------------------------[0m
+[0;32mI (68164) MAIN: SENSOR 2[0m
+[0;32mI (68164) MAIN: RAW: 2817[0m
+[0;32mI (68174) MAIN: Tensao: 2455 mV[0m
+[0;32mI (68174) MAIN: Corrente: 16.74 mA[0m
+[0;32mI (68174) MAIN: Porcentagem: 79.6 %[0m
+[0;32mI (68184) MAIN: MQTT enviado. ID: 19347[0m
+[0;32mI (69184) MAIN: -------------------------------[0m
+[0;32mI (69184) MAIN: SENSOR 1[0m
+[0;32mI (69184) MAIN: RAW: 1822[0m
+[0;32mI (69184) MAIN: Tensao: 1638 mV[0m
+[0;32mI (69184) MAIN: Corrente: 11.17 mA[0m
+[0;32mI (69184) MAIN: Porcentagem: 44.8 %[0m
+[0;32mI (69184) MAIN: -------------------------------[0m
+[0;32mI (69194) MAIN: SENSOR 2[0m
+[0;32mI (69194) MAIN: RAW: 3264[0m
+[0;32mI (69194) MAIN: Tensao: 2751 mV[0m
+[0;32mI (69204) MAIN: Corrente: 18.76 mA[0m
+[0;32mI (69204) MAIN: Porcentagem: 92.2 %[0m
+[0;32mI (69214) MAIN: MQTT enviado. ID: 9502[0m
+[0;32mI (70214) MAIN: -------------------------------[0m
+[0;32mI (70214) MAIN: SENSOR 1[0m
+[0;32mI (70214) MAIN: RAW: 1184[0m
+[0;32mI (70214) MAIN: Tensao: 1114 mV[0m
+[0;32mI (70214) MAIN: Corrente: 7.60 mA[0m
+[0;32mI (70214) MAIN: Porcentagem: 22.5 %[0m
+[0;32mI (70214) MAIN: -------------------------------[0m
+[0;32mI (70224) MAIN: SENSOR 2[0m
+[0;32mI (70224) MAIN: RAW: 2554[0m
+[0;32mI (70224) MAIN: Tensao: 2239 mV[0m
+[0;32mI (70234) MAIN: Corrente: 15.27 mA[0m
+[0;32mI (70234) MAIN: Porcentagem: 70.4 %[0m
+[0;32mI (70244) MAIN: MQTT enviado. ID: 38313[0m
+[0;32mI (71244) MAIN: -------------------------------[0m
+[0;32mI (71244) MAIN: SENSOR 1[0m
+[0;32mI (71244) MAIN: RAW: 1080[0m
+[0;32mI (71244) MAIN: Tensao: 1029 mV[0m
+[0;32mI (71244) MAIN: Corrente: 7.02 mA[0m
+[0;32mI (71244) MAIN: Porcentagem: 18.8 %[0m
+[0;32mI (71244) MAIN: -------------------------------[0m
+[0;32mI (71254) MAIN: SENSOR 2[0m
+[0;32mI (71254) MAIN: RAW: 2330[0m
+[0;32mI (71254) MAIN: Tensao: 2055 mV[0m
+[0;32mI (71264) MAIN: Corrente: 14.01 mA[0m
+[0;32mI (71264) MAIN: Porcentagem: 62.6 %[0m
+[0;32mI (71274) MAIN: MQTT enviado. ID: 17502[0m
+[0;32mI (72274) MAIN: -------------------------------[0m
+[0;32mI (72274) MAIN: SENSOR 1[0m
+[0;32mI (72274) MAIN: RAW: 2135[0m
+[0;32mI (72274) MAIN: Tensao: 1895 mV[0m
+[0;32mI (72274) MAIN: Corrente: 12.92 mA[0m
+[0;32mI (72274) MAIN: Porcentagem: 55.8 %[0m
+[0;32mI (72274) MAIN: -------------------------------[0m
+[0;32mI (72284) MAIN: SENSOR 2[0m
+[0;32mI (72284) MAIN: RAW: 2948[0m
+[0;32mI (72284) MAIN: Tensao: 2547 mV[0m
+[0;32mI (72294) MAIN: Corrente: 17.37 mA[0m
+[0;32mI (72294) MAIN: Porcentagem: 83.5 %[0m
+[0;32mI (72304) MAIN: MQTT enviado. ID: 45840[0m
+[0;32mI (73304) MAIN: -------------------------------[0m
+[0;32mI (73304) MAIN: SENSOR 1[0m
+[0;32mI (73304) MAIN: RAW: 2386[0m
+[0;32mI (73304) MAIN: Tensao: 2101 mV[0m
+[0;32mI (73304) MAIN: Corrente: 14.33 mA[0m
+[0;32mI (73304) MAIN: Porcentagem: 64.5 %[0m
+[0;32mI (73304) MAIN: -------------------------------[0m
+[0;32mI (73314) MAIN: SENSOR 2[0m
+[0;32mI (73314) MAIN: RAW: 3222[0m
+[0;32mI (73314) MAIN: Tensao: 2726 mV[0m
+[0;32mI (73324) MAIN: Corrente: 18.59 mA[0m
+[0;32mI (73324) MAIN: Porcentagem: 91.2 %[0m
+[0;32mI (73334) MAIN: MQTT enviado. ID: 38029[0m
+[0;32mI (74334) MAIN: -------------------------------[0m
+[0;32mI (74334) MAIN: SENSOR 1[0m
+[0;32mI (74334) MAIN: RAW: 1551[0m
+[0;32mI (74334) MAIN: Tensao: 1415 mV[0m
+[0;32mI (74334) MAIN: Corrente: 9.65 mA[0m
+[0;32mI (74334) MAIN: Porcentagem: 35.3 %[0m
+[0;32mI (74334) MAIN: -------------------------------[0m
+[0;32mI (74344) MAIN: SENSOR 2[0m
+[0;32mI (74344) MAIN: RAW: 2395[0m
+[0;32mI (74344) MAIN: Tensao: 2108 mV[0m
+[0;32mI (74354) MAIN: Corrente: 14.37 mA[0m
+[0;32mI (74354) MAIN: Porcentagem: 64.8 %[0m
+[0;32mI (74364) MAIN: MQTT enviado. ID: 13653[0m
+[0;32mI (75364) MAIN: -------------------------------[0m
+[0;32mI (75364) MAIN: SENSOR 1[0m
+[0;32mI (75364) MAIN: RAW: 1297[0m
+[0;32mI (75364) MAIN: Tensao: 1207 mV[0m
+[0;32mI (75364) MAIN: Corrente: 8.23 mA[0m
+[0;32mI (75364) MAIN: Porcentagem: 26.4 %[0m
+[0;32mI (75364) MAIN: -------------------------------[0m
+[0;32mI (75374) MAIN: SENSOR 2[0m
+[0;32mI (75374) MAIN: RAW: 2160[0m
+[0;32mI (75374) MAIN: Tensao: 1915 mV[0m
+[0;32mI (75384) MAIN: Corrente: 13.06 mA[0m
+[0;32mI (75384) MAIN: Porcentagem: 56.6 %[0m
+[0;32mI (75394) MAIN: MQTT enviado. ID: 54288[0m
+[0;32mI (76394) MAIN: -------------------------------[0m
+[0;32mI (76394) MAIN: SENSOR 1[0m
+[0;32mI (76394) MAIN: RAW: 2276[0m
+[0;32mI (76394) MAIN: Tensao: 2011 mV[0m
+[0;32mI (76394) MAIN: Corrente: 13.71 mA[0m
+[0;32mI (76394) MAIN: Porcentagem: 60.7 %[0m
+[0;32mI (76394) MAIN: -------------------------------[0m
+[0;32mI (76404) MAIN: SENSOR 2[0m
+[0;32mI (76404) MAIN: RAW: 2837[0m
+[0;32mI (76404) MAIN: Tensao: 2471 mV[0m
+[0;32mI (76414) MAIN: Corrente: 16.85 mA[0m
+[0;32mI (76414) MAIN: Porcentagem: 80.3 %[0m
+[0;32mI (76424) MAIN: MQTT enviado. ID: 11729[0m
+[0;32mI (77424) MAIN: -------------------------------[0m
+[0;32mI (77424) MAIN: SENSOR 1[0m
+[0;32mI (77424) MAIN: RAW: 2588[0m
+[0;32mI (77424) MAIN: Tensao: 2267 mV[0m
+[0;32mI (77424) MAIN: Corrente: 15.46 mA[0m
+[0;32mI (77424) MAIN: Porcentagem: 71.6 %[0m
+[0;32mI (77424) MAIN: -------------------------------[0m
+[0;32mI (77434) MAIN: SENSOR 2[0m
+[0;32mI (77434) MAIN: RAW: 2590[0m
+[0;32mI (77434) MAIN: Tensao: 2268 mV[0m
+[0;32mI (77444) MAIN: Corrente: 15.46 mA[0m
+[0;32mI (77444) MAIN: Porcentagem: 71.6 %[0m
+[0;32mI (77454) MAIN: MQTT enviado. ID: 51662[0m
+[0;32mI (78454) MAIN: -------------------------------[0m
+[0;32mI (78454) MAIN: SENSOR 1[0m
+[0;32mI (78454) MAIN: RAW: 2117[0m
+[0;32mI (78454) MAIN: Tensao: 1880 mV[0m
+[0;32mI (78454) MAIN: Corrente: 12.82 mA[0m
+[0;32mI (78454) MAIN: Porcentagem: 55.1 %[0m
+[0;32mI (78454) MAIN: -------------------------------[0m
+[0;32mI (78464) MAIN: SENSOR 2[0m
+[0;32mI (78464) MAIN: RAW: 3117[0m
+[0;32mI (78464) MAIN: Tensao: 2660 mV[0m
+[0;32mI (78474) MAIN: Corrente: 18.14 mA[0m
+[0;32mI (78474) MAIN: Porcentagem: 88.4 %[0m
+[0;32mI (78484) MAIN: MQTT enviado. ID: 36325[0m
+[0;32mI (79484) MAIN: -------------------------------[0m
+[0;32mI (79484) MAIN: SENSOR 1[0m
+[0;32mI (79484) MAIN: RAW: 1376[0m
+[0;32mI (79484) MAIN: Tensao: 1272 mV[0m
+[0;32mI (79484) MAIN: Corrente: 8.67 mA[0m
+[0;32mI (79484) MAIN: Porcentagem: 29.2 %[0m
+[0;32mI (79484) MAIN: -------------------------------[0m
+[0;32mI (79494) MAIN: SENSOR 2[0m
+[0;32mI (79494) MAIN: RAW: 2432[0m
+[0;32mI (79494) MAIN: Tensao: 2139 mV[0m
+[0;32mI (79504) MAIN: Corrente: 14.58 mA[0m
+[0;32mI (79504) MAIN: Porcentagem: 66.2 %[0m
+[0;32mI (79514) MAIN: MQTT enviado. ID: 39394[0m
+[0;32mI (80514) MAIN: -------------------------------[0m
+[0;32mI (80514) MAIN: SENSOR 1[0m
+[0;32mI (80514) MAIN: RAW: 1137[0m
+[0;32mI (80514) MAIN: Tensao: 1075 mV[0m
+[0;32mI (80514) MAIN: Corrente: 7.33 mA[0m
+[0;32mI (80514) MAIN: Porcentagem: 20.8 %[0m
+[0;32mI (80514) MAIN: -------------------------------[0m
+[0;32mI (80524) MAIN: SENSOR 2[0m
+[0;32mI (80524) MAIN: RAW: 2286[0m
+[0;32mI (80524) MAIN: Tensao: 2019 mV[0m
+[0;32mI (80534) MAIN: Corrente: 13.77 mA[0m
+[0;32mI (80534) MAIN: Porcentagem: 61.0 %[0m
+[0;32mI (80544) MAIN: MQTT enviado. ID: 15196[0m
+[0;32mI (81544) MAIN: -------------------------------[0m
+[0;32mI (81544) MAIN: SENSOR 1[0m
+[0;32mI (81544) MAIN: RAW: 2172[0m
+[0;32mI (81544) MAIN: Tensao: 1925 mV[0m
+[0;32mI (81544) MAIN: Corrente: 13.12 mA[0m
+[0;32mI (81544) MAIN: Porcentagem: 57.0 %[0m
+[0;32mI (81544) MAIN: -------------------------------[0m
+[0;32mI (81554) MAIN: SENSOR 2[0m
+[0;32mI (81554) MAIN: RAW: 2919[0m
+[0;32mI (81554) MAIN: Tensao: 2531 mV[0m
+[0;32mI (81564) MAIN: Corrente: 17.26 mA[0m
+[0;32mI (81564) MAIN: Porcentagem: 82.9 %[0m
+[0;32mI (81574) MAIN: MQTT enviado. ID: 24934[0m
+[0;32mI (82574) MAIN: -------------------------------[0m
+[0;32mI (82574) MAIN: SENSOR 1[0m
+[0;32mI (82574) MAIN: RAW: 2454[0m
+[0;32mI (82574) MAIN: Tensao: 2157 mV[0m
+[0;32mI (82574) MAIN: Corrente: 14.71 mA[0m
+[0;32mI (82574) MAIN: Porcentagem: 66.9 %[0m
+[0;32mI (82584) MAIN: -------------------------------[0m
+[0;32mI (82584) MAIN: SENSOR 2[0m
+[0;32mI (82584) MAIN: RAW: 2637[0m
+[0;32mI (82594) MAIN: Tensao: 2307 mV[0m
+[0;32mI (82594) MAIN: Corrente: 15.73 mA[0m
+[0;32mI (82594) MAIN: Porcentagem: 73.3 %[0m
+[0;32mI (82604) MAIN: MQTT enviado. ID: 59996[0m
+[0;32mI (83604) MAIN: -------------------------------[0m
+[0;32mI (83604) MAIN: SENSOR 1[0m
+[0;32mI (83604) MAIN: RAW: 1595[0m
+[0;32mI (83604) MAIN: Tensao: 1452 mV[0m
+[0;32mI (83604) MAIN: Corrente: 9.90 mA[0m
+[0;32mI (83604) MAIN: Porcentagem: 36.9 %[0m
+[0;32mI (83614) MAIN: -------------------------------[0m
+[0;32mI (83614) MAIN: SENSOR 2[0m
+[0;32mI (83614) MAIN: RAW: 3147[0m
+[0;32mI (83624) MAIN: Tensao: 2679 mV[0m
+[0;32mI (83624) MAIN: Corrente: 18.27 mA[0m
+[0;32mI (83624) MAIN: Porcentagem: 89.2 %[0m
+[0;32mI (83634) MAIN: MQTT enviado. ID: 45513[0m
+[0;32mI (84634) MAIN: -------------------------------[0m
+[0;32mI (84634) MAIN: SENSOR 1[0m
+[0;32mI (84634) MAIN: RAW: 1435[0m
+[0;32mI (84634) MAIN: Tensao: 1320 mV[0m
+[0;32mI (84634) MAIN: Corrente: 9.00 mA[0m
+[0;32mI (84634) MAIN: Porcentagem: 31.3 %[0m
+[0;32mI (84634) MAIN: -------------------------------[0m
+[0;32mI (84644) MAIN: SENSOR 2[0m
+[0;32mI (84644) MAIN: RAW: 2785[0m
+[0;32mI (84644) MAIN: Tensao: 2429 mV[0m
+[0;32mI (84654) MAIN: Corrente: 16.56 mA[0m
+[0;32mI (84654) MAIN: Porcentagem: 78.5 %[0m
+[0;32mI (84664) MAIN: MQTT enviado. ID: 15502[0m
+[0;32mI (85664) MAIN: -------------------------------[0m
+[0;32mI (85664) MAIN: SENSOR 1[0m
+[0;32mI (85664) MAIN: RAW: 2052[0m
+[0;32mI (85664) MAIN: Tensao: 1827 mV[0m
+[0;32mI (85664) MAIN: Corrente: 12.46 mA[0m
+[0;32mI (85664) MAIN: Porcentagem: 52.9 %[0m
+[0;32mI (85674) MAIN: -------------------------------[0m
+[0;32mI (85674) MAIN: SENSOR 2[0m
+[0;32mI (85674) MAIN: RAW: 3188[0m
+[0;32mI (85674) MAIN: Tensao: 2705 mV[0m
+[0;32mI (85684) MAIN: Corrente: 18.44 mA[0m
+[0;32mI (85684) MAIN: Porcentagem: 90.3 %[0m
+[0;32mI (85694) MAIN: MQTT enviado. ID: 20842[0m
+[0;32mI (86694) MAIN: -------------------------------[0m
+[0;32mI (86694) MAIN: SENSOR 1[0m
+[0;32mI (86694) MAIN: RAW: 2515[0m
+[0;32mI (86694) MAIN: Tensao: 2207 mV[0m
+[0;32mI (86694) MAIN: Corrente: 15.05 mA[0m
+[0;32mI (86694) MAIN: Porcentagem: 69.0 %[0m
+[0;32mI (86694) MAIN: -------------------------------[0m
+[0;32mI (86704) MAIN: SENSOR 2[0m
+[0;32mI (86704) MAIN: RAW: 3505[0m
+[0;32mI (86704) MAIN: Tensao: 2884 mV[0m
+[0;32mI (86714) MAIN: Corrente: 19.66 mA[0m
+[0;32mI (86714) MAIN: Porcentagem: 97.9 %[0m
+[0;32mI (86724) MAIN: MQTT enviado. ID: 28946[0m
+[0;32mI (87724) MAIN: -------------------------------[0m
+[0;32mI (87724) MAIN: SENSOR 1[0m
+[0;32mI (87724) MAIN: RAW: 2666[0m
+[0;32mI (87724) MAIN: Tensao: 2331 mV[0m
+[0;32mI (87724) MAIN: Corrente: 15.89 mA[0m
+[0;32mI (87724) MAIN: Porcentagem: 74.3 %[0m
+[0;32mI (87724) MAIN: -------------------------------[0m
+[0;32mI (87734) MAIN: SENSOR 2[0m
+[0;32mI (87734) MAIN: RAW: 3712[0m
+[0;32mI (87734) MAIN: Tensao: 2984 mV[0m
+[0;32mI (87744) MAIN: Corrente: 20.35 mA[0m
+[0;32mI (87744) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (87754) MAIN: MQTT enviado. ID: 51790[0m
+[0;32mI (88754) MAIN: -------------------------------[0m
+[0;32mI (88754) MAIN: SENSOR 1[0m
+[0;32mI (88754) MAIN: RAW: 1733[0m
+[0;32mI (88754) MAIN: Tensao: 1565 mV[0m
+[0;32mI (88754) MAIN: Corrente: 10.67 mA[0m
+[0;32mI (88754) MAIN: Porcentagem: 41.7 %[0m
+[0;32mI (88754) MAIN: -------------------------------[0m
+[0;32mI (88764) MAIN: SENSOR 2[0m
+[0;32mI (88764) MAIN: RAW: 3667[0m
+[0;32mI (88764) MAIN: Tensao: 2962 mV[0m
+[0;32mI (88774) MAIN: Corrente: 20.20 mA[0m
+[0;32mI (88774) MAIN: Porcentagem: 100.0 %[0m
+[0;32mI (88784) MAIN: MQTT enviado. ID: 13029[0m
+[0;32mI (89784) MAIN: -------------------------------[0m
+[0;32mI (89784) MAIN: SENSOR 1[0m
+[0;32mI (89784) MAIN: RAW: 1389[0m
+[0;32mI (89784) MAIN: Tensao: 1282 mV[0m
+[0;32mI (89784) MAIN: Corrente: 8.74 mA[0m
+[0;32mI (89784) MAIN: Porcentagem: 29.6 %[0m
+[0;32mI (89784) MAIN: -------------------------------[0m
+[0;32mI (89794) MAIN: SENSOR 2[0m
+[0;32mI (89794) MAIN: RAW: 3068[0m
+[0;32mI (89794) MAIN: Tensao: 2629 mV[0m
+[0;32mI (89804) MAIN: Corrente: 17.92 mA[0m
+[0;32mI (89804) MAIN: Porcentagem: 87.0 %[0m
+[0;32mI (89814) MAIN: MQTT enviado. ID: 4448[0m
+[0;32mI (90814) MAIN: -------------------------------[0m
+[0;32mI (90814) MAIN: SENSOR 1[0m
+[0;32mI (90814) MAIN: RAW: 2336[0m
+[0;32mI (90814) MAIN: Tensao: 2060 mV[0m
+[0;32mI (90814) MAIN: Corrente: 14.05 mA[0m
+[0;32mI (90814) MAIN: Porcentagem: 62.8 %[0m
+[0;32mI (90814) MAIN: -------------------------------[0m
+[0;32mI (90824) MAIN: SENSOR 2[0m
+[0;32mI (90824) MAIN: RAW: 3427[0m
+[0;32mI (90824) MAIN: Tensao: 2843 mV[0m
+[0;32mI (90834) MAIN: Corrente: 19.38 mA[0m
+[0;32mI (90834) MAIN: Porcentagem: 96.2 %[0m
+[0;32mI (90844) MAIN: MQTT enviado. ID: 21474[0m
+[0;32mI (108324) MAIN: -------------------------------[0m
+[0;32mI (108324) MAIN: SENSOR 1[0m
+[0;32mI (108324) MAIN: RAW: 2357[0m
+[0;32mI (108324) MAIN: Tensao: 2077 mV[0m
+[0;32mI (108324) MAIN: Corrente: 14.16 mA[0m
+[0;32mI (108324) MAIN: Porcentagem: 63.5 %[0m
+[0;32mI (108324) MAIN: -------------------------------[0m
+[0;32mI (108334) MAIN: SENSOR 2[0m
+[0;32mI (108334) MAIN: RAW: 2807[0m
+[0;32mI (108334) MAIN: Tensao: 2447 mV[0m
+[0;32mI (108344) MAIN: Corrente: 16.68 mA[0m
+[0;32mI (108344) MAIN: Porcentagem: 79.3 %[0m
+[0;32mI (108354) MAIN: MQTT enviado. ID: 55304[0m
+[0;32mI (109354) MAIN: -------------------------------[0m
+[0;32mI (109354) MAIN: SENSOR 1[0m
+[0;32mI (109354) MAIN: RAW: 1998[0m
+[0;32mI (109354) MAIN: Tensao: 1782 mV[0m
+[0;32mI (109354) MAIN: Corrente: 12.15 mA[0m
+[0;32mI (109354) MAIN: Porcentagem: 50.9 %[0m
+[0;32mI (109364) MAIN: -------------------------------[0m
+[0;32mI (109364) MAIN: SENSOR 2[0m
+[0;32mI (109364) MAIN: RAW: 3258[0m
+[0;32mI (109364) MAIN: Tensao: 2747 mV[0m
+[0;32mI (109374) MAIN: Corrente: 18.73 mA[0m
+[0;32mI (109374) MAIN: Porcentagem: 92.1 %[0m
+[0;32mI (109384) MAIN: MQTT enviado. ID: 25909[0m
+[0;32mI (110384) MAIN: -------------------------------[0m
+[0;32mI (110384) MAIN: SENSOR 1[0m
+[0;32mI (110384) MAIN: RAW: 1299[0m
+[0;32mI (110384) MAIN: Tensao: 1208 mV[0m
+[0;32mI (110384) MAIN: Corrente: 8.24 mA[0m
+[0;32mI (110384) MAIN: Porcentagem: 26.5 %[0m
+[0;32mI (110384) MAIN: -------------------------------[0m
+[0;32mI (110394) MAIN: SENSOR 2[0m
+[0;32mI (110394) MAIN: RAW: 2518[0m
+[0;32mI (110394) MAIN: Tensao: 2209 mV[0m
+[0;32mI (110404) MAIN: Corrente: 15.06 mA[0m
+[0;32mI (110404) MAIN: Porcentagem: 69.1 %[0m
+[0;32mI (110414) MAIN: MQTT enviado. ID: 10838[0m
+[0;32mI (111414) MAIN: -------------------------------[0m
+[0;32mI (111414) MAIN: SENSOR 1[0m
+[0;32mI (111414) MAIN: RAW: 1092[0m
+[0;32mI (111414) MAIN: Tensao: 1039 mV[0m
+[0;32mI (111414) MAIN: Corrente: 7.08 mA[0m
+[0;32mI (111414) MAIN: Porcentagem: 19.3 %[0m
+[0;32mI (111414) MAIN: -------------------------------[0m
+[0;32mI (111424) MAIN: SENSOR 2[0m
+[0;32mI (111424) MAIN: RAW: 2300[0m
+[0;32mI (111424) MAIN: Tensao: 2030 mV[0m
+[0;32mI (111434) MAIN: Corrente: 13.84 mA[0m
+[0;32mI (111434) MAIN: Porcentagem: 61.5 %[0m
+[0;32mI (111444) MAIN: MQTT enviado. ID: 31417[0m
+[0;32mI (112444) MAIN: -------------------------------[0m
+[0;32mI (112444) MAIN: SENSOR 1[0m
+[0;32mI (112444) MAIN: RAW: 2143[0m
+[0;32mI (112444) MAIN: Tensao: 1901 mV[0m
+[0;32mI (112444) MAIN: Corrente: 12.96 mA[0m
+[0;32mI (112444) MAIN: Porcentagem: 56.0 %[0m
+[0;32mI (112454) MAIN: -------------------------------[0m
+[0;32mI (112454) MAIN: SENSOR 2[0m
+[0;32mI (112454) MAIN: RAW: 2928[0m
+[0;32mI (112454) MAIN: Tensao: 2536 mV[0m
+[0;32mI (112464) MAIN: Corrente: 17.29 mA[0m
+[0;32mI (112464) MAIN: Porcentagem: 83.1 %[0m
+[0;32mI (112474) MAIN: MQTT enviado. ID: 35080[0m
+[0;32mI (113474) MAIN: -------------------------------[0m
+[0;32mI (113474) MAIN: SENSOR 1[0m
+[0;32mI (113474) MAIN: RAW: 2513[0m
+[0;32mI (113474) MAIN: Tensao: 2205 mV[0m
+[0;32mI (113474) MAIN: Corrente: 15.03 mA[0m
+[0;32mI (113474) MAIN: Porcentagem: 69.0 %[0m
+[0;32mI (113474) MAIN: -------------------------------[0m
+[0;32mI (113484) MAIN: SENSOR 2[0m
+[0;32mI (113484) MAIN: RAW: 2644[0m
+[0;32mI (113484) MAIN: Tensao: 2313 mV[0m
+[0;32mI (113494) MAIN: Corrente: 15.77 mA[0m
+[0;32mI (113494) MAIN: Porcentagem: 73.6 %[0m
+[0;32mI (113504) MAIN: MQTT enviado. ID: 41294[0m
+[0;32mI (114504) MAIN: -------------------------------[0m
+[0;32mI (114504) MAIN: SENSOR 1[0m
+[0;32mI (114504) MAIN: RAW: 2528[0m
+[0;32mI (114504) MAIN: Tensao: 2218 mV[0m
+[0;32mI (114504) MAIN: Corrente: 15.12 mA[0m
+[0;32mI (114504) MAIN: Porcentagem: 69.5 %[0m
+[0;32mI (114514) MAIN: -------------------------------[0m
+[0;32mI (114514) MAIN: SENSOR 2[0m
+[0;32mI (114514) MAIN: RAW: 3152[0m
+[0;32mI (114514) MAIN: Tensao: 2683 mV[0m
+[0;32mI (114524) MAIN: Corrente: 18.29 mA[0m
+[0;32mI (114524) MAIN: Porcentagem: 89.3 %[0m
+[0;32mI (114534) MAIN: MQTT enviado. ID: 64815[0m
+[0;32mI (115534) MAIN: -------------------------------[0m
+[0;32mI (115534) MAIN: SENSOR 1[0m
+[0;32mI (115534) MAIN: RAW: 1643[0m
+[0;32mI (115534) MAIN: Tensao: 1491 mV[0m
+[0;32mI (115534) MAIN: Corrente: 10.17 mA[0m
+[0;32mI (115534) MAIN: Porcentagem: 38.5 %[0m
+[0;32mI (115544) MAIN: -------------------------------[0m
+[0;32mI (115544) MAIN: SENSOR 2[0m
+[0;32mI (115544) MAIN: RAW: 2390[0m
+[0;32mI (115544) MAIN: Tensao: 2104 mV[0m
+[0;32mI (115554) MAIN: Corrente: 14.35 mA[0m
+[0;32mI (115554) MAIN: Porcentagem: 64.7 %[0m
+[0;32mI (115564) MAIN: MQTT enviado. ID: 11390[0m
+[0;32mI (116564) MAIN: -------------------------------[0m
+[0;32mI (116564) MAIN: SENSOR 1[0m
+[0;32mI (116564) MAIN: RAW: 1292[0m
+[0;32mI (116564) MAIN: Tensao: 1203 mV[0m
+[0;32mI (116564) MAIN: Corrente: 8.20 mA[0m
+[0;32mI (116564) MAIN: Porcentagem: 26.3 %[0m
+[0;32mI (116564) MAIN: -------------------------------[0m
+[0;32mI (116574) MAIN: SENSOR 2[0m
+[0;32mI (116574) MAIN: RAW: 2196[0m
+[0;32mI (116574) MAIN: Tensao: 1945 mV[0m
+[0;32mI (116584) MAIN: Corrente: 13.26 mA[0m
+[0;32mI (116584) MAIN: Porcentagem: 57.9 %[0m
+[0;32mI (116594) MAIN: MQTT enviado. ID: 58492[0m
+[0;32mI (117594) MAIN: -------------------------------[0m
+[0;32mI (117594) MAIN: SENSOR 1[0m
+[0;32mI (117594) MAIN: RAW: 2273[0m
+[0;32mI (117594) MAIN: Tensao: 2008 mV[0m
+[0;32mI (117594) MAIN: Corrente: 13.69 mA[0m
+[0;32mI (117594) MAIN: Porcentagem: 60.6 %[0m
+[0;32mI (117604) MAIN: -------------------------------[0m
+[0;32mI (117604) MAIN: SENSOR 2[0m
+[0;32mI (117604) MAIN: RAW: 2861[0m
+[0;32mI (117614) MAIN: Tensao: 2491 mV[0m
+[0;32mI (117614) MAIN: Corrente: 16.98 mA[0m
+[0;32mI (117614) MAIN: Porcentagem: 81.2 %[0m
+[0;32mI (117624) MAIN: MQTT enviado. ID: 37745[0m
+[0;32mI (118624) MAIN: -------------------------------[0m
+[0;32mI (118624) MAIN: SENSOR 1[0m
+[0;32mI (118624) MAIN: RAW: 2911[0m
+[0;32mI (118624) MAIN: Tensao: 2527 mV[0m
+[0;32mI (118624) MAIN: Corrente: 17.23 mA[0m
+[0;32mI (118624) MAIN: Porcentagem: 82.7 %[0m
+[0;32mI (118634) MAIN: -------------------------------[0m
+[0;32mI (118634) MAIN: SENSOR 2[0m
+[0;32mI (118634) MAIN: RAW: 2598[0m
+[0;32mI (118644) MAIN: Tensao: 2275 mV[0m
+[0;32mI (118644) MAIN: Corrente: 15.51 mA[0m
+[0;32mI (118644) MAIN: Porcentagem: 71.9 %[0m
+[0;32mI (118654) MAIN: MQTT enviado. ID: 57261[0m
+[0;32mI (119654) MAIN: -------------------------------[0m
+[0;32mI (119654) MAIN: SENSOR 1[0m
+[0;32mI (119654) MAIN: RAW: 2858[0m
+[0;32mI (119654) MAIN: Tensao: 2488 mV[0m
+[0;32mI (119654) MAIN: Corrente: 16.96 mA[0m
+[0;32mI (119654) MAIN: Porcentagem: 81.0 %[0m
+[0;32mI (119664) MAIN: -------------------------------[0m
+[0;32mI (119664) MAIN: SENSOR 2[0m
+[0;32mI (119664) MAIN: RAW: 3122[0m
+[0;32mI (119664) MAIN: Tensao: 2664 mV[0m
+[0;32mI (119674) MAIN: Corrente: 18.16 mA[0m
+[0;32mI (119674) MAIN: Porcentagem: 88.5 %[0m
+[0;32mI (119684) MAIN: MQTT enviado. ID: 38394[0m
+[0;32mI (120684) MAIN: -------------------------------[0m
+[0;32mI (120684) MAIN: SENSOR 1[0m
+[0;32mI (120684) MAIN: RAW: 1858[0m
+[0;32mI (120684) MAIN: Tensao: 1667 mV[0m
+[0;32mI (120684) MAIN: Corrente: 11.37 mA[0m
+[0;32mI (120684) MAIN: Porcentagem: 46.0 %[0m
+[0;32mI (120694) MAIN: -------------------------------[0m
+[0;32mI (120694) MAIN: SENSOR 2[0m
+[0;32mI (120694) MAIN: RAW: 2345[0m
+[0;32mI (120694) MAIN: Tensao: 2067 mV[0m
+[0;32mI (120704) MAIN: Corrente: 14.09 mA[0m
+[0;32mI (120704) MAIN: Porcentagem: 63.1 %[0m
+[0;32mI (120714) MAIN: MQTT enviado. ID: 6100[0m
+[0;32mI (121714) MAIN: -------------------------------[0m
+[0;32mI (121714) MAIN: SENSOR 1[0m
+[0;32mI (121714) MAIN: RAW: 1524[0m
+[0;32mI (121714) MAIN: Tensao: 1393 mV[0m
+[0;32mI (121714) MAIN: Corrente: 9.50 mA[0m
+[0;32mI (121714) MAIN: Porcentagem: 34.4 %[0m
+[0;32mI (121714) MAIN: -------------------------------[0m
+[0;32mI (121724) MAIN: SENSOR 2[0m
+[0;32mI (121724) MAIN: RAW: 2129[0m
+[0;32mI (121724) MAIN: Tensao: 1890 mV[0m
+[0;32mI (121734) MAIN: Corrente: 12.89 mA[0m
+[0;32mI (121734) MAIN: Porcentagem: 55.5 %[0m
+[0;32mI (121744) MAIN: MQTT enviado. ID: 42888[0m
+[0;32mI (122744) MAIN: -------------------------------[0m
+[0;32mI (122744) MAIN: SENSOR 1[0m
+[0;32mI (122744) MAIN: RAW: 1953[0m
+[0;32mI (122744) MAIN: Tensao: 1745 mV[0m
+[0;32mI (122744) MAIN: Corrente: 11.90 mA[0m
+[0;32mI (122744) MAIN: Porcentagem: 49.4 %[0m
+[0;32mI (122744) MAIN: -------------------------------[0m
+[0;32mI (122754) MAIN: SENSOR 2[0m
+[0;32mI (122754) MAIN: RAW: 2747[0m
+[0;32mI (122754) MAIN: Tensao: 2397 mV[0m
+[0;32mI (122764) MAIN: Corrente: 16.34 mA[0m
+[0;32mI (122764) MAIN: Porcentagem: 77.1 %[0m
+[0;32mI (122774) MAIN: MQTT enviado. ID: 9187[0m
+[0;32mI (123774) MAIN: -------------------------------[0m
+[0;32mI (123774) MAIN: SENSOR 1[0m
+[0;32mI (123774) MAIN: RAW: 2703[0m
+[0;32mI (123774) MAIN: Tensao: 2361 mV[0m
+[0;32mI (123774) MAIN: Corrente: 16.10 mA[0m
+[0;32mI (123774) MAIN: Porcentagem: 75.6 %[0m
+[0;32mI (123784) MAIN: -------------------------------[0m
+[0;32mI (123784) MAIN: SENSOR 2[0m
+[0;32mI (123784) MAIN: RAW: 3219[0m
+[0;32mI (123784) MAIN: Tensao: 2724 mV[0m
+[0;32mI (123794) MAIN: Corrente: 18.57 mA[0m
+[0;32mI (123794) MAIN: Porcentagem: 91.1 %[0m
+[0;32mI (123804) MAIN: MQTT enviado. ID: 59740[0m
+[0;32mI (124804) MAIN: -------------------------------[0m
+[0;32mI (124804) MAIN: SENSOR 1[0m
+[0;32mI (124804) MAIN: RAW: 2714[0m
+[0;32mI (124804) MAIN: Tensao: 2370 mV[0m
+[0;32mI (124804) MAIN: Corrente: 16.16 mA[0m
+[0;32mI (124804) MAIN: Porcentagem: 76.0 %[0m
+[0;32mI (124804) MAIN: -------------------------------[0m
+[0;32mI (124814) MAIN: SENSOR 2[0m
+[0;32mI (124814) MAIN: RAW: 3525[0m
+[0;32mI (124814) MAIN: Tensao: 2894 mV[0m
+[0;32mI (124824) MAIN: Corrente: 19.73 mA[0m
+[0;32mI (124824) MAIN: Porcentagem: 98.3 %[0m
+[0;32mI (124834) MAIN: MQTT enviado. ID: 48467[0m
+[0;32mI (125834) MAIN: -------------------------------[0m
+[0;32mI (125834) MAIN: SENSOR 1[0m
+[0;32mI (125834) MAIN: RAW: 1764[0m
+[0;32mI (125834) MAIN: Tensao: 1590 mV[0m
+[0;32mI (125834) MAIN: Corrente: 10.84 mA[0m
+[0;32mI (125834) MAIN: Porcentagem: 42.8 %[0m
+[0;32mI (125834) MAIN: -------------------------------[0m
+[0;32mI (125844) MAIN: SENSOR 2[0m
+[0;32mI (125844) MAIN: RAW: 2508[0m
+[0;32mI (125844) MAIN: Tensao: 2201 mV[0m
+[0;32mI (125854) MAIN: Corrente: 15.01 mA[0m
+[0;32mI (125854) MAIN: Porcentagem: 68.8 %[0m
+[0;32mI (125864) MAIN: MQTT enviado. ID: 61538[0m
+[0;32mI (126864) MAIN: -------------------------------[0m
+[0;32mI (126864) MAIN: SENSOR 1[0m
+[0;32mI (126864) MAIN: RAW: 1424[0m
+[0;32mI (126864) MAIN: Tensao: 1311 mV[0m
+[0;32mI (126864) MAIN: Corrente: 8.94 mA[0m
+[0;32mI (126864) MAIN: Porcentagem: 30.9 %[0m
+[0;32mI (126864) MAIN: -------------------------------[0m
+[0;32mI (126874) MAIN: SENSOR 2[0m
+[0;32mI (126874) MAIN: RAW: 2050[0m
+[0;32mI (126874) MAIN: Tensao: 1825 mV[0m
+[0;32mI (126884) MAIN: Corrente: 12.44 mA[0m
+[0;32mI (126884) MAIN: Porcentagem: 52.8 %[0m
+[0;32mI (126894) MAIN: MQTT enviado. ID: 42040[0m
+[0;32mI (127894) MAIN: -------------------------------[0m
+[0;32mI (127894) MAIN: SENSOR 1[0m
+[0;32mI (127894) MAIN: RAW: 1500[0m
+[0;32mI (127894) MAIN: Tensao: 1374 mV[0m
+[0;32mI (127894) MAIN: Corrente: 9.37 mA[0m
+[0;32mI (127894) MAIN: Porcentagem: 33.6 %[0m
+[0;32mI (127894) MAIN: -------------------------------[0m
+[0;32mI (127904) MAIN: SENSOR 2[0m
+[0;32mI (127904) MAIN: RAW: 2038[0m
+[0;32mI (127904) MAIN: Tensao: 1815 mV[0m
+[0;32mI (127914) MAIN: Corrente: 12.38 mA[0m
+[0;32mI (127914) MAIN: Porcentagem: 52.3 %[0m
+[0;32mI (127924) MAIN: MQTT enviado. ID: 52320[0m
+[0;32mI (128924) MAIN: -------------------------------[0m
+[0;32mI (128924) MAIN: SENSOR 1[0m
+[0;32mI (128924) MAIN: RAW: 2408[0m
+[0;32mI (128924) MAIN: Tensao: 2119 mV[0m
+[0;32mI (128924) MAIN: Corrente: 14.45 mA[0m
+[0;32mI (128924) MAIN: Porcentagem: 65.3 %[0m
+[0;32mI (128934) MAIN: -------------------------------[0m
+[0;32mI (128934) MAIN: SENSOR 2[0m
+[0;32mI (128934) MAIN: RAW: 2758[0m
+[0;32mI (128934) MAIN: Tensao: 2406 mV[0m
+[0;32mI (128944) MAIN: Corrente: 16.40 mA[0m
+[0;32mI (128944) MAIN: Porcentagem: 77.5 %[0m
+[0;32mI (128954) MAIN: MQTT enviado. ID: 8676[0m
+[0;32mI (129954) MAIN: -------------------------------[0m
+[0;32mI (129954) MAIN: SENSOR 1[0m
+[0;32mI (129954) MAIN: RAW: 2788[0m
+[0;32mI (129954) MAIN: Tensao: 2431 mV[0m
+[0;32mI (129954) MAIN: Corrente: 16.58 mA[0m
+[0;32mI (129954) MAIN: Porcentagem: 78.6 %[0m
+[0;32mI (129964) MAIN: -------------------------------[0m
+[0;32mI (129964) MAIN: SENSOR 2[0m
+[0;32mI (129964) MAIN: RAW: 2520[0m
+[0;32mI (129964) MAIN: Tensao: 2211 mV[0m
+[0;32mI (129974) MAIN: Corrente: 15.07 mA[0m
+[0;32mI (129974) MAIN: Porcentagem: 69.2 %[0m
+[0;32mI (129984) MAIN: MQTT enviado. ID: 57030[0m
+[0;32mI (130984) MAIN: -------------------------------[0m
+[0;32mI (130984) MAIN: SENSOR 1[0m
+[0;32mI (130984) MAIN: RAW: 1812[0m
+[0;32mI (130984) MAIN: Tensao: 1630 mV[0m
+[0;32mI (130984) MAIN: Corrente: 11.11 mA[0m
+[0;32mI (130984) MAIN: Porcentagem: 44.5 %[0m
+[0;32mI (130984) MAIN: -------------------------------[0m
+[0;32mI (130994) MAIN: SENSOR 2[0m
+[0;32mI (130994) MAIN: RAW: 1904[0m
+[0;32mI (130994) MAIN: Tensao: 1705 mV[0m
+[0;32mI (131004) MAIN: Corrente: 11.62 mA[0m
+[0;32mI (131004) MAIN: Porcentagem: 47.7 %[0m
+[0;32mI (131014) MAIN: MQTT enviado. ID: 26194[0m
+[0;32mI (132014) MAIN: -------------------------------[0m
+[0;32mI (132014) MAIN: SENSOR 1[0m
+[0;32mI (132014) MAIN: RAW: 1178[0m
+[0;32mI (132014) MAIN: Tensao: 1109 mV[0m
+[0;32mI (132014) MAIN: Corrente: 7.56 mA[0m
+[0;32mI (132014) MAIN: Porcentagem: 22.3 %[0m
+[0;32mI (132014) MAIN: -------------------------------[0m
+[0;32mI (132024) MAIN: SENSOR 2[0m
+[0;32mI (132024) MAIN: RAW: 1618[0m
+[0;32mI (132024) MAIN: Tensao: 1470 mV[0m
+[0;32mI (132034) MAIN: Corrente: 10.02 mA[0m
+[0;32mI (132034) MAIN: Porcentagem: 37.6 %[0m
+[0;32mI (132044) MAIN: MQTT enviado. ID: 3861[0m
+[0;32mI (133044) MAIN: -------------------------------[0m
+[0;32mI (133044) MAIN: SENSOR 1[0m
+[0;32mI (133044) MAIN: RAW: 1001[0m
+[0;32mI (133044) MAIN: Tensao: 964 mV[0m
+[0;32mI (133044) MAIN: Corrente: 6.57 mA[0m
+[0;32mI (133044) MAIN: Porcentagem: 16.1 %[0m
+[0;32mI (133044) MAIN: -------------------------------[0m
+[0;32mI (133054) MAIN: SENSOR 2[0m
+[0;32mI (133054) MAIN: RAW: 1673[0m
+[0;32mI (133054) MAIN: Tensao: 1516 mV[0m
+[0;32mI (133064) MAIN: Corrente: 10.34 mA[0m
+[0;32mI (133064) MAIN: Porcentagem: 39.6 %[0m
+[0;32mI (133074) MAIN: MQTT enviado. ID: 23323[0m
+[0;32mI (134074) MAIN: -------------------------------[0m
+[0;32mI (134074) MAIN: SENSOR 1[0m
+[0;32mI (134074) MAIN: RAW: 2084[0m
+[0;32mI (134074) MAIN: Tensao: 1853 mV[0m
+[0;32mI (134074) MAIN: Corrente: 12.63 mA[0m
+[0;32mI (134074) MAIN: Porcentagem: 54.0 %[0m
+[0;32mI (134084) MAIN: -------------------------------[0m
+[0;32mI (134084) MAIN: SENSOR 2[0m
+[0;32mI (134084) MAIN: RAW: 2521[0m
+[0;32mI (134084) MAIN: Tensao: 2212 mV[0m
+[0;32mI (134094) MAIN: Corrente: 15.08 mA[0m
+[0;32mI (134094) MAIN: Porcentagem: 69.3 %[0m
+[0;32mI (134104) MAIN: MQTT enviado. ID: 47622[0m
+[0;32mI (135104) MAIN: -------------------------------[0m
+[0;32mI (135104) MAIN: SENSOR 1[0m
+[0;32mI (135104) MAIN: RAW: 2536[0m
+[0;32mI (135104) MAIN: Tensao: 2224 mV[0m
+[0;32mI (135104) MAIN: Corrente: 15.16 mA[0m
+[0;32mI (135104) MAIN: Porcentagem: 69.8 %[0m
+[0;32mI (135114) MAIN: -------------------------------[0m
+[0;32mI (135114) MAIN: SENSOR 2[0m
+[0;32mI (135114) MAIN: RAW: 2372[0m
+[0;32mI (135124) MAIN: Tensao: 2089 mV[0m
+[0;32mI (135124) MAIN: Corrente: 14.24 mA[0m
+[0;32mI (135124) MAIN: Porcentagem: 64.0 %[0m
+[0;32mI (135134) MAIN: MQTT enviado. ID: 46913[0m
+[0;32mI (136134) MAIN: -------------------------------[0m
+[0;32mI (136134) MAIN: SENSOR 1[0m
+[0;32mI (136134) MAIN: RAW: 2525[0m
+[0;32mI (136134) MAIN: Tensao: 2215 mV[0m
+[0;32mI (136134) MAIN: Corrente: 15.10 mA[0m
+[0;32mI (136134) MAIN: Porcentagem: 69.4 %[0m
+[0;32mI (136144) MAIN: -------------------------------[0m
+[0;32mI (136144) MAIN: SENSOR 2[0m
+[0;32mI (136144) MAIN: RAW: 1997[0m
+[0;32mI (136144) MAIN: Tensao: 1782 mV[0m
+[0;32mI (136154) MAIN: Corrente: 12.15 mA[0m
+[0;32mI (136154) MAIN: Porcentagem: 50.9 %[0m
+[0;32mI (136164) MAIN: MQTT enviado. ID: 23882[0m
+[0;32mI (137164) MAIN: -------------------------------[0m
+[0;32mI (137164) MAIN: SENSOR 1[0m
+[0;32mI (137164) MAIN: RAW: 1641[0m
+[0;32mI (137164) MAIN: Tensao: 1489 mV[0m
+[0;32mI (137164) MAIN: Corrente: 10.15 mA[0m
+[0;32mI (137164) MAIN: Porcentagem: 38.5 %[0m
+[0;32mI (137174) MAIN: -------------------------------[0m
+[0;32mI (137174) MAIN: SENSOR 2[0m
+[0;32mI (137174) MAIN: RAW: 1558[0m
+[0;32mI (137174) MAIN: Tensao: 1421 mV[0m
+[0;32mI (137184) MAIN: Corrente: 9.69 mA[0m
+[0;32mI (137184) MAIN: Porcentagem: 35.6 %[0m
+[0;32mI (137194) MAIN: MQTT enviado. ID: 24851[0m
+[0;32mI (138194) MAIN: -------------------------------[0m
+[0;32mI (138194) MAIN: SENSOR 1[0m
+[0;32mI (138194) MAIN: RAW: 1355[0m
+[0;32mI (138194) MAIN: Tensao: 1254 mV[0m
+[0;32mI (138194) MAIN: Corrente: 8.55 mA[0m
+[0;32mI (138194) MAIN: Porcentagem: 28.4 %[0m
+[0;32mI (138194) MAIN: -------------------------------[0m
+[0;32mI (138204) MAIN: SENSOR 2[0m
+[0;32mI (138204) MAIN: RAW: 1490[0m
+[0;32mI (138204) MAIN: Tensao: 1365 mV[0m
+[0;32mI (138214) MAIN: Corrente: 9.31 mA[0m
+[0;32mI (138214) MAIN: Porcentagem: 33.2 %[0m
+[0;32mI (138224) MAIN: MQTT enviado. ID: 9122[0m
+[0;32mI (139224) MAIN: -------------------------------[0m
+[0;32mI (139224) MAIN: SENSOR 1[0m
+[0;32mI (139224) MAIN: RAW: 1379[0m
+[0;32mI (139224) MAIN: Tensao: 1274 mV[0m
+[0;32mI (139224) MAIN: Corrente: 8.69 mA[0m
+[0;32mI (139224) MAIN: Porcentagem: 29.3 %[0m
+[0;32mI (139224) MAIN: -------------------------------[0m
+[0;32mI (139234) MAIN: SENSOR 2[0m
+[0;32mI (139234) MAIN: RAW: 1656[0m
+[0;32mI (139234) MAIN: Tensao: 1502 mV[0m
+[0;32mI (139244) MAIN: Corrente: 10.24 mA[0m
+[0;32mI (139244) MAIN: Porcentagem: 39.0 %[0m
+[0;32mI (139254) MAIN: MQTT enviado. ID: 4220[0m
+[0;32mI (140254) MAIN: -------------------------------[0m
+[0;32mI (140254) MAIN: SENSOR 1[0m
+[0;32mI (140254) MAIN: RAW: 2330[0m
+[0;32mI (140254) MAIN: Tensao: 2055 mV[0m
+[0;32mI (140254) MAIN: Corrente: 14.01 mA[0m
+[0;32mI (140254) MAIN: Porcentagem: 62.6 %[0m
+[0;32mI (140254) MAIN: -------------------------------[0m
+[0;32mI (140264) MAIN: SENSOR 2[0m
+[0;32mI (140264) MAIN: RAW: 2510[0m
+[0;32mI (140264) MAIN: Tensao: 2203 mV[0m
+[0;32mI (140274) MAIN: Corrente: 15.02 mA[0m
+[0;32mI (140274) MAIN: Porcentagem: 68.9 %[0m
+[0;32mI (140284) MAIN: MQTT enviado. ID: 13884[0m
+[0;32mI (141284) MAIN: -------------------------------[0m
+[0;32mI (141284) MAIN: SENSOR 1[0m
+[0;32mI (141284) MAIN: RAW: 2699[0m
+[0;32mI (141284) MAIN: Tensao: 2358 mV[0m
+[0;32mI (141284) MAIN: Corrente: 16.08 mA[0m
+[0;32mI (141284) MAIN: Porcentagem: 75.5 %[0m
+[0;32mI (141294) MAIN: -------------------------------[0m
+[0;32mI (141294) MAIN: SENSOR 2[0m
+[0;32mI (141294) MAIN: RAW: 2386[0m
+[0;32mI (141294) MAIN: Tensao: 2101 mV[0m
+[0;32mI (141304) MAIN: Corrente: 14.33 mA[0m
+[0;32mI (141304) MAIN: Porcentagem: 64.5 %[0m
+[0;32mI (141314) MAIN: MQTT enviado. ID: 10824[0m
+[0;32mI (142314) MAIN: -------------------------------[0m
+[0;32mI (142314) MAIN: SENSOR 1[0m
+[0;32mI (142314) MAIN: RAW: 1994[0m
+[0;32mI (142314) MAIN: Tensao: 1779 mV[0m
+[0;32mI (142314) MAIN: Corrente: 12.13 mA[0m
+[0;32mI (142314) MAIN: Porcentagem: 50.8 %[0m
+[0;32mI (142324) MAIN: -------------------------------[0m
+[0;32mI (142324) MAIN: SENSOR 2[0m
+[0;32mI (142324) MAIN: RAW: 2984[0m
+[0;32mI (142324) MAIN: Tensao: 2573 mV[0m
+[0;32mI (142334) MAIN: Corrente: 17.54 mA[0m
+[0;32mI (142334) MAIN: Porcentagem: 84.6 %[0m
+[0;32mI (142344) MAIN: MQTT enviado. ID: 62835[0m
+[0;32mI (143344) MAIN: -------------------------------[0m
+[0;32mI (143344) MAIN: SENSOR 1[0m
+[0;32mI (143344) MAIN: RAW: 1296[0m
+[0;32mI (143344) MAIN: Tensao: 1206 mV[0m
+[0;32mI (143344) MAIN: Corrente: 8.22 mA[0m
+[0;32mI (143344) MAIN: Porcentagem: 26.4 %[0m
+[0;32mI (143344) MAIN: -------------------------------[0m
+[0;32mI (143354) MAIN: SENSOR 2[0m
+[0;32mI (143354) MAIN: RAW: 2351[0m
+[0;32mI (143354) MAIN: Tensao: 2072 mV[0m
+[0;32mI (143364) MAIN: Corrente: 14.13 mA[0m
+[0;32mI (143364) MAIN: Porcentagem: 63.3 %[0m
+[0;32mI (143374) MAIN: MQTT enviado. ID: 12737[0m
+[0;32mI (144374) MAIN: -------------------------------[0m
+[0;32mI (144374) MAIN: SENSOR 1[0m
+[0;32mI (144374) MAIN: RAW: 1099[0m
+[0;32mI (144374) MAIN: Tensao: 1044 mV[0m
+[0;32mI (144374) MAIN: Corrente: 7.12 mA[0m
+[0;32mI (144374) MAIN: Porcentagem: 19.5 %[0m
+[0;32mI (144374) MAIN: -------------------------------[0m
+[0;32mI (144384) MAIN: SENSOR 2[0m
+[0;32mI (144384) MAIN: RAW: 2202[0m
+[0;32mI (144384) MAIN: Tensao: 1950 mV[0m
+[0;32mI (144394) MAIN: Corrente: 13.30 mA[0m
+[0;32mI (144394) MAIN: Porcentagem: 58.1 %[0m
+[0;32mI (144404) MAIN: MQTT enviado. ID: 63993[0m
+[0;32mI (145404) MAIN: -------------------------------[0m
+[0;32mI (145404) MAIN: SENSOR 1[0m
+[0;32mI (145404) MAIN: RAW: 2148[0m
+[0;32mI (145404) MAIN: Tensao: 1906 mV[0m
+[0;32mI (145404) MAIN: Corrente: 13.00 mA[0m
+[0;32mI (145404) MAIN: Porcentagem: 56.2 %[0m
+[0;32mI (145414) MAIN: -------------------------------[0m
+[0;32mI (145414) MAIN: SENSOR 2[0m
+[0;32mI (145414) MAIN: RAW: 2865[0m
+[0;32mI (145414) MAIN: Tensao: 2494 mV[0m
+[0;32mI (145424) MAIN: Corrente: 17.00 mA[0m
+[0;32mI (145424) MAIN: Porcentagem: 81.3 %[0m
+[0;32mI (145434) MAIN: MQTT enviado. ID: 46098[0m
+[0;32mI (146434) MAIN: -------------------------------[0m
+[0;32mI (146434) MAIN: SENSOR 1[0m
+[0;32mI (146434) MAIN: RAW: 2454[0m
+[0;32mI (146434) MAIN: Tensao: 2157 mV[0m
+[0;32mI (146434) MAIN: Corrente: 14.71 mA[0m
+[0;32mI (146434) MAIN: Porcentagem: 66.9 %[0m
+[0;32mI (146444) MAIN: -------------------------------[0m
+[0;32mI (146444) MAIN: SENSOR 2[0m
+[0;32mI (146444) MAIN: RAW: 2616[0m
+[0;32mI (146444) MAIN: Tensao: 2290 mV[0m
+[0;32mI (146454) MAIN: Corrente: 15.61 mA[0m
+[0;32mI (146454) MAIN: Porcentagem: 72.6 %[0m
+[0;32mI (146464) MAIN: MQTT enviado. ID: 46073[0m
+[0;32mI (147464) MAIN: -------------------------------[0m
+[0;32mI (147464) MAIN: SENSOR 1[0m
+[0;32mI (147464) MAIN: RAW: 2312[0m
+[0;32mI (147464) MAIN: Tensao: 2040 mV[0m
+[0;32mI (147464) MAIN: Corrente: 13.91 mA[0m
+[0;32mI (147464) MAIN: Porcentagem: 61.9 %[0m
+[0;32mI (147474) MAIN: -------------------------------[0m
+[0;32mI (147474) MAIN: SENSOR 2[0m
+[0;32mI (147474) MAIN: RAW: 3134[0m
+[0;32mI (147474) MAIN: Tensao: 2671 mV[0m
+[0;32mI (147484) MAIN: Corrente: 18.21 mA[0m
+[0;32mI (147484) MAIN: Porcentagem: 88.8 %[0m
+[0;32mI (147494) MAIN: MQTT enviado. ID: 64739[0m
+[0;32mI (148494) MAIN: -------------------------------[0m
+[0;32mI (148494) MAIN: SENSOR 1[0m
+[0;32mI (148494) MAIN: RAW: 1503[0m
+[0;32mI (148494) MAIN: Tensao: 1376 mV[0m
+[0;32mI (148494) MAIN: Corrente: 9.38 mA[0m
+[0;32mI (148494) MAIN: Porcentagem: 33.6 %[0m
+[0;32mI (148494) MAIN: -------------------------------[0m
+[0;32mI (148504) MAIN: SENSOR 2[0m
+[0;32mI (148504) MAIN: RAW: 2418[0m
+[0;32mI (148504) MAIN: Tensao: 2127 mV[0m
+[0;32mI (148514) MAIN: Corrente: 14.50 mA[0m
+[0;32mI (148514) MAIN: Porcentagem: 65.6 %[0m
+[0;32mI (148524) MAIN: MQTT enviado. ID: 18501[0m
+[0;32mI (149524) MAIN: -------------------------------[0m
+[0;32mI (149524) MAIN: SENSOR 1[0m
+[0;32mI (149524) MAIN: RAW: 1233[0m
+[0;32mI (149524) MAIN: Tensao: 1154 mV[0m
+[0;32mI (149524) MAIN: Corrente: 7.87 mA[0m
+[0;32mI (149524) MAIN: Porcentagem: 24.2 %[0m
+[0;32mI (149524) MAIN: -------------------------------[0m
+[0;32mI (149534) MAIN: SENSOR 2[0m
+[0;32mI (149534) MAIN: RAW: 2222[0m
+[0;32mI (149534) MAIN: Tensao: 1966 mV[0m
+[0;32mI (149544) MAIN: Corrente: 13.40 mA[0m
+[0;32mI (149544) MAIN: Porcentagem: 58.8 %[0m
+[0;32mI (149554) MAIN: MQTT enviado. ID: 19586[0m
+[0;32mI (150554) MAIN: -------------------------------[0m
+[0;32mI (150554) MAIN: SENSOR 1[0m
+[0;32mI (150554) MAIN: RAW: 2235[0m
+[0;32mI (150554) MAIN: Tensao: 1977 mV[0m
+[0;32mI (150554) MAIN: Corrente: 13.48 mA[0m
+[0;32mI (150554) MAIN: Porcentagem: 59.2 %[0m
+[0;32mI (150554) MAIN: -------------------------------[0m
+[0;32mI (150564) MAIN: SENSOR 2[0m
+[0;32mI (150564) MAIN: RAW: 2877[0m
+[0;32mI (150564) MAIN: Tensao: 2504 mV[0m
+[0;32mI (150574) MAIN: Corrente: 17.07 mA[0m
+[0;32mI (150574) MAIN: Porcentagem: 81.7 %[0m
+[0;32mI (150584) MAIN: MQTT enviado. ID: 46291[0m
+[0;32mI (151584) MAIN: -------------------------------[0m
+[0;32mI (151584) MAIN: SENSOR 1[0m
+[0;32mI (151584) MAIN: RAW: 2519[0m
+[0;32mI (151584) MAIN: Tensao: 2210 mV[0m
+[0;32mI (151584) MAIN: Corrente: 15.07 mA[0m
+[0;32mI (151584) MAIN: Porcentagem: 69.2 %[0m
+[0;32mI (151594) MAIN: -------------------------------[0m
+[0;32mI (151594) MAIN: SENSOR 2[0m
+[0;32mI (151594) MAIN: RAW: 2626[0m
+[0;32mI (151594) MAIN: Tensao: 2298 mV[0m
+[0;32mI (151604) MAIN: Corrente: 15.67 mA[0m
+[0;32mI (151604) MAIN: Porcentagem: 72.9 %[0m
+[0;32mI (151614) MAIN: MQTT enviado. ID: 31901[0m
+[0;32mI (152614) MAIN: -------------------------------[0m
+[0;32mI (152614) MAIN: SENSOR 1[0m
+[0;32mI (152614) MAIN: RAW: 2366[0m
+[0;32mI (152614) MAIN: Tensao: 2085 mV[0m
+[0;32mI (152614) MAIN: Corrente: 14.22 mA[0m
+[0;32mI (152614) MAIN: Porcentagem: 63.8 %[0m
+[0;32mI (152624) MAIN: -------------------------------[0m
+[0;32mI (152624) MAIN: SENSOR 2[0m
+[0;32mI (152624) MAIN: RAW: 3140[0m
+[0;32mI (152624) MAIN: Tensao: 2675 mV[0m
+[0;32mI (152634) MAIN: Corrente: 18.24 mA[0m
+[0;32mI (152634) MAIN: Porcentagem: 89.0 %[0m
+[0;32mI (152644) MAIN: MQTT enviado. ID: 13363[0m
+[0;32mI (153644) MAIN: -------------------------------[0m
+[0;32mI (153644) MAIN: SENSOR 1[0m
+[0;32mI (153644) MAIN: RAW: 1538[0m
+[0;32mI (153644) MAIN: Tensao: 1405 mV[0m
+[0;32mI (153644) MAIN: Corrente: 9.58 mA[0m
+[0;32mI (153644) MAIN: Porcentagem: 34.9 %[0m
+[0;32mI (153644) MAIN: -------------------------------[0m
+[0;32mI (153654) MAIN: SENSOR 2[0m
+[0;32mI (153654) MAIN: RAW: 2390[0m
+[0;32mI (153654) MAIN: Tensao: 2104 mV[0m
+[0;32mI (153664) MAIN: Corrente: 14.35 mA[0m
+[0;32mI (153664) MAIN: Porcentagem: 64.7 %[0m
+[0;32mI (153674) MAIN: MQTT enviado. ID: 5749[0m
+[0;32mI (154674) MAIN: -------------------------------[0m
+[0;32mI (154674) MAIN: SENSOR 1[0m
+[0;32mI (154674) MAIN: RAW: 1179[0m
+[0;32mI (154674) MAIN: Tensao: 1110 mV[0m
+[0;32mI (154674) MAIN: Corrente: 7.57 mA[0m
+[0;32mI (154674) MAIN: Porcentagem: 22.3 %[0m
+[0;32mI (154674) MAIN: -------------------------------[0m
+[0;32mI (154684) MAIN: SENSOR 2[0m
+[0;32mI (154684) MAIN: RAW: 2162[0m
+[0;32mI (154684) MAIN: Tensao: 1917 mV[0m
+[0;32mI (154694) MAIN: Corrente: 13.07 mA[0m
+[0;32mI (154694) MAIN: Porcentagem: 56.7 %[0m
+[0;32mI (154704) MAIN: MQTT enviado. ID: 32503[0m
+[0;32mI (155704) MAIN: -------------------------------[0m
+[0;32mI (155704) MAIN: SENSOR 1[0m
+[0;32mI (155704) MAIN: RAW: 2199[0m
+[0;32mI (155704) MAIN: Tensao: 1947 mV[0m
+[0;32mI (155704) MAIN: Corrente: 13.28 mA[0m
+[0;32mI (155704) MAIN: Porcentagem: 58.0 %[0m
+[0;32mI (155714) MAIN: -------------------------------[0m
+[0;32mI (155714) MAIN: SENSOR 2[0m
+[0;32mI (155714) MAIN: RAW: 2839[0m
+[0;32mI (155714) MAIN: Tensao: 2473 mV[0m
+[0;32mI (155724) MAIN: Corrente: 16.86 mA[0m
+[0;32mI (155724) MAIN: Porcentagem: 80.4 %[0m
+[0;32mI (155734) MAIN: MQTT enviado. ID: 22963[0m
+[0;32mI (156734) MAIN: -------------------------------[0m
+[0;32mI (156734) MAIN: SENSOR 1[0m
+[0;32mI (156734) MAIN: RAW: 2635[0m
+[0;32mI (156734) MAIN: Tensao: 2305 mV[0m
+[0;32mI (156734) MAIN: Corrente: 15.72 mA[0m
+[0;32mI (156734) MAIN: Porcentagem: 73.2 %[0m
+[0;32mI (156744) MAIN: -------------------------------[0m
+[0;32mI (156744) MAIN: SENSOR 2[0m
+[0;32mI (156744) MAIN: RAW: 2242[0m
+[0;32mI (156744) MAIN: Tensao: 1983 mV[0m
+[0;32mI (156754) MAIN: Corrente: 13.52 mA[0m
+[0;32mI (156754) MAIN: Porcentagem: 59.5 %[0m
+[0;32mI (156764) MAIN: MQTT enviado. ID: 25152[0m
+[0;32mI (157764) MAIN: -------------------------------[0m
+[0;32mI (157764) MAIN: SENSOR 1[0m
+[0;32mI (157764) MAIN: RAW: 2534[0m
+[0;32mI (157764) MAIN: Tensao: 2222 mV[0m
+[0;32mI (157764) MAIN: Corrente: 15.15 mA[0m
+[0;32mI (157764) MAIN: Porcentagem: 69.7 %[0m
+[0;32mI (157774) MAIN: -------------------------------[0m
+[0;32mI (157774) MAIN: SENSOR 2[0m
+[0;32mI (157774) MAIN: RAW: 1857[0m
+[0;32mI (157774) MAIN: Tensao: 1667 mV[0m
+[0;32mI (157784) MAIN: Corrente: 11.37 mA[0m
+[0;32mI (157784) MAIN: Porcentagem: 46.0 %[0m
+[0;32mI (157794) MAIN: MQTT enviado. ID: 17471[0m
+[0;32mI (158794) MAIN: -------------------------------[0m
+[0;32mI (158794) MAIN: SENSOR 1[0m
+[0;32mI (158794) MAIN: RAW: 1647[0m
+[0;32mI (158794) MAIN: Tensao: 1494 mV[0m
+[0;32mI (158794) MAIN: Corrente: 10.19 mA[0m
+[0;32mI (158794) MAIN: Porcentagem: 38.7 %[0m
+[0;32mI (158804) MAIN: -------------------------------[0m
+[0;32mI (158804) MAIN: SENSOR 2[0m
+[0;32mI (158804) MAIN: RAW: 1494[0m
+[0;32mI (158804) MAIN: Tensao: 1369 mV[0m
+[0;32mI (158814) MAIN: Corrente: 9.33 mA[0m
+[0;32mI (158814) MAIN: Porcentagem: 33.3 %[0m
+[0;32mI (158824) MAIN: MQTT enviado. ID: 30195[0m
+[0;32mI (159824) MAIN: -------------------------------[0m
+[0;32mI (159824) MAIN: SENSOR 1[0m
+[0;32mI (159824) MAIN: RAW: 1071[0m
+[0;32mI (159824) MAIN: Tensao: 1021 mV[0m
+[0;32mI (159824) MAIN: Corrente: 6.96 mA[0m
+[0;32mI (159824) MAIN: Porcentagem: 18.5 %[0m
+[0;32mI (159834) MAIN: -------------------------------[0m
+[0;32mI (159834) MAIN: SENSOR 2[0m
+[0;32mI (159834) MAIN: RAW: 1295[0m
+[0;32mI (159844) MAIN: Tensao: 1205 mV[0m
+[0;32mI (159844) MAIN: Corrente: 8.22 mA[0m
+[0;32mI (159844) MAIN: Porcentagem: 26.3 %[0m
+[0;32mI (159854) MAIN: MQTT enviado. ID: 26253[0m
+[0;32mI (160854) MAIN: -------------------------------[0m
+[0;32mI (160854) MAIN: SENSOR 1[0m
+[0;32mI (160854) MAIN: RAW: 2129[0m
+[0;32mI (160854) MAIN: Tensao: 1890 mV[0m
+[0;32mI (160854) MAIN: Corrente: 12.89 mA[0m
+[0;32mI (160854) MAIN: Porcentagem: 55.5 %[0m
+[0;32mI (160864) MAIN: -------------------------------[0m
+[0;32mI (160864) MAIN: SENSOR 2[0m
+[0;32mI (160864) MAIN: RAW: 2093[0m
+[0;32mI (160864) MAIN: Tensao: 1860 mV[0m
+[0;32mI (160874) MAIN: Corrente: 12.68 mA[0m
+[0;32mI (160874) MAIN: Porcentagem: 54.3 %[0m
+[0;32mI (160884) MAIN: MQTT enviado. ID: 61324[0m
+[0;32mI (161884) MAIN: -------------------------------[0m
+[0;32mI (161884) MAIN: SENSOR 1[0m
+[0;32mI (161884) MAIN: RAW: 2817[0m
+[0;32mI (161884) MAIN: Tensao: 2455 mV[0m
+[0;32mI (161884) MAIN: Corrente: 16.74 mA[0m
+[0;32mI (161884) MAIN: Porcentagem: 79.6 %[0m
+[0;32mI (161894) MAIN: -------------------------------[0m
+[0;32mI (161894) MAIN: SENSOR 2[0m
+[0;32mI (161894) MAIN: RAW: 1982[0m
+[0;32mI (161894) MAIN: Tensao: 1769 mV[0m
+[0;32mI (161904) MAIN: Corrente: 12.06 mA[0m
+[0;32mI (161904) MAIN: Porcentagem: 50.4 %[0m
+[0;32mI (161914) MAIN: MQTT enviado. ID: 2957[0m
+[0;32mI (162914) MAIN: -------------------------------[0m
+[0;32mI (162914) MAIN: SENSOR 1[0m
+[0;32mI (162914) MAIN: RAW: 2796[0m
+[0;32mI (162914) MAIN: Tensao: 2438 mV[0m
+[0;32mI (162914) MAIN: Corrente: 16.62 mA[0m
+[0;32mI (162914) MAIN: Porcentagem: 78.9 %[0m
+[0;32mI (162924) MAIN: -------------------------------[0m
+[0;32mI (162924) MAIN: SENSOR 2[0m
+[0;32mI (162924) MAIN: RAW: 1851[0m
+[0;32mI (162924) MAIN: Tensao: 1662 mV[0m
+[0;32mI (162934) MAIN: Corrente: 11.33 mA[0m
+[0;32mI (162934) MAIN: Porcentagem: 45.8 %[0m
+[0;32mI (162944) MAIN: MQTT enviado. ID: 65342[0m
+[0;32mI (163944) MAIN: -------------------------------[0m
+[0;32mI (163944) MAIN: SENSOR 1[0m
+[0;32mI (163944) MAIN: RAW: 1818[0m
+[0;32mI (163944) MAIN: Tensao: 1635 mV[0m
+[0;32mI (163944) MAIN: Corrente: 11.15 mA[0m
+[0;32mI (163944) MAIN: Porcentagem: 44.7 %[0m
+[0;32mI (163954) MAIN: -------------------------------[0m
+[0;32mI (163954) MAIN: SENSOR 2[0m
+[0;32mI (163954) MAIN: RAW: 1453[0m
+[0;32mI (163954) MAIN: Tensao: 1335 mV[0m
+[0;32mI (163964) MAIN: Corrente: 9.10 mA[0m
+[0;32mI (163964) MAIN: Porcentagem: 31.9 %[0m
+[0;32mI (163974) MAIN: MQTT enviado. ID: 25482[0m
+[0;32mI (164974) MAIN: -------------------------------[0m
+[0;32mI (164974) MAIN: SENSOR 1[0m
+[0;32mI (164974) MAIN: RAW: 1235[0m
+[0;32mI (164974) MAIN: Tensao: 1156 mV[0m
+[0;32mI (164974) MAIN: Corrente: 7.88 mA[0m
+[0;32mI (164974) MAIN: Porcentagem: 24.3 %[0m
+[0;32mI (164974) MAIN: -------------------------------[0m
+[0;32mI (164984) MAIN: SENSOR 2[0m
+[0;32mI (164984) MAIN: RAW: 1323[0m
+[0;32mI (164984) MAIN: Tensao: 1228 mV[0m
+[0;32mI (164994) MAIN: Corrente: 8.37 mA[0m
+[0;32mI (164994) MAIN: Porcentagem: 27.3 %[0m
+[0;32mI (165004) MAIN: MQTT enviado. ID: 36363[0m
+[0;32mI (166004) MAIN: -------------------------------[0m
+[0;32mI (166004) MAIN: SENSOR 1[0m
+[0;32mI (166004) MAIN: RAW: 1045[0m
+[0;32mI (166004) MAIN: Tensao: 1000 mV[0m
+[0;32mI (166004) MAIN: Corrente: 6.82 mA[0m
+[0;32mI (166004) MAIN: Porcentagem: 17.6 %[0m
+[0;32mI (166004) MAIN: -------------------------------[0m
+[0;32mI (166014) MAIN: SENSOR 2[0m
+[0;32mI (166014) MAIN: RAW: 1503[0m
+[0;32mI (166014) MAIN: Tensao: 1376 mV[0m
+[0;32mI (166024) MAIN: Corrente: 9.38 mA[0m
+[0;32mI (166024) MAIN: Porcentagem: 33.6 %[0m
+[0;32mI (166034) MAIN: MQTT enviado. ID: 32656[0m
+[0;32mI (167034) MAIN: -------------------------------[0m
+[0;32mI (167034) MAIN: SENSOR 1[0m
+[0;32mI (167034) MAIN: RAW: 2113[0m
+[0;32mI (167034) MAIN: Tensao: 1877 mV[0m
+[0;32mI (167034) MAIN: Corrente: 12.80 mA[0m
+[0;32mI (167034) MAIN: Porcentagem: 55.0 %[0m
+[0;32mI (167034) MAIN: -------------------------------[0m
+[0;32mI (167044) MAIN: SENSOR 2[0m
+[0;32mI (167044) MAIN: RAW: 2410[0m
+[0;32mI (167044) MAIN: Tensao: 2121 mV[0m
+[0;32mI (167054) MAIN: Corrente: 14.46 mA[0m
+[0;32mI (167054) MAIN: Porcentagem: 65.4 %[0m
+[0;32mI (167064) MAIN: MQTT enviado. ID: 52081[0m
+[0;32mI (168064) MAIN: -------------------------------[0m
+[0;32mI (168064) MAIN: SENSOR 1[0m
+[0;32mI (168064) MAIN: RAW: 2539[0m
+[0;32mI (168064) MAIN: Tensao: 2227 mV[0m
+[0;32mI (168064) MAIN: Corrente: 15.18 mA[0m
+[0;32mI (168064) MAIN: Porcentagem: 69.9 %[0m
+[0;32mI (168064) MAIN: -------------------------------[0m
+[0;32mI (168074) MAIN: SENSOR 2[0m
+[0;32mI (168074) MAIN: RAW: 2169[0m
+[0;32mI (168074) MAIN: Tensao: 1923 mV[0m
+[0;32mI (168084) MAIN: Corrente: 13.11 mA[0m
+[0;32mI (168084) MAIN: Porcentagem: 56.9 %[0m
+[0;32mI (168094) MAIN: MQTT enviado. ID: 19608[0m
+[0;32mI (169094) MAIN: -------------------------------[0m
+[0;32mI (169094) MAIN: SENSOR 1[0m
+[0;32mI (169094) MAIN: RAW: 2510[0m
+[0;32mI (169094) MAIN: Tensao: 2203 mV[0m
+[0;32mI (169094) MAIN: Corrente: 15.02 mA[0m
+[0;32mI (169094) MAIN: Porcentagem: 68.9 %[0m
+[0;32mI (169104) MAIN: -------------------------------[0m
+[0;32mI (169104) MAIN: SENSOR 2[0m
+[0;32mI (169104) MAIN: RAW: 1683[0m
+[0;32mI (169104) MAIN: Tensao: 1524 mV[0m
+[0;32mI (169114) MAIN: Corrente: 10.39 mA[0m
+[0;32mI (169114) MAIN: Porcentagem: 39.9 %[0m
+[0;32mI (169124) MAIN: MQTT enviado. ID: 50350[0m
+[0;32mI (170124) MAIN: -------------------------------[0m
+[0;32mI (170124) MAIN: SENSOR 1[0m
+[0;32mI (170124) MAIN: RAW: 1631[0m
+[0;32mI (170124) MAIN: Tensao: 1481 mV[0m
+[0;32mI (170124) MAIN: Corrente: 10.10 mA[0m
+[0;32mI (170124) MAIN: Porcentagem: 38.1 %[0m
+[0;32mI (170134) MAIN: -------------------------------[0m
+[0;32mI (170134) MAIN: SENSOR 2[0m
+[0;32mI (170134) MAIN: RAW: 1383[0m
+[0;32mI (170134) MAIN: Tensao: 1277 mV[0m
+[0;32mI (170144) MAIN: Corrente: 8.71 mA[0m
+[0;32mI (170144) MAIN: Porcentagem: 29.4 %[0m
+[0;32mI (170154) MAIN: MQTT enviado. ID: 61888[0m
+[0;32mI (171154) MAIN: -------------------------------[0m
+[0;32mI (171154) MAIN: SENSOR 1[0m
+[0;32mI (171154) MAIN: RAW: 1316[0m
+[0;32mI (171154) MAIN: Tensao: 1222 mV[0m
+[0;32mI (171154) MAIN: Corrente: 8.33 mA[0m
+[0;32mI (171154) MAIN: Porcentagem: 27.1 %[0m
+[0;32mI (171164) MAIN: -------------------------------[0m
+[0;32mI (171164) MAIN: SENSOR 2[0m
+[0;32mI (171164) MAIN: RAW: 1342[0m
+[0;32mI (171164) MAIN: Tensao: 1244 mV[0m
+[0;32mI (171174) MAIN: Corrente: 8.48 mA[0m
+[0;32mI (171174) MAIN: Porcentagem: 28.0 %[0m
+[0;32mI (171184) MAIN: MQTT enviado. ID: 45134[0m
+[0;32mI (172184) MAIN: -------------------------------[0m
+[0;32mI (172184) MAIN: SENSOR 1[0m
+[0;32mI (172184) MAIN: RAW: 1717[0m
+[0;32mI (172184) MAIN: Tensao: 1552 mV[0m
+[0;32mI (172184) MAIN: Corrente: 10.58 mA[0m
+[0;32mI (172184) MAIN: Porcentagem: 41.1 %[0m
+[0;32mI (172194) MAIN: -------------------------------[0m
+[0;32mI (172194) MAIN: SENSOR 2[0m
+[0;32mI (172194) MAIN: RAW: 1538[0m
+[0;32mI (172194) MAIN: Tensao: 1405 mV[0m
+[0;32mI (172204) MAIN: Corrente: 9.58 mA[0m
+[0;32mI (172204) MAIN: Porcentagem: 34.9 %[0m
+[0;32mI (172214) MAIN: MQTT enviado. ID: 54433[0m
+[0;32mI (173214) MAIN: -------------------------------[0m
+[0;32mI (173214) MAIN: SENSOR 1[0m
+[0;32mI (173214) MAIN: RAW: 2549[0m
+[0;32mI (173214) MAIN: Tensao: 2235 mV[0m
+[0;32mI (173214) MAIN: Corrente: 15.24 mA[0m
+[0;32mI (173214) MAIN: Porcentagem: 70.2 %[0m
+[0;32mI (173214) MAIN: -------------------------------[0m
+[0;32mI (173224) MAIN: SENSOR 2[0m
+[0;32mI (173224) MAIN: RAW: 2433[0m
+[0;32mI (173224) MAIN: Tensao: 2140 mV[0m
+[0;32mI (173234) MAIN: Corrente: 14.59 mA[0m
+[0;32mI (173234) MAIN: Porcentagem: 66.2 %[0m
+[0;32mI (173244) MAIN: MQTT enviado. ID: 25733[0m
+[0;32mI (174244) MAIN: -------------------------------[0m
+[0;32mI (174244) MAIN: SENSOR 1[0m
+[0;32mI (174244) MAIN: RAW: 2928[0m
+[0;32mI (174244) MAIN: Tensao: 2536 mV[0m
+[0;32mI (174244) MAIN: Corrente: 17.29 mA[0m
+[0;32mI (174244) MAIN: Porcentagem: 83.1 %[0m
+[0;32mI (174254) MAIN: -------------------------------[0m
+[0;32mI (174254) MAIN: SENSOR 2[0m
+[0;32mI (174254) MAIN: RAW: 1840[0m
+[0;32mI (174254) MAIN: Tensao: 1653 mV[0m
+[0;32mI (174264) MAIN: Corrente: 11.27 mA[0m
+[0;32mI (174264) MAIN: Porcentagem: 45.4 %[0m
+[0;32mI (174274) MAIN: MQTT enviado. ID: 53421[0m
+[0;32mI (175284) MAIN: -------------------------------[0m
+[0;32mI (175284) MAIN: SENSOR 1[0m
+[0;32mI (175284) MAIN: RAW: 2148[0m
+[0;32mI (175284) MAIN: Tensao: 1906 mV[0m
+[0;32mI (175284) MAIN: Corrente: 13.00 mA[0m
+[0;32mI (175284) MAIN: Porcentagem: 56.2 %[0m
+[0;32mI (175294) MAIN: -------------------------------[0m
+[0;32mI (175294) MAIN: SENSOR 2[0m
+[0;32mI (175294) MAIN: RAW: 1835[0m
+[0;32mI (175294) MAIN: Tensao: 1649 mV[0m
+[0;32mI (175304) MAIN: Corrente: 11.24 mA[0m
+[0;32mI (175304) MAIN: Porcentagem: 45.3 %[0m
+[0;32mI (175314) MAIN: MQTT enviado. ID: 24165[0m
+[0;32mI (176314) MAIN: -------------------------------[0m
+[0;32mI (176314) MAIN: SENSOR 1[0m
+[0;32mI (176314) MAIN: RAW: 2830[0m
+[0;32mI (176314) MAIN: Tensao: 2465 mV[0m
+[0;32mI (176314) MAIN: Corrente: 16.81 mA[0m
+[0;32mI (176314) MAIN: Porcentagem: 80.0 %[0m
+[0;32mI (176314) MAIN: -------------------------------[0m
+[0;32mI (176324) MAIN: SENSOR 2[0m
+[0;32mI (176324) MAIN: RAW: 2626[0m
+[0;32mI (176324) MAIN: Tensao: 2298 mV[0m
+[0;32mI (176334) MAIN: Corrente: 15.67 mA[0m
+[0;32mI (176334) MAIN: Porcentagem: 72.9 %[0m
+[0;32mI (176344) MAIN: MQTT enviado. ID: 7865[0m
+[0;32mI (177344) MAIN: -------------------------------[0m
+[0;32mI (177344) MAIN: SENSOR 1[0m
+[0;32mI (177344) MAIN: RAW: 3006[0m
+[0;32mI (177344) MAIN: Tensao: 2588 mV[0m
+[0;32mI (177344) MAIN: Corrente: 17.65 mA[0m
+[0;32mI (177344) MAIN: Porcentagem: 85.3 %[0m
+[0;32mI (177354) MAIN: -------------------------------[0m
+[0;32mI (177354) MAIN: SENSOR 2[0m
+[0;32mI (177354) MAIN: RAW: 2453[0m
+[0;32mI (177354) MAIN: Tensao: 2156 mV[0m
+[0;32mI (177364) MAIN: Corrente: 14.70 mA[0m
+[0;32mI (177364) MAIN: Porcentagem: 66.9 %[0m
+[0;32mI (177374) MAIN: MQTT enviado. ID: 14473[0m
+[0;32mI (178374) MAIN: -------------------------------[0m
+[0;32mI (178374) MAIN: SENSOR 1[0m
+[0;32mI (178374) MAIN: RAW: 2668[0m
+[0;32mI (178374) MAIN: Tensao: 2332 mV[0m
+[0;32mI (178374) MAIN: Corrente: 15.90 mA[0m
+[0;32mI (178374) MAIN: Porcentagem: 74.4 %[0m
+[0;32mI (178384) MAIN: -------------------------------[0m
+[0;32mI (178384) MAIN: SENSOR 2[0m
+[0;32mI (178384) MAIN: RAW: 1992[0m
+[0;32mI (178384) MAIN: Tensao: 1777 mV[0m
+[0;32mI (178394) MAIN: Corrente: 12.12 mA[0m
+[0;32mI (178394) MAIN: Porcentagem: 50.7 %[0m
+[0;32mI (178404) MAIN: MQTT enviado. ID: 5304[0m
+[0;32mI (179404) MAIN: -------------------------------[0m
+[0;32mI (179404) MAIN: SENSOR 1[0m
+[0;32mI (179404) MAIN: RAW: 1734[0m
+[0;32mI (179404) MAIN: Tensao: 1566 mV[0m
+[0;32mI (179404) MAIN: Corrente: 10.68 mA[0m
+[0;32mI (179404) MAIN: Porcentagem: 41.7 %[0m
+[0;32mI (179414) MAIN: -------------------------------[0m
+[0;32mI (179414) MAIN: SENSOR 2[0m
+[0;32mI (179414) MAIN: RAW: 1568[0m
+[0;32mI (179414) MAIN: Tensao: 1429 mV[0m
+[0;32mI (179424) MAIN: Corrente: 9.74 mA[0m
+[0;32mI (179424) MAIN: Porcentagem: 35.9 %[0m
+[0;32mI (179434) MAIN: MQTT enviado. ID: 26908[0m
+[0;32mI (180434) MAIN: -------------------------------[0m
+[0;32mI (180434) MAIN: SENSOR 1[0m
+[0;32mI (180434) MAIN: RAW: 1328[0m
+[0;32mI (180434) MAIN: Tensao: 1232 mV[0m
+[0;32mI (180434) MAIN: Corrente: 8.40 mA[0m
+[0;32mI (180434) MAIN: Porcentagem: 27.5 %[0m
+[0;32mI (180434) MAIN: -------------------------------[0m
+[0;32mI (180444) MAIN: SENSOR 2[0m
+[0;32mI (180444) MAIN: RAW: 1544[0m
+[0;32mI (180444) MAIN: Tensao: 1410 mV[0m
+[0;32mI (180454) MAIN: Corrente: 9.61 mA[0m
+[0;32mI (180454) MAIN: Porcentagem: 35.1 %[0m
+[0;32mI (180464) MAIN: MQTT enviado. ID: 46872[0m
+[0;32mI (181464) MAIN: -------------------------------[0m
+[0;32mI (181464) MAIN: SENSOR 1[0m
+[0;32mI (181464) MAIN: RAW: 1962[0m
+[0;32mI (181464) MAIN: Tensao: 1753 mV[0m
+[0;32mI (181464) MAIN: Corrente: 11.95 mA[0m
+[0;32mI (181464) MAIN: Porcentagem: 49.7 %[0m
+[0;32mI (181474) MAIN: -------------------------------[0m
+[0;32mI (181474) MAIN: SENSOR 2[0m
+[0;32mI (181474) MAIN: RAW: 1890[0m
+[0;32mI (181474) MAIN: Tensao: 1694 mV[0m
+[0;32mI (181484) MAIN: Corrente: 11.55 mA[0m
+[0;32mI (181484) MAIN: Porcentagem: 47.2 %[0m
+[0;32mI (181494) MAIN: MQTT enviado. ID: 6545[0m
+[0;32mI (182494) MAIN: -------------------------------[0m
+[0;32mI (182494) MAIN: SENSOR 1[0m
+[0;32mI (182494) MAIN: RAW: 2709[0m
+[0;32mI (182494) MAIN: Tensao: 2366 mV[0m
+[0;32mI (182494) MAIN: Corrente: 16.13 mA[0m
+[0;32mI (182494) MAIN: Porcentagem: 75.8 %[0m
+[0;32mI (182494) MAIN: -------------------------------[0m
+[0;32mI (182504) MAIN: SENSOR 2[0m
+[0;32mI (182504) MAIN: RAW: 2474[0m
+[0;32mI (182504) MAIN: Tensao: 2173 mV[0m
+[0;32mI (182514) MAIN: Corrente: 14.82 mA[0m
+[0;32mI (182514) MAIN: Porcentagem: 67.6 %[0m
+[0;32mI (182524) MAIN: MQTT enviado. ID: 13830[0m
+[0;32mI (183524) MAIN: -------------------------------[0m
+[0;32mI (183524) MAIN: SENSOR 1[0m
+[0;32mI (183524) MAIN: RAW: 2729[0m
+[0;32mI (183524) MAIN: Tensao: 2383 mV[0m
+[0;32mI (183524) MAIN: Corrente: 16.25 mA[0m
+[0;32mI (183524) MAIN: Porcentagem: 76.5 %[0m
+[0;32mI (183534) MAIN: -------------------------------[0m
+[0;32mI (183534) MAIN: SENSOR 2[0m
+[0;32mI (183534) MAIN: RAW: 2817[0m
+[0;32mI (183534) MAIN: Tensao: 2455 mV[0m
+[0;32mI (183544) MAIN: Corrente: 16.74 mA[0m
+[0;32mI (183544) MAIN: Porcentagem: 79.6 %[0m
+[0;32mI (183554) MAIN: MQTT enviado. ID: 37278[0m
+[0;32mI (184554) MAIN: -------------------------------[0m
+[0;32mI (184554) MAIN: SENSOR 1[0m
+[0;32mI (184554) MAIN: RAW: 1774[0m
+[0;32mI (184554) MAIN: Tensao: 1598 mV[0m
+[0;32mI (184554) MAIN: Corrente: 10.90 mA[0m
+[0;32mI (184554) MAIN: Porcentagem: 43.1 %[0m
+[0;32mI (184564) MAIN: -------------------------------[0m
+[0;32mI (184564) MAIN: SENSOR 2[0m
+[0;32mI (184564) MAIN: RAW: 2055[0m
+[0;32mI (184564) MAIN: Tensao: 1829 mV[0m
+[0;32mI (184574) MAIN: Corrente: 12.47 mA[0m
+[0;32mI (184574) MAIN: Porcentagem: 52.9 %[0m
+[0;32mI (184584) MAIN: MQTT enviado. ID: 45720[0m
+[0;32mI (185584) MAIN: -------------------------------[0m
+[0;32mI (185584) MAIN: SENSOR 1[0m
+[0;32mI (185584) MAIN: RAW: 1321[0m
+[0;32mI (185584) MAIN: Tensao: 1227 mV[0m
+[0;32mI (185584) MAIN: Corrente: 8.37 mA[0m
+[0;32mI (185584) MAIN: Porcentagem: 27.3 %[0m
+[0;32mI (185584) MAIN: -------------------------------[0m
+[0;32mI (185594) MAIN: SENSOR 2[0m
+[0;32mI (185594) MAIN: RAW: 1731[0m
+[0;32mI (185594) MAIN: Tensao: 1563 mV[0m
+[0;32mI (185604) MAIN: Corrente: 10.66 mA[0m
+[0;32mI (185604) MAIN: Porcentagem: 41.6 %[0m
+[0;32mI (185614) MAIN: MQTT enviado. ID: 43487[0m
+[0;32mI (186614) MAIN: -------------------------------[0m
+[0;32mI (186614) MAIN: SENSOR 1[0m
+[0;32mI (186614) MAIN: RAW: 1077[0m
+[0;32mI (186614) MAIN: Tensao: 1026 mV[0m
+[0;32mI (186614) MAIN: Corrente: 7.00 mA[0m
+[0;32mI (186614) MAIN: Porcentagem: 18.7 %[0m
+[0;32mI (186624) MAIN: -------------------------------[0m
+[0;32mI (186624) MAIN: SENSOR 2[0m
+[0;32mI (186624) MAIN: RAW: 1740[0m
+[0;32mI (186624) MAIN: Tensao: 1571 mV[0m
+[0;32mI (186634) MAIN: Corrente: 10.71 mA[0m
+[0;32mI (186634) MAIN: Porcentagem: 41.9 %[0m
+[0;32mI (186644) MAIN: MQTT enviado. ID: 20767[0m
+[0;32mI (187644) MAIN: -------------------------------[0m
+[0;32mI (187644) MAIN: SENSOR 1[0m
+[0;32mI (187644) MAIN: RAW: 2133[0m
+[0;32mI (187644) MAIN: Tensao: 1893 mV[0m
+[0;32mI (187644) MAIN: Corrente: 12.91 mA[0m
+[0;32mI (187644) MAIN: Porcentagem: 55.7 %[0m
+[0;32mI (187654) MAIN: -------------------------------[0m
+[0;32mI (187654) MAIN: SENSOR 2[0m
+[0;32mI (187654) MAIN: RAW: 2564[0m
+[0;32mI (187664) MAIN: Tensao: 2247 mV[0m
+[0;32mI (187664) MAIN: Corrente: 15.32 mA[0m
+[0;32mI (187664) MAIN: Porcentagem: 70.8 %[0m
+[0;32mI (187674) MAIN: MQTT enviado. ID: 61969[0m
+[0;32mI (188674) MAIN: -------------------------------[0m
+[0;32mI (188674) MAIN: SENSOR 1[0m
+[0;32mI (188674) MAIN: RAW: 2600[0m
+[0;32mI (188674) MAIN: Tensao: 2277 mV[0m
+[0;32mI (188674) MAIN: Corrente: 15.52 mA[0m
+[0;32mI (188674) MAIN: Porcentagem: 72.0 %[0m
+[0;32mI (188684) MAIN: -------------------------------[0m
+[0;32mI (188684) MAIN: SENSOR 2[0m
+[0;32mI (188684) MAIN: RAW: 2345[0m
+[0;32mI (188684) MAIN: Tensao: 2067 mV[0m
+[0;32mI (188694) MAIN: Corrente: 14.09 mA[0m
+[0;32mI (188694) MAIN: Porcentagem: 63.1 %[0m
+[0;32mI (188704) MAIN: MQTT enviado. ID: 9334[0m
+[0;32mI (189704) MAIN: -------------------------------[0m
+[0;32mI (189704) MAIN: SENSOR 1[0m
+[0;32mI (189704) MAIN: RAW: 1696[0m
+[0;32mI (189704) MAIN: Tensao: 1534 mV[0m
+[0;32mI (189704) MAIN: Corrente: 10.46 mA[0m
+[0;32mI (189704) MAIN: Porcentagem: 40.4 %[0m
+[0;32mI (189714) MAIN: -------------------------------[0m
+[0;32mI (189714) MAIN: SENSOR 2[0m
+[0;32mI (189714) MAIN: RAW: 1764[0m
+[0;32mI (189714) MAIN: Tensao: 1590 mV[0m
+[0;32mI (189724) MAIN: Corrente: 10.84 mA[0m
+[0;32mI (189724) MAIN: Porcentagem: 42.8 %[0m
+[0;32mI (189734) MAIN: MQTT enviado. ID: 2801[0m
+[0;32mI (190734) MAIN: -------------------------------[0m
+[0;32mI (190734) MAIN: SENSOR 1[0m
+[0;32mI (190734) MAIN: RAW: 1102[0m
+[0;32mI (190734) MAIN: Tensao: 1047 mV[0m
+[0;32mI (190734) MAIN: Corrente: 7.14 mA[0m
+[0;32mI (190734) MAIN: Porcentagem: 19.6 %[0m
+[0;32mI (190734) MAIN: -------------------------------[0m
+[0;32mI (190744) MAIN: SENSOR 2[0m
+[0;32mI (190744) MAIN: RAW: 1489[0m
+[0;32mI (190744) MAIN: Tensao: 1364 mV[0m
+[0;32mI (190754) MAIN: Corrente: 9.30 mA[0m
+[0;32mI (190754) MAIN: Porcentagem: 33.1 %[0m
+[0;32mI (190764) MAIN: MQTT enviado. ID: 26066[0m
+[0;32mI (191764) MAIN: -------------------------------[0m
+[0;32mI (191764) MAIN: SENSOR 1[0m
+[0;32mI (191764) MAIN: RAW: 947[0m
+[0;32mI (191764) MAIN: Tensao: 920 mV[0m
+[0;32mI (191764) MAIN: Corrente: 6.27 mA[0m
+[0;32mI (191764) MAIN: Porcentagem: 14.2 %[0m
+[0;32mI (191764) MAIN: -------------------------------[0m
+[0;32mI (191774) MAIN: SENSOR 2[0m
+[0;32mI (191774) MAIN: RAW: 1609[0m
+[0;32mI (191774) MAIN: Tensao: 1463 mV[0m
+[0;32mI (191784) MAIN: Corrente: 9.98 mA[0m
+[0;32mI (191784) MAIN: Porcentagem: 37.3 %[0m
+[0;32mI (191794) MAIN: MQTT enviado. ID: 3152[0m
+[0;32mI (192794) MAIN: -------------------------------[0m
+[0;32mI (192794) MAIN: SENSOR 1[0m
+[0;32mI (192794) MAIN: RAW: 2049[0m
+[0;32mI (192794) MAIN: Tensao: 1824 mV[0m
+[0;32mI (192794) MAIN: Corrente: 12.44 mA[0m
+[0;32mI (192794) MAIN: Porcentagem: 52.7 %[0m
+[0;32mI (192794) MAIN: -------------------------------[0m
+[0;32mI (192804) MAIN: SENSOR 2[0m
+[0;32mI (192804) MAIN: RAW: 2479[0m
+[0;32mI (192804) MAIN: Tensao: 2177 mV[0m
+[0;32mI (192814) MAIN: Corrente: 14.84 mA[0m
+[0;32mI (192814) MAIN: Porcentagem: 67.8 %[0m
+[0;32mI (192824) MAIN: MQTT enviado. ID: 26326[0m
+[0;32mI (193824) MAIN: -------------------------------[0m
+[0;32mI (193824) MAIN: SENSOR 1[0m
+[0;32mI (193824) MAIN: RAW: 2530[0m
+[0;32mI (193824) MAIN: Tensao: 2219 mV[0m
+[0;32mI (193824) MAIN: Corrente: 15.13 mA[0m
+[0;32mI (193824) MAIN: Porcentagem: 69.6 %[0m
+[0;32mI (193824) MAIN: -------------------------------[0m
+[0;32mI (193834) MAIN: SENSOR 2[0m
+[0;32mI (193834) MAIN: RAW: 2358[0m
+[0;32mI (193834) MAIN: Tensao: 2078 mV[0m
+[0;32mI (193844) MAIN: Corrente: 14.17 mA[0m
+[0;32mI (193844) MAIN: Porcentagem: 63.6 %[0m
+[0;32mI (193854) MAIN: MQTT enviado. ID: 62957[0m
+[0;32mI (194854) MAIN: -------------------------------[0m
+[0;32mI (194854) MAIN: SENSOR 1[0m
+[0;32mI (194854) MAIN: RAW: 1644[0m
+[0;32mI (194854) MAIN: Tensao: 1492 mV[0m
+[0;32mI (194854) MAIN: Corrente: 10.17 mA[0m
+[0;32mI (194854) MAIN: Porcentagem: 38.6 %[0m
+[0;32mI (194864) MAIN: -------------------------------[0m
+[0;32mI (194864) MAIN: SENSOR 2[0m
+[0;32mI (194864) MAIN: RAW: 1779[0m
+[0;32mI (194864) MAIN: Tensao: 1603 mV[0m
+[0;32mI (194874) MAIN: Corrente: 10.93 mA[0m
+[0;32mI (194874) MAIN: Porcentagem: 43.3 %[0m
+[0;32mI (194884) MAIN: MQTT enviado. ID: 10710[0m
+[0;32mI (195884) MAIN: -------------------------------[0m
+[0;32mI (195884) MAIN: SENSOR 1[0m
+[0;32mI (195884) MAIN: RAW: 1283[0m
+[0;32mI (195884) MAIN: Tensao: 1195 mV[0m
+[0;32mI (195884) MAIN: Corrente: 8.15 mA[0m
+[0;32mI (195884) MAIN: Porcentagem: 25.9 %[0m
+[0;32mI (195884) MAIN: -------------------------------[0m
+[0;32mI (195894) MAIN: SENSOR 2[0m
+[0;32mI (195894) MAIN: RAW: 1552[0m
+[0;32mI (195894) MAIN: Tensao: 1416 mV[0m
+[0;32mI (195904) MAIN: Corrente: 9.65 mA[0m
+[0;32mI (195904) MAIN: Porcentagem: 35.3 %[0m
+[0;32mI (195914) MAIN: MQTT enviado. ID: 13949[0m
+[0;32mI (196914) MAIN: -------------------------------[0m
+[0;32mI (196914) MAIN: SENSOR 1[0m
+[0;32mI (196914) MAIN: RAW: 1503[0m
+[0;32mI (196914) MAIN: Tensao: 1376 mV[0m
+[0;32mI (196914) MAIN: Corrente: 9.38 mA[0m
+[0;32mI (196914) MAIN: Porcentagem: 33.6 %[0m
+[0;32mI (196914) MAIN: -------------------------------[0m
+[0;32mI (196924) MAIN: SENSOR 2[0m
+[0;32mI (196924) MAIN: RAW: 1686[0m
+[0;32mI (196924) MAIN: Tensao: 1526 mV[0m
+[0;32mI (196934) MAIN: Corrente: 10.40 mA[0m
+[0;32mI (196934) MAIN: Porcentagem: 40.0 %[0m
+[0;32mI (196944) MAIN: MQTT enviado. ID: 28297[0m
+[0;32mI (197944) MAIN: -------------------------------[0m
+[0;32mI (197944) MAIN: SENSOR 1[0m
+[0;32mI (197944) MAIN: RAW: 2410[0m
+[0;32mI (197944) MAIN: Tensao: 2121 mV[0m
+[0;32mI (197944) MAIN: Corrente: 14.46 mA[0m
+[0;32mI (197944) MAIN: Porcentagem: 65.4 %[0m
+[0;32mI (197944) MAIN: -------------------------------[0m
+[0;32mI (197954) MAIN: SENSOR 2[0m
+[0;32mI (197954) MAIN: RAW: 2529[0m
+[0;32mI (197954) MAIN: Tensao: 2218 mV[0m
+[0;32mI (197964) MAIN: Corrente: 15.12 mA[0m
+[0;32mI (197964) MAIN: Porcentagem: 69.5 %[0m
+[0;32mI (197974) MAIN: MQTT enviado. ID: 13887[0m
+[0;32mI (198974) MAIN: -------------------------------[0m
+[0;32mI (198974) MAIN: SENSOR 1[0m
+[0;32mI (198974) MAIN: RAW: 2508[0m
+[0;32mI (198974) MAIN: Tensao: 2201 mV[0m
+[0;32mI (198974) MAIN: Corrente: 15.01 mA[0m
+[0;32mI (198974) MAIN: Porcentagem: 68.8 %[0m
+[0;32mI (198984) MAIN: -------------------------------[0m
+[0;32mI (198984) MAIN: SENSOR 2[0m
+[0;32mI (198984) MAIN: RAW: 2376[0m
+[0;32mI (198984) MAIN: Tensao: 2093 mV[0m
+[0;32mI (198994) MAIN: Corrente: 14.27 mA[0m
+[0;32mI (198994) MAIN: Porcentagem: 64.2 %[0m
+[0;32mI (199004) MAIN: MQTT enviado. ID: 28408[0m
+[0;32mI (200004) MAIN: -------------------------------[0m
+[0;32mI (200004) MAIN: SENSOR 1[0m
+[0;32mI (200004) MAIN: RAW: 1630[0m
+[0;32mI (200004) MAIN: Tensao: 1480 mV[0m
+[0;32mI (200004) MAIN: Corrente: 10.09 mA[0m
+[0;32mI (200004) MAIN: Porcentagem: 38.1 %[0m
+[0;32mI (200014) MAIN: -------------------------------[0m
+[0;32mI (200014) MAIN: SENSOR 2[0m
+[0;32mI (200014) MAIN: RAW: 1796[0m
+[0;32mI (200014) MAIN: Tensao: 1617 mV[0m
+[0;32mI (200024) MAIN: Corrente: 11.02 mA[0m
+[0;32mI (200024) MAIN: Porcentagem: 43.9 %[0m
+[0;32mI (200034) MAIN: MQTT enviado. ID: 56452[0m
+[0;32mI (201034) MAIN: -------------------------------[0m
+[0;32mI (201034) MAIN: SENSOR 1[0m
+[0;32mI (201034) MAIN: RAW: 1182[0m
+[0;32mI (201034) MAIN: Tensao: 1112 mV[0m
+[0;32mI (201034) MAIN: Corrente: 7.58 mA[0m
+[0;32mI (201034) MAIN: Porcentagem: 22.4 %[0m
+[0;32mI (201034) MAIN: -------------------------------[0m
+[0;32mI (201044) MAIN: SENSOR 2[0m
+[0;32mI (201044) MAIN: RAW: 1677[0m
+[0;32mI (201044) MAIN: Tensao: 1519 mV[0m
+[0;32mI (201054) MAIN: Corrente: 10.36 mA[0m
+[0;32mI (201054) MAIN: Porcentagem: 39.7 %[0m
+[0;32mI (201064) MAIN: MQTT enviado. ID: 10649[0m
+[0;32mI (202064) MAIN: -------------------------------[0m
+[0;32mI (202064) MAIN: SENSOR 1[0m
+[0;32mI (202064) MAIN: RAW: 2202[0m
+[0;32mI (202064) MAIN: Tensao: 1950 mV[0m
+[0;32mI (202064) MAIN: Corrente: 13.30 mA[0m
+[0;32mI (202064) MAIN: Porcentagem: 58.1 %[0m
+[0;32mI (202074) MAIN: -------------------------------[0m
+[0;32mI (202074) MAIN: SENSOR 2[0m
+[0;32mI (202074) MAIN: RAW: 2383[0m
+[0;32mI (202074) MAIN: Tensao: 2098 mV[0m
+[0;32mI (202084) MAIN: Corrente: 14.30 mA[0m
+[0;32mI (202084) MAIN: Porcentagem: 64.4 %[0m
+[0;32mI (202094) MAIN: MQTT enviado. ID: 43626[0m
+[0;32mI (203094) MAIN: -------------------------------[0m
+[0;32mI (203094) MAIN: SENSOR 1[0m
+[0;32mI (203094) MAIN: RAW: 2864[0m
+[0;32mI (203094) MAIN: Tensao: 2493 mV[0m
+[0;32mI (203094) MAIN: Corrente: 17.00 mA[0m
+[0;32mI (203094) MAIN: Porcentagem: 81.2 %[0m
+[0;32mI (203104) MAIN: -------------------------------[0m
+[0;32mI (203104) MAIN: SENSOR 2[0m
+[0;32mI (203104) MAIN: RAW: 2252[0m
+[0;32mI (203104) MAIN: Tensao: 1991 mV[0m
+[0;32mI (203114) MAIN: Corrente: 13.57 mA[0m
+[0;32mI (203114) MAIN: Porcentagem: 59.8 %[0m
+[0;32mI (203124) MAIN: MQTT enviado. ID: 35577[0m
+[0;32mI (204124) MAIN: -------------------------------[0m
+[0;32mI (204124) MAIN: SENSOR 1[0m
+[0;32mI (204124) MAIN: RAW: 2803[0m
+[0;32mI (204124) MAIN: Tensao: 2443 mV[0m
+[0;32mI (204124) MAIN: Corrente: 16.66 mA[0m
+[0;32mI (204124) MAIN: Porcentagem: 79.1 %[0m
+[0;32mI (204134) MAIN: -------------------------------[0m
+[0;32mI (204134) MAIN: SENSOR 2[0m
+[0;32mI (204134) MAIN: RAW: 2710[0m
+[0;32mI (204144) MAIN: Tensao: 2367 mV[0m
+[0;32mI (204144) MAIN: Corrente: 16.14 mA[0m
+[0;32mI (204144) MAIN: Porcentagem: 75.9 %[0m
+[0;32mI (204154) MAIN: MQTT enviado. ID: 44286[0m

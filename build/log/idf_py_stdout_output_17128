@@ -1,0 +1,666 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+ets Jul 29 ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a4bch ( 42172) map[0m
+[0;32mI (101) esp_image: segment 1: paddr=0001a4e4 vaddr=3ffb0000 size=02b78h ( 11128) load[0m
+[0;32mI (106) esp_image: segment 2: paddr=0001d064 vaddr=40080000 size=02fb4h ( 12212) load[0m
+[0;32mI (111) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=10bech ( 68588) map[0m
+[0;32mI (137) esp_image: segment 4: paddr=00030c14 vaddr=40082fb4 size=083f8h ( 33784) load[0m
+[0;32mI (151) esp_image: segment 5: paddr=00039014 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (157) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (157) boot: Disabling RNG early entropy source...[0m
+[0;32mI (169) cpu_start: Multicore app[0m
+[0;32mI (177) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (178) cpu_start: Pro cpu start user code[0m
+[0;32mI (178) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (180) app_init: Application information:[0m
+[0;32mI (183) app_init: Project name:     app-template[0m
+[0;32mI (188) app_init: App version:      1[0m
+[0;32mI (191) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (196) app_init: ELF file SHA256:  ab382a4ca...[0m
+[0;32mI (200) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (204) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (208) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (212) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (216) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (222) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (227) heap_init: At 3FFB3600 len 0002CA00 (178 KiB): DRAM[0m
+[0;32mI (232) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (238) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (243) heap_init: At 4008B3AC len 00014C54 (83 KiB): IRAM[0m
+[0;32mI (250) spi_flash: detected chip: generic[0m
+[0;32mI (252) spi_flash: flash io: dio[0m
+[0;33mW (255) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (269) main_task: Started on CPU0[0m
+[0;32mI (269) main_task: Calling app_main()[0m
+[0;32mI (269) MAIN: ================================[0m
+[0;32mI (269) MAIN: TESTE DE TEMPERATURA E UMIDADE[0m
+[0;32mI (279) MAIN: SHT30 - ENDERECO 0x44[0m
+[0;32mI (279) MAIN: ================================[0m
+[0;32mI (289) MAIN: Barramento I2C iniciado[0m
+[0;32mI (289) MAIN: SDA: GPIO26[0m
+[0;32mI (289) MAIN: SCL: GPIO25[0m
+[0;32mI (289) MAIN: SHT30 configurado no endereco 0x44[0m
+[0;32mI (299) MAIN: Iniciando leituras...[0m
+[1;31mE (299) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (2309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (2309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (4309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (4309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (6309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (6309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (8309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (8309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (10309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (10309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (12309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (12309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (14309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (14309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (16309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (16309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (18309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (18309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (20309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (20309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (22309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (22309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (24309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (24309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (26309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (26309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (28309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (28309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (30309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (30309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (32309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (32309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (34309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (34309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (36309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (36309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (38309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (38309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (40309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (40309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (42309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (42309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (44309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (44309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (46309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (46309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (48309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (48309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (50309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (50309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (52309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (52309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (54309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (54309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (56309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (56309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (58309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (58309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (60309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (60309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (62309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (62309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (64309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (64309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (66309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (66309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (68309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (68309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (70309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (70309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (72309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (72309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (75309) i2c.master: I2C software timeout[0m
+[1;31mE (75309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (75309) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (77309) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (77309) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (77309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (77309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (79319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (79319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (81319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (81319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (83319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (83319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (85319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (85319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (87319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (87319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (89319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (89319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (91319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (91319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (93319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (93319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (95319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (95319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (97319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (97319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (99319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (99319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (101319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (101319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (103319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (103319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (105319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (105319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (107319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (107319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (109319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (109319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (111319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (111319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (113319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (113319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (116319) i2c.master: I2C software timeout[0m
+[1;31mE (116319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (116319) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (118319) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (118319) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (118319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (118319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (120329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (120329) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (122329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (122329) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (124329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (124329) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (126329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (126329) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (128329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (128329) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (131329) i2c.master: I2C software timeout[0m
+[1;31mE (131329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (131329) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (133329) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (133329) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (133329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (133329) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (135339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (135339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (138339) i2c.master: I2C software timeout[0m
+[1;31mE (138339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (138339) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (140339) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (140339) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (140339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (140339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (142349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (142349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (144349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (144349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (146349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (146349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (148349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (148349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (150349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (150349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (152349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (152349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (154349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (154349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (156349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (156349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (158349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (158349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (160349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (160349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (162349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (162349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (164349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (164349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (167359) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (167359) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (167359) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (167359) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (167369) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (169369) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (169369) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (169369) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (169369) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (171379) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (171379) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (173379) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (173379) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (175379) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (175379) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (178379) i2c.master: I2C software timeout[0m
+[1;31mE (178379) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (178379) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (180379) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (180379) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (180379) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (180379) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (182389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (182389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (184389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (184389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (186389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (186389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (188389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (188389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (190389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (190389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (192389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (192389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (194389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (194389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (196389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (196389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (198389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (198389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (200389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (200389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (202389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (202389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (204389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (204389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (206389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (206389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (208389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (208389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (210389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (210389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (212389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (212389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (214389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (214389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (216389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (216389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (218389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (218389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (220389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (220389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (222389) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (222389) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (225399) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (225399) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (225399) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (225399) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (225409) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (227409) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (227409) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (227409) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (227409) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (229419) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (229419) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (231419) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (231419) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (233419) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (233419) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (235419) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (235419) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (237419) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (237419) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (239419) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (239419) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (242429) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (242429) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (242429) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (242429) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (242439) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (244439) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (244439) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (244439) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (244439) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (246449) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (246449) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (249449) i2c.master: I2C software timeout[0m
+[1;31mE (249449) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (249449) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (251449) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (251449) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (251449) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (251449) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (253459) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (253459) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (256459) i2c.master: I2C software timeout[0m
+[1;31mE (256459) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (256459) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (258459) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (258459) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (258459) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (258459) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (260469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (260469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (262469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (262469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (264469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (264469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (266469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (266469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (268469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (268469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (270469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (270469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (272469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (272469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (274469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (274469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (276469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (276469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (278469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (278469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (280469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (280469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (282469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (282469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (284469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (284469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (286469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (286469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (288469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (288469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (290469) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (290469) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (293479) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (293479) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (293479) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (293479) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (293489) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (295489) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (295489) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (295489) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (295489) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (297499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (297499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (299499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (299499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (301499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (301499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (303499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (303499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (305499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (305499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (307499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (307499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (309499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (309499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (311499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (311499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (313499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (313499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (315499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (315499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (317499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (317499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (319499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (319499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (321499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (321499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (323499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (323499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (325499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (325499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (327499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (327499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (329499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (329499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (331499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (331499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (333499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (333499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (335499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (335499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (337499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (337499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (339499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (339499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (341499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (341499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (343499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (343499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (345499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (345499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (347499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (347499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (349499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (349499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (351499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (351499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (353499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (353499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (355499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (355499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (357499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (357499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (359499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (359499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (361499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (361499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (363499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (363499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (365499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (365499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (367499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (367499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (369499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (369499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (371499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (371499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (373499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (373499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (375499) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (375499) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (378509) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (378509) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (378509) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (378509) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (378519) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (380519) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (380519) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (380519) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (380519) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (382529) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (382529) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (384529) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (384529) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (387539) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (387539) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (387539) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (387539) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (387549) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (389549) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (389549) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (389549) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (389549) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (391559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (391559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (393559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (393559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (395559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (395559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (397559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (397559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (399559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (399559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (401559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (401559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (403559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (403559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (405559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (405559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (407559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (407559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (409559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (409559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (411559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (411559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (413559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (413559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (415559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (415559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (417559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (417559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (419559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (419559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (421559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (421559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (423559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (423559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (425559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (425559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (427559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (427559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (429559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (429559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (431559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (431559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (433559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (433559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (435559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (435559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (437559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (437559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (439559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (439559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (441559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (441559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (443559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (443559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (445559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (445559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (447559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (447559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (449559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (449559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (451559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (451559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (453559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (453559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (455559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (455559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (457559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (457559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (459559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (459559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (461559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (461559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (463559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (463559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (465559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (465559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (467559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (467559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (469559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (469559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (471559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (471559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (473559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (473559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (475559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (475559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (477559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (477559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (479559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (479559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (481559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (481559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (484559) i2c.master: I2C software timeout[0m
+[1;31mE (484559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (484559) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (486559) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (486559) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (486559) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (486559) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (488569) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (488569) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (491569) i2c.master: I2C software timeout[0m
+[1;31mE (491569) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (491569) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (493569) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (493569) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (493569) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (493569) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (495579) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (495579) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (497579) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (497579) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (500579) i2c.master: I2C software timeout[0m
+[1;31mE (500579) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (500579) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (502579) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[0;33mW (502579) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[1;31mE (502579) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (502579) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (504589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (504589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (506589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (506589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (508589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (508589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (510589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (510589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (512589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (512589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (514589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (514589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (516589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (516589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (518589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (518589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (520589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (520589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (522589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (522589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (524589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (524589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (526589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (526589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (528589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (528589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (530589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (530589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (532589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (532589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (534589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (534589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (536589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (536589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (538589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (538589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (540589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (540589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (542589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (542589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (544589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (544589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (546589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (546589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (548589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (548589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (550589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (550589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (552589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (552589) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (554589) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (554589) MAIN: Falha na leitura do SHT30![0m

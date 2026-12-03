@@ -1,0 +1,169 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ec0ch (125964) map[0m
+[0;32mI (116) esp_image: segment 1: paddr=0002ec34 vaddr=3ffb0000 size=013e4h (  5092) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=96ac8h (617160) map[0m
+[0;32mI (339) esp_image: segment 3: paddr=000c6af0 vaddr=3ffb13e4 size=032c0h ( 12992) load[0m
+[0;32mI (345) esp_image: segment 4: paddr=000c9db8 vaddr=40080000 size=15c90h ( 89232) load[0m
+[0;32mI (382) esp_image: segment 5: paddr=000dfa50 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (393) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (393) boot: Disabling RNG early entropy source...[0m
+[0;32mI (403) cpu_start: Multicore app[0m
+[0;32mI (412) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (412) cpu_start: Pro cpu start user code[0m
+[0;32mI (412) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (414) app_init: Application information:[0m
+[0;32mI (418) app_init: Project name:     app-template[0m
+[0;32mI (422) app_init: App version:      1[0m
+[0;32mI (425) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (430) app_init: ELF file SHA256:  317470865...[0m
+[0;32mI (435) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (438) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (442) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (446) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (450) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (456) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (461) heap_init: At 3FFB9308 len 00026CF8 (155 KiB): DRAM[0m
+[0;32mI (467) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (472) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (478) heap_init: At 40095C90 len 0000A370 (40 KiB): IRAM[0m
+[0;32mI (485) spi_flash: detected chip: generic[0m
+[0;32mI (487) spi_flash: flash io: dio[0m
+[0;33mW (489) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (504) main_task: Started on CPU0[0m
+[0;32mI (504) main_task: Calling app_main()[0m
+[0;32mI (504) MAIN: Barramento I2C iniciado![0m
+[0;32mI (504) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[0;33mW (514) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (514) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (524) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (534) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (534) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (584) wifi:wifi driver task: 3ffc2484, prio:23, stack:6656, core=0[0m
+[0;32mI (594) wifi:wifi firmware version: e12a754[0m
+[0;32mI (594) wifi:wifi certification version: v7.0[0m
+[0;32mI (594) wifi:config NVS flash: enabled[0m
+[0;32mI (594) wifi:config nano formatting: disabled[0m
+[0;32mI (604) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (604) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (604) wifi:Init management short buffer num: 32[0m
+[0;32mI (614) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (614) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (624) wifi:Init static rx buffer num: 10[0m
+[0;32mI (624) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi_init: rx ba win: 6[0m
+[0;32mI (634) wifi_init: accept mbox: 6[0m
+[0;32mI (634) wifi_init: tcpip mbox: 32[0m
+[0;32mI (634) wifi_init: udp mbox: 6[0m
+[0;32mI (644) wifi_init: tcp mbox: 6[0m
+[0;32mI (644) wifi_init: tcp tx win: 5760[0m
+[0;32mI (644) wifi_init: tcp rx win: 5760[0m
+[0;32mI (654) wifi_init: tcp mss: 1440[0m
+[0;32mI (654) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (654) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (664) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (674) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (764) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (764) wifi:enable tsf[0m
+[0;32mI (784) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (784) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1444) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1484) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1514) wifi:connected with CLIP-2.4GHZ, aid = 4, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (1514) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -56, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (1524) wifi:pm start, type: 1[0m
+
+[0;32mI (1524) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1554) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (1564) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1904) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (2584) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (2584) WIFI: Conectado! IP: 172.16.1.157[0m
+[0;32mI (2584) WIFI: Wi-Fi conectado com sucesso![0m
+[0;32mI (2584) MAIN: Sistema conectado ao Wi-Fi![0m
+[0;32mI (2594) WEBSERVER: Servidor HTTP iniciado![0m
+[0;32mI (2594) WEBSERVER: Pagina principal: /[0m
+[0;32mI (2594) WEBSERVER: Dados dos sensores: /dados[0m
+[0;32mI (2604) MAIN: Servidor web iniciado![0m
+[0;32mI (2604) main_task: Returned from app_main()[0m
+[0;32mI (5544) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[0;33mW (5544) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (5544) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (5544) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (5554) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (5564) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (10564) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (10564) MAIN: Falha no teste I2C: ESP_ERR_NOT_FOUND[0m
+[0;32mI (15564) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (15564) MAIN: Falha no teste I2C: ESP_ERR_NOT_FOUND[0m
+[0;32mI (20564) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (21564) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (21564) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (26564) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (27564) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (27564) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (32564) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (33564) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (33564) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (38564) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (38564) i2c.master: I2C transaction timeout detected[0m
+[1;31mE (38564) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (38574) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (43574) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[0;33mW (43574) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (43574) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (43574) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (43584) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (43594) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (48594) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (48594) MAIN: Falha no teste I2C: ESP_ERR_NOT_FOUND[0m
+[0;32mI (53594) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (53594) MAIN: Falha no teste I2C: ESP_ERR_NOT_FOUND[0m
+[0;32mI (58594) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (58594) MAIN: Falha no teste I2C: ESP_ERR_NOT_FOUND[0m
+[0;32mI (63594) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (63594) MAIN: Falha no teste I2C: ESP_ERR_NOT_FOUND[0m
+[0;32mI (68594) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (68594) MAIN: Falha no teste I2C: ESP_ERR_NOT_FOUND[0m
+[0;32mI (73594) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (74604) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (74604) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (74604) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (74604) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (74614) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (79624) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (79624) MAIN: Falha no teste I2C: ESP_ERR_NOT_FOUND[0m
+[0;32mI (84624) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (85634) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (85634) i2c.common: GPIO 21 is not usable, maybe conflict with others[0m
+[0;33mW (85634) i2c.common: GPIO 22 is not usable, maybe conflict with others[0m
+[1;31mE (85634) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (85644) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (90654) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (91654) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (91654) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (96654) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (97654) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (97654) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (102654) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (103654) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (103654) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (108654) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (109654) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (109654) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m
+[0;32mI (114654) MAIN: Testando dispositivo I2C no endereco 0x40...[0m
+[1;31mE (115654) i2c.master: probe device timeout. Please check if xfer_timeout_ms and pull-ups are correctly set up[0m
+[1;31mE (115654) MAIN: Falha no teste I2C: ESP_ERR_TIMEOUT[0m

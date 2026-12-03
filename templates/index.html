@@ -1,0 +1,1386 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLIP IND - Monitoramento</title>
+
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+:root {
+    --fundo:#101923;
+    --painel:#172633;
+    --borda:#294254;
+    --azul:#7CCBFF;
+    --azul2:#579bff;
+    --laranja:#FFB66E;
+    --texto:#e8f1f8;
+    --cinza:#91a6b7;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    background:var(--fundo);
+    color:var(--texto);
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+.container {
+    width:94%;
+    max-width:1500px;
+    margin:auto;
+    padding:25px 0 40px;
+}
+
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-bottom:28px;
+}
+
+.logo {
+    font-size:27px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.logo span {
+    color:var(--azul);
+}
+
+.status {
+    display:flex;
+    align-items:center;
+    gap:9px;
+    padding:10px 15px;
+    border:1px solid var(--borda);
+    border-radius:8px;
+    background:var(--painel);
+    color:var(--cinza);
+    font-size:12px;
+}
+
+.indicador {
+    width:9px;
+    height:9px;
+    border-radius:50%;
+    background:#e05252;
+}
+
+.status.online .indicador {
+    background:var(--azul);
+    box-shadow:0 0 8px var(--azul);
+}
+
+.titulo {
+    color:var(--azul);
+    font-size:17px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.sensores {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.sensor-card,.painel {
+    background:var(--painel);
+    border:1px solid var(--borda);
+    border-radius:12px;
+    padding:22px;
+}
+
+.sensor-card {
+    position:relative;
+    overflow:hidden;
+}
+
+.sensor-card::before {
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    height:3px;
+    width:100%;
+    background:var(--azul);
+}
+
+.sensor-card h3 {
+    color:var(--cinza);
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.medicoes {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.medicao {
+    background:#101d29;
+    border:1px solid var(--borda);
+    border-radius:9px;
+    padding:17px;
+}
+
+.medicao .nome {
+    color:var(--cinza);
+    font-size:12px;
+    margin-bottom:10px;
+}
+
+.medicao .valor {
+    font-size:36px;
+    font-weight:bold;
+    white-space:nowrap;
+}
+
+.medicao.umidade .valor {
+    color:var(--azul);
+}
+
+.medicao.temperatura .valor {
+    color:var(--laranja);
+}
+
+.medicao .unidade {
+    color:var(--cinza);
+    font-size:13px;
+    margin-left:3px;
+}
+
+.detalhes {
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:15px;
+    padding-top:12px;
+    border-top:1px solid var(--borda);
+}
+
+.detalhe {
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+}
+
+.detalhe small {
+    color:var(--cinza);
+    font-size:11px;
+}
+
+.detalhe strong {
+    font-size:14px;
+}
+
+.painel {
+    margin-bottom:22px;
+}
+
+.cabecalho-painel {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:18px;
+}
+
+.cabecalho-painel .titulo {
+    margin:0;
+}
+
+.controles {
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:16px;
+}
+
+.controle {
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.controle label {
+    font-size:11px;
+    color:var(--cinza);
+}
+
+select,input {
+    background:#101923;
+    color:var(--texto);
+    border:1px solid var(--borda);
+    border-radius:7px;
+    padding:9px 10px;
+    outline:none;
+    min-height:36px;
+}
+
+select:focus,input:focus {
+    border-color:var(--azul);
+}
+
+input[type="color"] {
+    width:48px;
+    padding:3px;
+    cursor:pointer;
+}
+
+.grafico-container {
+    height:330px;
+    position:relative;
+    width:100%;
+}
+
+.legendas {
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:12px;
+    color:var(--cinza);
+    font-size:12px;
+}
+
+.legenda-item {
+    display:flex;
+    align-items:center;
+    gap:7px;
+}
+
+.legenda-cor {
+    width:18px;
+    height:3px;
+    border-radius:4px;
+}
+
+.historico-controles {
+    display:flex;
+    align-items:end;
+    flex-wrap:wrap;
+    gap:13px;
+}
+
+.campo {
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+}
+
+.campo label {
+    color:var(--cinza);
+    font-size:11px;
+}
+
+button {
+    background:#1b5b82;
+    color:white;
+    border:1px solid var(--azul);
+    border-radius:7px;
+    padding:10px 15px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.2s;
+}
+
+button:hover {
+    background:#247eaf;
+    transform:translateY(-1px);
+}
+
+.btn-secundario {
+    background:#24394a;
+    border-color:#47647b;
+}
+
+.btn-pdf {
+    background:#176B9B;
+    border-color:var(--azul);
+}
+
+.btn-csv {
+    background:#214d69;
+    border-color:var(--azul2);
+}
+
+.mensagem {
+    color:var(--cinza);
+    font-size:12px;
+    margin-top:14px;
+}
+
+footer {
+    color:#62798b;
+    text-align:center;
+    font-size:12px;
+    padding:15px;
+}
+
+@media(max-width:800px) {
+    .sensores {
+        grid-template-columns:1fr;
+    }
+
+    .medicao .valor {
+        font-size:30px;
+    }
+
+    .grafico-container {
+        height:270px;
+    }
+}
+
+@media(max-width:480px) {
+    .container {
+        width:96%;
+    }
+
+    .sensor-card,.painel {
+        padding:15px;
+    }
+
+    .medicoes {
+        gap:8px;
+    }
+
+    .medicao {
+        padding:12px;
+    }
+
+    .medicao .valor {
+        font-size:25px;
+    }
+
+    .controles {
+        align-items:flex-start;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo">CLIP <span>IND</span></div>
+
+    <div class="status" id="status">
+        <div class="indicador"></div>
+        <span id="statusTexto">Aguardando conexão...</span>
+    </div>
+</header>
+
+<div class="titulo">MONITORAMENTO DOS SENSORES</div>
+
+<section class="sensores">
+
+    <!-- SENSOR 01 -->
+
+    <div class="sensor-card">
+        <h3>SENSOR 01</h3>
+
+        <div class="medicoes">
+
+            <div class="medicao umidade">
+                <div class="nome">UMIDADE</div>
+                <span class="valor" id="s1_rh">--</span>
+                <span class="unidade">%RH</span>
+
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <small>TENSÃO</small>
+                        <strong id="s1_rh_v">-- V</strong>
+                    </div>
+                    <div class="detalhe">
+                        <small>CORRENTE</small>
+                        <strong id="s1_rh_ma">-- mA</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="medicao temperatura">
+                <div class="nome">TEMPERATURA</div>
+                <span class="valor" id="s1_temp">--</span>
+                <span class="unidade">°C</span>
+
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <small>TENSÃO</small>
+                        <strong id="s1_temp_v">-- V</strong>
+                    </div>
+                    <div class="detalhe">
+                        <small>CORRENTE</small>
+                        <strong id="s1_temp_ma">-- mA</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- SENSOR 02 -->
+
+    <div class="sensor-card">
+        <h3>SENSOR 02</h3>
+
+        <div class="medicoes">
+
+            <div class="medicao umidade">
+                <div class="nome">UMIDADE</div>
+                <span class="valor" id="s2_rh">--</span>
+                <span class="unidade">%RH</span>
+
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <small>TENSÃO</small>
+                        <strong id="s2_rh_v">-- V</strong>
+                    </div>
+                    <div class="detalhe">
+                        <small>CORRENTE</small>
+                        <strong id="s2_rh_ma">-- mA</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="medicao temperatura">
+                <div class="nome">TEMPERATURA</div>
+                <span class="valor" id="s2_temp">--</span>
+                <span class="unidade">°C</span>
+
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <small>TENSÃO</small>
+                        <strong id="s2_temp_v">-- V</strong>
+                    </div>
+                    <div class="detalhe">
+                        <small>CORRENTE</small>
+                        <strong id="s2_temp_ma">-- mA</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- SENSOR 03 -->
+
+    <!-- SENSOR 03 -->
+
+    <div class="sensor-card">
+        <h3>SENSOR 03</h3>
+
+        <div class="medicoes">
+
+            <div class="medicao umidade">
+                <div class="nome">UMIDADE</div>
+                <span class="valor" id="s3_rh">--</span>
+                <span class="unidade">%RH</span>
+
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <small>TENSÃO</small>
+                        <strong id="s3_rh_v">-- V</strong>
+                    </div>
+                    <div class="detalhe">
+                        <small>CORRENTE</small>
+                        <strong id="s3_rh_ma">-- mA</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="medicao temperatura">
+                <div class="nome">TEMPERATURA</div>
+                <span class="valor" id="s3_temp">--</span>
+                <span class="unidade">°C</span>
+
+                <div class="detalhes">
+                    <div class="detalhe">
+                        <small>TENSÃO</small>
+                        <strong id="s3_temp_v">-- V</strong>
+                    </div>
+                    <div class="detalhe">
+                        <small>CORRENTE</small>
+                        <strong id="s3_temp_ma">-- mA</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- GRÁFICO 1 -->
+
+<section class="painel">
+
+    <div class="cabecalho-painel">
+        <div class="titulo">GRÁFICO 01</div>
+    </div>
+
+    <div class="controles">
+
+        <div class="controle">
+            <label>GRANDEZA</label>
+            <select id="tipoGrafico1">
+                <option value="umidade">Umidade (%RH)</option>
+                <option value="temperatura">Temperatura (°C)</option>
+            </select>
+        </div>
+
+        <div class="controle">
+            <label>INTERVALO</label>
+            <select id="intervalo1">
+                <option value="1000">1 segundo</option>
+                <option value="30000">30 segundos</option>
+                <option value="60000">1 minuto</option>
+            </select>
+        </div>
+
+        <div class="controle">
+            <label>COR SENSOR 01</label>
+            <input type="color" id="cor1_sensor1" value="#7CCBFF">
+        </div>
+
+        <div class="controle">
+            <label>COR SENSOR 02</label>
+            <input type="color" id="cor1_sensor2" value="#579BFF">
+        </div>
+
+        <div class="controle">
+            <label>COR SENSOR 03</label>
+            <input type="color" id="cor1_sensor3" value="#FFB66E">
+        </div>
+
+    </div>
+
+    <div class="grafico-container">
+        <canvas id="grafico1"></canvas>
+    </div>
+
+    <div class="legendas">
+        <div class="legenda-item">
+            <div class="legenda-cor" id="legenda1a" style="background:#7CCBFF"></div>
+            Sensor 01
+        </div>
+        <div class="legenda-item">
+            <div class="legenda-cor" id="legenda1b" style="background:#579BFF"></div>
+            Sensor 02
+        </div>
+        <div class="legenda-item">
+            <div class="legenda-cor" id="legenda1c" style="background:#FFB66E"></div>
+            Sensor 03
+        </div>
+    </div>
+
+    <div class="mensagem" id="msgGrafico1">Aguardando medições...</div>
+
+</section>
+
+
+<!-- GRÁFICO 2 -->
+
+<section class="painel">
+
+    <div class="cabecalho-painel">
+        <div class="titulo">GRÁFICO 02</div>
+    </div>
+
+    <div class="controles">
+
+        <div class="controle">
+            <label>GRANDEZA</label>
+            <select id="tipoGrafico2">
+                <option value="temperatura">Temperatura (°C)</option>
+                <option value="umidade">Umidade (%RH)</option>
+            </select>
+        </div>
+
+        <div class="controle">
+            <label>INTERVALO</label>
+            <select id="intervalo2">
+                <option value="1000">1 segundo</option>
+                <option value="30000">30 segundos</option>
+                <option value="60000">1 minuto</option>
+            </select>
+        </div>
+
+        <div class="controle">
+            <label>COR SENSOR 01</label>
+            <input type="color" id="cor2_sensor1" value="#7CCBFF">
+        </div>
+
+        <div class="controle">
+            <label>COR SENSOR 02</label>
+            <input type="color" id="cor2_sensor2" value="#579BFF">
+        </div>
+
+        <div class="controle">
+            <label>COR SENSOR 03</label>
+            <input type="color" id="cor2_sensor3" value="#FFB66E">
+        </div>
+
+    </div>
+
+    <div class="grafico-container">
+        <canvas id="grafico2"></canvas>
+    </div>
+
+    <div class="legendas">
+        <div class="legenda-item">
+            <div class="legenda-cor" id="legenda2a" style="background:#7CCBFF"></div>
+            Sensor 01
+        </div>
+        <div class="legenda-item">
+            <div class="legenda-cor" id="legenda2b" style="background:#579BFF"></div>
+            Sensor 02
+        </div>
+        <div class="legenda-item">
+            <div class="legenda-cor" id="legenda2c" style="background:#FFB66E"></div>
+            Sensor 03
+        </div>
+    </div>
+
+    <div class="mensagem" id="msgGrafico2">Aguardando medições...</div>
+
+</section>
+
+
+<!-- HISTÓRICO -->
+
+<section class="painel">
+
+    <div class="titulo">HISTÓRICO DE MEDIÇÕES</div>
+
+    <div class="historico-controles">
+
+        <div class="campo">
+            <label>DATA/HORA INICIAL</label>
+            <input type="datetime-local" id="dataInicio">
+        </div>
+
+        <div class="campo">
+            <label>DATA/HORA FINAL</label>
+            <input type="datetime-local" id="dataFim">
+        </div>
+
+        <button onclick="consultarHistorico()">Consultar histórico</button>
+        <button class="btn-secundario" onclick="voltarTempoReal()">Voltar ao tempo real</button>
+
+        <button class="btn-csv" onclick="exportarCSV()">Exportar CSV</button>
+        <button class="btn-pdf" onclick="exportarPDF()">Exportar PDF</button>
+
+    </div>
+
+    <div class="mensagem" id="mensagemHistorico">
+        Selecione o período para consultar as medições.
+    </div>
+
+</section>
+
+<footer>CLIP IND | Sistema de Monitoramento</footer>
+
+</div>
+
+
+<script>
+
+// =====================================================
+// CONEXÃO
+// =====================================================
+
+const socket = io();
+
+const statusElemento = document.getElementById("status");
+const statusTexto = document.getElementById("statusTexto");
+
+socket.on("connect", () => {
+    statusElemento.classList.add("online");
+    statusTexto.textContent = "SERVIDOR CONECTADO";
+});
+
+socket.on("disconnect", () => {
+    statusElemento.classList.remove("online");
+    statusTexto.textContent = "DESCONECTADO";
+});
+
+
+// =====================================================
+// ESTADO
+// =====================================================
+
+let ultimaMedicao = null;
+let modoHistorico = false;
+
+let temporizadores = [null, null];
+
+const MAX_PONTOS = 500;
+
+const historicoLive = {
+    labels: [],
+    rh1: [],
+    rh2: [],
+    temp1: [],
+    temp2: []
+};
+
+
+// =====================================================
+// FUNÇÕES DE FORMATAÇÃO
+// =====================================================
+
+function numero(valor) {
+    if (valor === null || valor === undefined || valor === "") {
+        return null;
+    }
+
+    const n = Number(valor);
+    return Number.isFinite(n) ? n : null;
+}
+
+function formatar(valor) {
+    const n = numero(valor);
+    return n === null ? "--" : n.toFixed(2);
+}
+
+// Umidade: sem casas decimais.
+function formatarUmidade(valor) {
+    const n = numero(valor);
+    return n === null
+        ? "--"
+        : new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(n);
+}
+
+// Temperatura: exatamente uma casa decimal.
+function formatarTemperatura(valor) {
+    const n = numero(valor);
+    return n === null
+        ? "--"
+        : new Intl.NumberFormat("pt-BR", {
+            minimumFractionDigits: 1,
+            maximumFractionDigits: 1
+        }).format(n);
+}
+
+function horarioAtual() {
+    return new Date().toLocaleTimeString("pt-BR");
+}
+
+function obterCanal(dados, sensor, tipo) {
+    return dados?.["sensor" + sensor]?.[tipo] || {};
+}
+
+
+// =====================================================
+// ATUALIZAR OS BLOCOS DOS SENSORES
+// =====================================================
+
+function atualizarBloco(sensor, dados) {
+
+    const rh = obterCanal(dados, sensor, "umidade");
+    const temp = obterCanal(dados, sensor, "temperatura");
+
+    document.getElementById(`s${sensor}_rh`).textContent =
+        formatarUmidade(rh.porcentagem);
+
+    document.getElementById(`s${sensor}_rh_v`).textContent =
+        formatar(rh.tensao_v) + " V";
+
+    document.getElementById(`s${sensor}_rh_ma`).textContent =
+        formatar(rh.corrente_ma) + " mA";
+
+    document.getElementById(`s${sensor}_temp`).textContent =
+        formatarTemperatura(temp.temperatura_c);
+
+    document.getElementById(`s${sensor}_temp_v`).textContent =
+        formatar(temp.tensao_v) + " V";
+
+    document.getElementById(`s${sensor}_temp_ma`).textContent =
+        formatar(temp.corrente_ma) + " mA";
+}
+
+
+// =====================================================
+// CONFIGURAÇÃO DOS GRÁFICOS
+// =====================================================
+
+function criarGrafico(id, cor1, cor2, cor3) {
+
+    return new Chart(document.getElementById(id), {
+
+        type: "line",
+
+        data: {
+            labels: [],
+
+            datasets: [
+                {
+                    label: "Sensor 01",
+                    data: [],
+                    borderColor: cor1,
+                    backgroundColor: cor1 + "20",
+                    borderWidth: 2,
+                    pointRadius: 2,
+                    pointHoverRadius: 5,
+                    tension: 0.2,
+                    spanGaps: true
+                },
+                {
+                    label: "Sensor 02",
+                    data: [],
+                    borderColor: cor2,
+                    backgroundColor: cor2 + "20",
+                    borderWidth: 2,
+                    pointRadius: 2,
+                    pointHoverRadius: 5,
+                    tension: 0.2,
+                    spanGaps: true
+                },
+                {
+                    label: "Sensor 03",
+                    data: [],
+                    borderColor: cor3,
+                    backgroundColor: cor3 + "20",
+                    borderWidth: 2,
+                    pointRadius: 2,
+                    pointHoverRadius: 5,
+                    tension: 0.2,
+                    spanGaps: true
+                }
+            ]
+        },
+
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            animation: false,
+
+            interaction: {
+                intersect: false,
+                mode: "index"
+            },
+
+            plugins: {
+                legend: {
+                    display: false
+                },
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            const numeroGrafico = context.chart.canvas.id === "grafico1" ? 1 : 2;
+                            const tipo = document.getElementById(`tipoGrafico${numeroGrafico}`).value;
+                            const valor = tipo === "umidade"
+                                ? formatarUmidade(context.parsed.y)
+                                : formatarTemperatura(context.parsed.y);
+
+                            return `${context.dataset.label}: ${valor} ${unidadeDoGrafico(tipo)}`;
+                        }
+                    }
+                }
+            },
+
+            scales: {
+                x: {
+                    ticks: {
+                        color: "#91a6b7",
+                        maxTicksLimit: 12,
+                        maxRotation: 0
+                    },
+                    grid: {
+                        color: "rgba(145,166,183,0.08)"
+                    }
+                },
+
+                y: {
+                    ticks: {
+                        color: "#91a6b7"
+                    },
+                    grid: {
+                        color: "rgba(145,166,183,0.12)"
+                    }
+                }
+            }
+        }
+    });
+}
+
+
+const graficos = [
+    criarGrafico("grafico1", "#7CCBFF", "#579BFF", "#FFB66E"),
+    criarGrafico("grafico2", "#7CCBFF", "#579BFF", "#FFB66E")
+];
+
+
+// =====================================================
+// SELEÇÃO DA GRANDEZA
+// =====================================================
+
+function valorDoSensor(dados, sensor, tipo) {
+
+    const canal = obterCanal(dados, sensor, tipo);
+
+    if (tipo === "umidade") {
+        return numero(canal.porcentagem);
+    }
+
+    return numero(canal.temperatura_c);
+}
+
+
+function unidadeDoGrafico(tipo) {
+    return tipo === "umidade" ? "%RH" : "°C";
+}
+
+
+function configurarEixo(grafico, tipo) {
+
+    const eixo = grafico.options.scales.y;
+
+    // Mantém a precisão do eixo de acordo com a grandeza selecionada.
+    eixo.ticks.callback = function(valor) {
+        return tipo === "umidade"
+            ? formatarUmidade(valor)
+            : formatarTemperatura(valor);
+    };
+
+    if (tipo === "umidade") {
+        eixo.min = 0;
+        eixo.max = 100;
+        eixo.title = {
+            display: true,
+            text: "Umidade (%RH)",
+            color: "#91a6b7"
+        };
+    } else {
+        eixo.min = -40;
+        eixo.max = 100;
+        eixo.title = {
+            display: true,
+            text: "Temperatura (°C)",
+            color: "#91a6b7"
+        };
+    }
+
+    grafico.update("none");
+}
+
+
+// =====================================================
+// CORES INDEPENDENTES
+// =====================================================
+
+function atualizarCor(indice, sensor) {
+
+    const id = `cor${indice + 1}_sensor${sensor}`;
+    const cor = document.getElementById(id).value;
+
+    const dataset = graficos[indice].data.datasets[sensor - 1];
+
+    dataset.borderColor = cor;
+    dataset.backgroundColor = cor + "20";
+
+    const letra = ["a", "b", "c"][sensor - 1];
+    document.getElementById(`legenda${indice + 1}${letra}`).style.background = cor;
+
+    graficos[indice].update("none");
+}
+
+
+[1, 2].forEach(indice => {
+
+    [1, 2, 3].forEach(sensor => {
+
+        document.getElementById(
+            `cor${indice}_sensor${sensor}`
+        ).addEventListener("input", () => {
+            atualizarCor(indice - 1, sensor);
+        });
+
+    });
+
+});
+
+
+// =====================================================
+// ADICIONAR PONTO EM UM GRÁFICO
+// =====================================================
+
+function adicionarPonto(indice, dados) {
+
+    const tipo = document.getElementById(
+        `tipoGrafico${indice + 1}`
+    ).value;
+
+    const grafico = graficos[indice];
+
+    const label = horarioAtual();
+
+    const valor1 = valorDoSensor(dados, 1, tipo);
+    const valor2 = valorDoSensor(dados, 2, tipo);
+    const valor3 = valorDoSensor(dados, 3, tipo);
+
+    grafico.data.labels.push(label);
+    grafico.data.datasets[0].data.push(valor1);
+    grafico.data.datasets[1].data.push(valor2);
+    grafico.data.datasets[2].data.push(valor3);
+
+    while (grafico.data.labels.length > MAX_PONTOS) {
+        grafico.data.labels.shift();
+
+        grafico.data.datasets.forEach(dataset => {
+            dataset.data.shift();
+        });
+    }
+
+    grafico.update("none");
+}
+
+
+// =====================================================
+// RECEBIMENTO MQTT
+// =====================================================
+
+socket.on("nova_medicao", function(dados) {
+
+    if (!dados.sensor1 || !dados.sensor2 || !dados.sensor3) {
+        return;
+    }
+
+    ultimaMedicao = dados;
+
+    atualizarBloco(1, dados);
+    atualizarBloco(2, dados);
+    atualizarBloco(3, dados);
+
+    if (!modoHistorico) {
+        document.getElementById("msgGrafico1").textContent =
+            "Recebendo medições em tempo real.";
+
+        document.getElementById("msgGrafico2").textContent =
+            "Recebendo medições em tempo real.";
+    }
+
+});
+
+
+// =====================================================
+// TEMPORIZADORES INDEPENDENTES
+// =====================================================
+
+function iniciarGrafico(indice) {
+
+    if (temporizadores[indice] !== null) {
+        clearInterval(temporizadores[indice]);
+        temporizadores[indice] = null;
+    }
+
+    if (modoHistorico) return;
+
+    const intervalo = Number(
+        document.getElementById(`intervalo${indice + 1}`).value
+    );
+
+    if (ultimaMedicao) {
+        adicionarPonto(indice, ultimaMedicao);
+    }
+
+    temporizadores[indice] = setInterval(() => {
+
+        if (!modoHistorico && ultimaMedicao) {
+            adicionarPonto(indice, ultimaMedicao);
+        }
+
+    }, intervalo);
+}
+
+
+[0, 1].forEach(indice => {
+
+    document.getElementById(`intervalo${indice + 1}`)
+        .addEventListener("change", () => iniciarGrafico(indice));
+
+    document.getElementById(`tipoGrafico${indice + 1}`)
+        .addEventListener("change", () => {
+
+            configurarEixo(
+                graficos[indice],
+                document.getElementById(
+                    `tipoGrafico${indice + 1}`
+                ).value
+            );
+
+            if (!modoHistorico) {
+                graficos[indice].data.labels = [];
+                graficos[indice].data.datasets.forEach(d => d.data = []);
+                graficos[indice].update();
+
+                iniciarGrafico(indice);
+            } else {
+                redesenharGraficoHistorico(indice);
+            }
+        });
+
+});
+
+configurarEixo(graficos[0], "umidade");
+configurarEixo(graficos[1], "temperatura");
+
+iniciarGrafico(0);
+iniciarGrafico(1);
+
+
+// =====================================================
+// DATAS
+// =====================================================
+
+function converterDataInput(data) {
+
+    const ano = data.getFullYear();
+    const mes = String(data.getMonth() + 1).padStart(2, "0");
+    const dia = String(data.getDate()).padStart(2, "0");
+    const hora = String(data.getHours()).padStart(2, "0");
+    const minuto = String(data.getMinutes()).padStart(2, "0");
+
+    return `${ano}-${mes}-${dia}T${hora}:${minuto}`;
+}
+
+
+function definirDatasPadrao() {
+
+    const agora = new Date();
+
+    const ontem = new Date(
+        agora.getTime() - 24 * 60 * 60 * 1000
+    );
+
+    document.getElementById("dataInicio").value =
+        converterDataInput(ontem);
+
+    document.getElementById("dataFim").value =
+        converterDataInput(agora);
+}
+
+definirDatasPadrao();
+
+
+// =====================================================
+// HISTÓRICO
+// =====================================================
+
+let registrosHistoricos = [];
+
+
+function formatarDataHistorico(horario) {
+
+    const data = new Date(horario);
+
+    if (isNaN(data.getTime())) return horario;
+
+    return data.toLocaleString("pt-BR");
+}
+
+
+function redesenharGraficoHistorico(indice) {
+
+    const tipo = document.getElementById(
+        `tipoGrafico${indice + 1}`
+    ).value;
+
+    const grafico = graficos[indice];
+
+    grafico.data.labels = registrosHistoricos.map(
+        r => formatarDataHistorico(r.horario)
+    );
+
+    grafico.data.datasets[0].data = registrosHistoricos.map(
+        r => valorDoSensor(r, 1, tipo)
+    );
+
+    grafico.data.datasets[1].data = registrosHistoricos.map(
+        r => valorDoSensor(r, 2, tipo)
+    );
+
+    grafico.data.datasets[2].data = registrosHistoricos.map(
+        r => valorDoSensor(r, 3, tipo)
+    );
+
+    configurarEixo(grafico, tipo);
+    grafico.update();
+}
+
+
+async function consultarHistorico() {
+
+    const inicio = document.getElementById("dataInicio").value;
+    const fim = document.getElementById("dataFim").value;
+
+    const mensagem = document.getElementById("mensagemHistorico");
+
+    if (!inicio || !fim) {
+        alert("Selecione a data inicial e final.");
+        return;
+    }
+
+    if (new Date(inicio) > new Date(fim)) {
+        alert("A data inicial não pode ser maior que a final.");
+        return;
+    }
+
+    mensagem.textContent = "Consultando histórico...";
+
+    try {
+
+        const parametros = new URLSearchParams({
+            inicio,
+            fim
+        });
+
+        const resposta = await fetch(
+            "/api/historico?" + parametros.toString()
+        );
+
+        if (!resposta.ok) {
+            throw new Error("Falha na consulta do histórico.");
+        }
+
+        const dados = await resposta.json();
+
+        if (!Array.isArray(dados)) {
+            throw new Error(dados.erro || "Resposta inválida.");
+        }
+
+        registrosHistoricos = dados;
+        modoHistorico = true;
+
+        temporizadores.forEach((timer, indice) => {
+            if (timer !== null) {
+                clearInterval(timer);
+                temporizadores[indice] = null;
+            }
+        });
+
+        redesenharGraficoHistorico(0);
+        redesenharGraficoHistorico(1);
+
+        mensagem.textContent =
+            `${dados.length} medições encontradas no período.`;
+
+        document.getElementById("msgGrafico1").textContent =
+            "Exibindo histórico selecionado.";
+
+        document.getElementById("msgGrafico2").textContent =
+            "Exibindo histórico selecionado.";
+
+    } catch (erro) {
+
+        console.error(erro);
+
+        mensagem.textContent = "Erro ao consultar histórico.";
+
+        alert(erro.message);
+
+    }
+}
+
+
+// =====================================================
+// VOLTAR AO TEMPO REAL
+// =====================================================
+
+function voltarTempoReal() {
+
+    modoHistorico = false;
+    registrosHistoricos = [];
+
+    graficos.forEach(grafico => {
+
+        grafico.data.labels = [];
+
+        grafico.data.datasets.forEach(dataset => {
+            dataset.data = [];
+        });
+
+        grafico.update();
+
+    });
+
+    document.getElementById("mensagemHistorico").textContent =
+        "Exibindo medições em tempo real.";
+
+    iniciarGrafico(0);
+    iniciarGrafico(1);
+}
+
+
+// =====================================================
+// EXPORTAÇÕES
+// =====================================================
+
+function validarPeriodo() {
+
+    const inicio = document.getElementById("dataInicio").value;
+    const fim = document.getElementById("dataFim").value;
+
+    if (!inicio || !fim) {
+        alert("Selecione a data inicial e final.");
+        return null;
+    }
+
+    if (new Date(inicio) > new Date(fim)) {
+        alert("A data inicial não pode ser maior que a final.");
+        return null;
+    }
+
+    return { inicio, fim };
+}
+
+
+function exportarCSV() {
+
+    const periodo = validarPeriodo();
+
+    if (!periodo) return;
+
+    const parametros = new URLSearchParams(periodo);
+
+    window.location.href = "/exportar?" + parametros.toString();
+}
+
+
+function exportarPDF() {
+
+    const periodo = validarPeriodo();
+
+    if (!periodo) return;
+
+    const parametros = new URLSearchParams(periodo);
+
+    window.location.href =
+        "/exportar_pdf?" + parametros.toString();
+}
+
+</script>
+
+</body>
+</html>

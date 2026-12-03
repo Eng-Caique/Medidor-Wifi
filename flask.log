@@ -1,0 +1,970 @@
+O sistema nÆo pode encontrar o caminho especificado.
+Conectando ao broker MQTT...
+Servidor web iniciado!
+Conectado ao MQTT: Success
+Inscrito no tópico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [25/Nov/2026 15:54:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8K3lDT HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:54:13] "POST /socket.io/?EIO=4&transport=polling&t=Q8K3lER&sid=wGfJ20dHM8YK6QxNAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:54:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8K3lES&sid=wGfJ20dHM8YK6QxNAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:54:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8K3lEn&sid=wGfJ20dHM8YK6QxNAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:54:57] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:54:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8K3vw9 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:54:57] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 15:54:57] "POST /socket.io/?EIO=4&transport=polling&t=Q8K3v-Z&sid=m5WJZCE8xTvxYQ4gAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:54:58] "GET /socket.io/?EIO=4&transport=polling&t=Q8K3v-a&sid=m5WJZCE8xTvxYQ4gAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:54:58] "GET /socket.io/?EIO=4&transport=polling&t=Q8K3w3E&sid=m5WJZCE8xTvxYQ4gAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:55:13] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:55:13] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 15:55:51] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:55:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8K47B5 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:55:52] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 15:55:52] "POST /socket.io/?EIO=4&transport=polling&t=Q8K47GP&sid=M19FKLA-eK0B_bhrAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:55:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8K47GP.0&sid=M19FKLA-eK0B_bhrAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 15:55:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8K47OI&sid=M19FKLA-eK0B_bhrAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 16:01:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8K5SEB HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 16:01:41] "POST /socket.io/?EIO=4&transport=polling&t=Q8K5SU6&sid=d1esfM9XA-SHlBUbAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 16:01:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8K5SU8&sid=d1esfM9XA-SHlBUbAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 16:01:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8K5SYi&sid=d1esfM9XA-SHlBUbAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 16:02:40] "GET /exportar_pdf?inicio=2026-11-25T15:40&fim=2026-11-25T16:01 HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado!
+Conectado ao MQTT: Success
+Inscrito no tópico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [25/Nov/2026 17:04:47] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:04:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8KJupR HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:04:47] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 17:04:47] "POST /socket.io/?EIO=4&transport=polling&t=Q8KJutu&sid=ZXy9DhoVOkBhlglHAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:04:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8KJutv&sid=ZXy9DhoVOkBhlglHAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:04:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8KJuyr&sid=ZXy9DhoVOkBhlglHAAAA HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Not authorized
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [25/Nov/2026 17:08:14] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:08:15] "GET /socket.io/?EIO=4&transport=polling&t=Q8KKhcr HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:08:16] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 17:08:16] "POST /socket.io/?EIO=4&transport=polling&t=Q8KKhj2&sid=wCbpDZOsH4Fy20wEAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:08:16] "GET /socket.io/?EIO=4&transport=polling&t=Q8KKhj2.0&sid=wCbpDZOsH4Fy20wEAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:08:16] "GET /socket.io/?EIO=4&transport=polling&t=Q8KKhp6&sid=wCbpDZOsH4Fy20wEAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:30] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK-30 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:31] "POST /socket.io/?EIO=4&transport=polling&t=Q8KK-89&sid=3tka8xcCxc-PHt9xAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK-8A&sid=3tka8xcCxc-PHt9xAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK-Cw&sid=3tka8xcCxc-PHt9xAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:34] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK-zE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:35] "POST /socket.io/?EIO=4&transport=polling&t=Q8KK_1u&sid=mvr-MHJLxq1UK91gAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK_1v&sid=mvr-MHJLxq1UK91gAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK_6y&sid=mvr-MHJLxq1UK91gAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:35] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK_Bh HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:36] "POST /socket.io/?EIO=4&transport=polling&t=Q8KK_Gw&sid=1xFt8T0nw0oqvR4bAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:36] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK_Gx&sid=1xFt8T0nw0oqvR4bAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:36] "GET /socket.io/?EIO=4&transport=polling&t=Q8KK_Lh&sid=1xFt8T0nw0oqvR4bAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:42] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:42] "GET /socket.io/?EIO=4&transport=polling&t=Q8KL0oi HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:42] "POST /socket.io/?EIO=4&transport=polling&t=Q8KL0uK&sid=87BkbyoTDCVT1nK6AAAI HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:42] "GET /socket.io/?EIO=4&transport=polling&t=Q8KL0uL&sid=87BkbyoTDCVT1nK6AAAI HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:09:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8KL10m&sid=87BkbyoTDCVT1nK6AAAI HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [25/Nov/2026 17:10:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:10:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLG_7 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:10:48] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 17:10:49] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLH4C&sid=lH2haW3tGP-QCRwKAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:10:49] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLH4D&sid=lH2haW3tGP-QCRwKAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:10:49] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLHAC&sid=lH2haW3tGP-QCRwKAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:11:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:11:59] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLYMg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:12:00] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLYTi&sid=lPmDLwM2q28X0M13AAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:12:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLYTj&sid=lPmDLwM2q28X0M13AAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:12:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLYYs&sid=lPmDLwM2q28X0M13AAAC HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:04] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLo2X HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:04] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLo6h&sid=Kal3dyNZ0n9R19QsAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:04] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLo6i&sid=Kal3dyNZ0n9R19QsAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:04] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLoBI&sid=Kal3dyNZ0n9R19QsAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:07] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLo_T HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:08] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLp7t&sid=l2CACo-pieeK-IW0AAAG HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:08] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLp7u&sid=l2CACo-pieeK-IW0AAAG HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:08] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLpEO HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:09] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLpJU&sid=4jhFquN_4BOpYUpIAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:09] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLpJU.0&sid=4jhFquN_4BOpYUpIAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:09] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLpO0&sid=4jhFquN_4BOpYUpIAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLpcu HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:10] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLpgw&sid=joeX6f93OX6zk3ouAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLpgx&sid=joeX6f93OX6zk3ouAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLpmM&sid=joeX6f93OX6zk3ouAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLpq2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:11] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLpwZ&sid=9ZzqLxc92uNqm6pcAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLpwa&sid=9ZzqLxc92uNqm6pcAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:12] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLp_L&sid=9ZzqLxc92uNqm6pcAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:12] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLq77 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:12] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLqDO&sid=Mj0LO0csatEdc7qdAAAO HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:12] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLqDP&sid=Mj0LO0csatEdc7qdAAAO HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLqHk&sid=Mj0LO0csatEdc7qdAAAO HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLqKo HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:13] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLqPK&sid=8yqi_ArUM-c6hPB2AAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLqPK.0&sid=8yqi_ArUM-c6hPB2AAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:14] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLqUq&sid=8yqi_ArUM-c6hPB2AAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLqXV HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:14] "POST /socket.io/?EIO=4&transport=polling&t=Q8KLqcL&sid=FHIFskYz3ZIea0xYAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLqcL.0&sid=FHIFskYz3ZIea0xYAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:13:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8KLqhI&sid=FHIFskYz3ZIea0xYAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:20:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:20:49] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNZna HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:20:50] "POST /socket.io/?EIO=4&transport=polling&t=Q8KNZsC&sid=ZiSVIz4locY7Yy2sAAAU HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:20:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNZsD&sid=ZiSVIz4locY7Yy2sAAAU HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:20:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNZx7&sid=ZiSVIz4locY7Yy2sAAAU HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:06] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNdtd HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:07] "POST /socket.io/?EIO=4&transport=polling&t=Q8KNdyt&sid=5umb8Ua4hLU-sobfAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:07] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNdyu&sid=5umb8Ua4hLU-sobfAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:07] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNe0w&sid=5umb8Ua4hLU-sobfAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNekV HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:10] "POST /socket.io/?EIO=4&transport=polling&t=Q8KNepM&sid=-GzUQMSvpszRvOtAAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNepM.0&sid=-GzUQMSvpszRvOtAAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:21:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8KNetm&sid=-GzUQMSvpszRvOtAAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:21] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 17:33:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:36] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQUrP HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:36] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 17:33:36] "POST /socket.io/?EIO=4&transport=polling&t=Q8KQUxj&sid=e6hHlxQqT1cXPq3YAAAa HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:36] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQUxj.0&sid=e6hHlxQqT1cXPq3YAAAa HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:37] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQV16&sid=e6hHlxQqT1cXPq3YAAAa HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:37] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQV5i&sid=e6hHlxQqT1cXPq3YAAAa HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQYxL HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:53] "POST /socket.io/?EIO=4&transport=polling&t=Q8KQZ04&sid=koIOe26uQR0t1wNVAAAc HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQZ05&sid=koIOe26uQR0t1wNVAAAc HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:33:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQZ4p&sid=koIOe26uQR0t1wNVAAAc HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQnLL HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:52] "POST /socket.io/?EIO=4&transport=polling&t=Q8KQnQe&sid=HDI6JeHDFaof4Bz_AAAe HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQnQf&sid=HDI6JeHDFaof4Bz_AAAe HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQnVk&sid=HDI6JeHDFaof4Bz_AAAe HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQnaC&sid=HDI6JeHDFaof4Bz_AAAe HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:58] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:58] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQoxu HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:59] "POST /socket.io/?EIO=4&transport=polling&t=Q8KQp13&sid=h2FUzFQ3m1S4e9c7AAAg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:59] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQp15&sid=h2FUzFQ3m1S4e9c7AAAg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:59] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQp6y&sid=h2FUzFQ3m1S4e9c7AAAg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:34:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:35:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQpHd HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:35:00] "POST /socket.io/?EIO=4&transport=polling&t=Q8KQpLx&sid=cu8Ut4y0suY19ykCAAAi HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:35:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQpLz&sid=cu8Ut4y0suY19ykCAAAi HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:35:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQpRY&sid=cu8Ut4y0suY19ykCAAAi HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:35:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8KQpWg&sid=cu8Ut4y0suY19ykCAAAi HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:35:14] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 17:35:14] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 17:35:14] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 17:41:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:41:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSIsg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:41:31] "POST /socket.io/?EIO=4&transport=polling&t=Q8KSIws&sid=JSs2PImBUrJGcVW3AAAk HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:41:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSIwt&sid=JSs2PImBUrJGcVW3AAAk HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:41:32] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSI_7&sid=JSs2PImBUrJGcVW3AAAk HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSr7V HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:52] "POST /socket.io/?EIO=4&transport=polling&t=Q8KSrJI&sid=0LImwinklrXCI-JVAAAm HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSrJJ&sid=0LImwinklrXCI-JVAAAm HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSrNh&sid=0LImwinklrXCI-JVAAAm HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSrcp HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:54] "POST /socket.io/?EIO=4&transport=polling&t=Q8KSrhZ&sid=Gc3H-eKP1osiW6ZoAAAo HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:54] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSrha&sid=Gc3H-eKP1osiW6ZoAAAo HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:43:54] "GET /socket.io/?EIO=4&transport=polling&t=Q8KSrl-&sid=Gc3H-eKP1osiW6ZoAAAo HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:46:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8KTWe1 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:46:51] "GET /socket.io/?EIO=4&transport=polling&t=Q8KTWuz&sid=3BMdMN40XdWhGhGbAAAq HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:46:51] "POST /socket.io/?EIO=4&transport=polling&t=Q8KTWux&sid=3BMdMN40XdWhGhGbAAAq HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:46:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:46:51] "GET /socket.io/?EIO=4&transport=polling&t=Q8KTX4i HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:46:52] "POST /socket.io/?EIO=4&transport=polling&t=Q8KTX9W&sid=dI2HopvXliWrjdwKAAAs HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:46:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8KTX9X&sid=dI2HopvXliWrjdwKAAAs HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:46:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8KTXDp&sid=dI2HopvXliWrjdwKAAAs HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:50:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8KUR8I HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:50:50] "POST /socket.io/?EIO=4&transport=polling&t=Q8KURKh&sid=HYfSvIJDbecFUXtpAAAu HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:50:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8KURKi&sid=HYfSvIJDbecFUXtpAAAu HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:50:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:50:51] "GET /socket.io/?EIO=4&transport=polling&t=Q8KURT_ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:50:51] "POST /socket.io/?EIO=4&transport=polling&t=Q8KURYs&sid=cktBg4xD9wW6db6tAAAw HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:50:51] "GET /socket.io/?EIO=4&transport=polling&t=Q8KURYt&sid=cktBg4xD9wW6db6tAAAw HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:52:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8KUizv HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:52:03] "POST /socket.io/?EIO=4&transport=polling&t=Q8KUjBn&sid=KtHYPwVvhVJWDURiAAAy HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:52:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8KUjBp&sid=KtHYPwVvhVJWDURiAAAy HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 17:52:04] "GET /socket.io/?EIO=4&transport=polling&t=Q8KUjGj&sid=KtHYPwVvhVJWDURiAAAy HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:06:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8KXxyH HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:06:11] "POST /socket.io/?EIO=4&transport=polling&t=Q8KXy7D&sid=TnKuRJeQxwZ5A8P1AAA0 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:06:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8KXy7F&sid=TnKuRJeQxwZ5A8P1AAA0 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:06:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8KXyBg&sid=TnKuRJeQxwZ5A8P1AAA0 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:08:24] "GET /socket.io/?EIO=4&transport=polling&t=Q8KYSY2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:08:24] "POST /socket.io/?EIO=4&transport=polling&t=Q8KYSjr&sid=3zvuc6AGTOu4ACmRAAA2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:08:24] "GET /socket.io/?EIO=4&transport=polling&t=Q8KYSjs&sid=3zvuc6AGTOu4ACmRAAA2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:08:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8KYSnW&sid=3zvuc6AGTOu4ACmRAAA2 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:09:11] "GET /api/historico?inicio=2026-11-25T18:00&fim=2026-11-25T18:08 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 18:09:39] "GET /exportar_pdf?inicio=2026-11-25T18:00&fim=2026-11-25T18:08 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:27:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:27:04] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [25/Nov/2026 19:27:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:27:07] "GET /socket.io/?EIO=4&transport=polling&t=Q8KqTp5 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:27:08] "POST /socket.io/?EIO=4&transport=polling&t=Q8KqTt8&sid=_fb8QBQZqgQsFVdVAAA4 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:27:08] "GET /socket.io/?EIO=4&transport=polling&t=Q8KqTt9&sid=_fb8QBQZqgQsFVdVAAA4 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:27:08] "GET /socket.io/?EIO=4&transport=polling&t=Q8KqTxX&sid=_fb8QBQZqgQsFVdVAAA4 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:35:27] "GET /socket.io/?EIO=4&transport=polling&t=Q8KsNbB HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:35:27] "POST /socket.io/?EIO=4&transport=polling&t=Q8KsNo-&sid=cXNGLkoePCssDlOdAAA6 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:35:27] "GET /socket.io/?EIO=4&transport=polling&t=Q8KsNo_&sid=cXNGLkoePCssDlOdAAA6 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Nov/2026 19:35:27] "GET /socket.io/?EIO=4&transport=polling&t=Q8KsNuu&sid=cXNGLkoePCssDlOdAAA6 HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [26/Nov/2026 07:21:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:21:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8NNzC7 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:21:25] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 07:21:25] "POST /socket.io/?EIO=4&transport=polling&t=Q8NNzFh&sid=j5zGRMGphGJIMSFbAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:21:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8NNzFi&sid=j5zGRMGphGJIMSFbAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:21:26] "GET /socket.io/?EIO=4&transport=polling&t=Q8NNzJy&sid=j5zGRMGphGJIMSFbAAAA HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Not authorized
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [26/Nov/2026 07:37:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:37:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8NRd4S HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:37:23] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 07:37:23] "POST /socket.io/?EIO=4&transport=polling&t=Q8NRd8I&sid=Il7g_Ladvnfkk_pLAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:37:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8NRd8J&sid=Il7g_Ladvnfkk_pLAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:37:24] "GET /socket.io/?EIO=4&transport=polling&t=Q8NRdCe&sid=Il7g_Ladvnfkk_pLAAAA HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+Servidor web iniciado em http://0.0.0.0:5000
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [26/Nov/2026 07:39:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:39:08] "GET /socket.io/?EIO=4&transport=polling&t=Q8NS0iy HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:39:08] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 07:39:08] "POST /socket.io/?EIO=4&transport=polling&t=Q8NS0n5&sid=gfhObXB5cDwTQoqPAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:39:08] "GET /socket.io/?EIO=4&transport=polling&t=Q8NS0n5.0&sid=gfhObXB5cDwTQoqPAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:39:09] "GET /socket.io/?EIO=4&transport=polling&t=Q8NS0r3&sid=gfhObXB5cDwTQoqPAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 07:50:27] "GET /exportar_pdf?inicio=2026-11-26T07:00&fim=2026-11-26T07:39 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 08:24:01] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 08:24:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8NcIH- HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 08:24:02] "POST /socket.io/?EIO=4&transport=polling&t=Q8NcIMX&sid=jGAok_qZsm7SqA7QAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 08:24:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8NcIMY&sid=jGAok_qZsm7SqA7QAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 08:24:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8NcIR-&sid=jGAok_qZsm7SqA7QAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 08:33:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 08:33:41] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 09:41:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:41:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8NtwPO HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:41:03] "POST /socket.io/?EIO=4&transport=polling&t=Q8NtwTP&sid=AqYAe9ffPK_LpSo8AAAE HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:41:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8NtwTQ&sid=AqYAe9ffPK_LpSo8AAAE HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:41:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8NtwXx&sid=AqYAe9ffPK_LpSo8AAAE HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:19] "GET /socket.io/?EIO=4&transport=polling&t=Q8NvpAK HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:19] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 09:49:19] "POST /socket.io/?EIO=4&transport=polling&t=Q8NvpFB&sid=33BJr1cxN57-AZbSAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:19] "GET /socket.io/?EIO=4&transport=polling&t=Q8NvpFE&sid=33BJr1cxN57-AZbSAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:19] "GET /socket.io/?EIO=4&transport=polling&t=Q8NvpJs&sid=33BJr1cxN57-AZbSAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8Nvp_t HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:22] "POST /socket.io/?EIO=4&transport=polling&t=Q8Nvq46&sid=vnvDz9P1QbYCmGhtAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8Nvq48&sid=vnvDz9P1QbYCmGhtAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 09:49:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8Nvq8_&sid=vnvDz9P1QbYCmGhtAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:07:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8NzyFg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:07:25] "POST /socket.io/?EIO=4&transport=polling&t=Q8NzyTj&sid=GNViUh-C6833OrvhAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:07:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8NzyTk&sid=GNViUh-C6833OrvhAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:07:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:07:26] "GET /socket.io/?EIO=4&transport=polling&t=Q8NzydU HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:07:26] "POST /socket.io/?EIO=4&transport=polling&t=Q8Nzyhh&sid=m7_n0EtU_iLm1_dqAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:07:26] "GET /socket.io/?EIO=4&transport=polling&t=Q8Nzyhi&sid=m7_n0EtU_iLm1_dqAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:07:27] "GET /socket.io/?EIO=4&transport=polling&t=Q8NzymK&sid=m7_n0EtU_iLm1_dqAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:12:05] "GET /exportar_pdf?inicio=2026-11-25T09:41&fim=2026-11-26T09:41 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:16:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8O05OU HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:16:47] "POST /socket.io/?EIO=4&transport=polling&t=Q8O05dp&sid=YJZtXOwJFLOFTEQrAAAO HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:16:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8O05dq&sid=YJZtXOwJFLOFTEQrAAAO HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:16:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8O05h-&sid=YJZtXOwJFLOFTEQrAAAO HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:22:38] "GET /socket.io/?EIO=4&transport=polling&t=Q8O1QYr HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:22:40] "POST /socket.io/?EIO=4&transport=polling&t=Q8O1RKX&sid=hjyHSuEcjZs3vtUjAAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:22:40] "GET /socket.io/?EIO=4&transport=polling&t=Q8O1RKY&sid=hjyHSuEcjZs3vtUjAAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:22:40] "GET /socket.io/?EIO=4&transport=polling&t=Q8O1RlM&sid=hjyHSuEcjZs3vtUjAAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:40:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8O5Pvt HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:40:02] "POST /socket.io/?EIO=4&transport=polling&t=Q8O5Q6s&sid=Ct-3HrusqYGcxBfoAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:40:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8O5Q6u&sid=Ct-3HrusqYGcxBfoAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:40:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8O5QBI&sid=Ct-3HrusqYGcxBfoAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:47:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8O70Sy HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:47:02] "POST /socket.io/?EIO=4&transport=polling&t=Q8O70i2&sid=q79Gjn39MT00ICu0AAAU HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:47:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8O70i3&sid=q79Gjn39MT00ICu0AAAU HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:47:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8O70nq&sid=q79Gjn39MT00ICu0AAAU HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:55:51] "GET /socket.io/?EIO=4&transport=polling&t=Q8O91aP HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:55:51] "POST /socket.io/?EIO=4&transport=polling&t=Q8O91pB&sid=tY_QSZgv5CYt4oPtAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:55:51] "GET /socket.io/?EIO=4&transport=polling&t=Q8O91pD&sid=tY_QSZgv5CYt4oPtAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 10:55:51] "GET /socket.io/?EIO=4&transport=polling&t=Q8O91sw&sid=tY_QSZgv5CYt4oPtAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:17] "GET /socket.io/?EIO=4&transport=polling&t=Q8OCZrp HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:18] "POST /socket.io/?EIO=4&transport=polling&t=Q8OCa4o&sid=vQsBO48rdsP9i4-zAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:18] "GET /socket.io/?EIO=4&transport=polling&t=Q8OCa4q&sid=vQsBO48rdsP9i4-zAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:18] "GET /socket.io/?EIO=4&transport=polling&t=Q8OCaCr&sid=vQsBO48rdsP9i4-zAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8OCaaL HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:20] "POST /socket.io/?EIO=4&transport=polling&t=Q8OCafW&sid=MKSZnOIbuPfRc_q5AAAa HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8OCafX&sid=MKSZnOIbuPfRc_q5AAAa HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:11:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8OCajS&sid=MKSZnOIbuPfRc_q5AAAa HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:14:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:14:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8ODPYD HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:14:57] "POST /socket.io/?EIO=4&transport=polling&t=Q8ODPcU&sid=hopBfbvKMI0XQjgVAAAc HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:14:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8ODPcV&sid=hopBfbvKMI0XQjgVAAAc HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:14:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8ODPhA&sid=hopBfbvKMI0XQjgVAAAc HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:17:59] "GET /socket.io/?EIO=4&transport=polling&t=Q8OE5xi HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:18:00] "POST /socket.io/?EIO=4&transport=polling&t=Q8OE6B7&sid=14KSlGXmAfKXis-WAAAe HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:18:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8OE6B8&sid=14KSlGXmAfKXis-WAAAe HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:18:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8OE6HU&sid=14KSlGXmAfKXis-WAAAe HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:18:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:18:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8OE6QQ HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:18:01] "POST /socket.io/?EIO=4&transport=polling&t=Q8OE6V-&sid=EeUFsmeL6tobmQ_IAAAg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:18:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8OE6V_&sid=EeUFsmeL6tobmQ_IAAAg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:18:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8OE6Z_&sid=EeUFsmeL6tobmQ_IAAAg HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:21:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8OEtbK HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:21:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:21:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8OEtt4 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:21:23] "POST /socket.io/?EIO=4&transport=polling&t=Q8OEtyn&sid=8yBcBb-pgf3YnrPBAAAj HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:21:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8OEtyo&sid=8yBcBb-pgf3YnrPBAAAj HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:21:24] "GET /socket.io/?EIO=4&transport=polling&t=Q8OEu0Z&sid=8yBcBb-pgf3YnrPBAAAj HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:28:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:28:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8OGTeD HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:28:20] "POST /socket.io/?EIO=4&transport=polling&t=Q8OGTir&sid=zdKksVVvamT_1uCIAAAl HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:28:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8OGTis&sid=zdKksVVvamT_1uCIAAAl HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:28:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8OGTm_&sid=zdKksVVvamT_1uCIAAAl HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:29:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8OGq82 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:29:53] "POST /socket.io/?EIO=4&transport=polling&t=Q8OGqKr&sid=-q-C-MdqSDu_B5phAAAn HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:29:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8OGqKt&sid=-q-C-MdqSDu_B5phAAAn HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:29:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8OGqQ6&sid=-q-C-MdqSDu_B5phAAAn HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:33:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:33:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8OHiSP HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:33:41] "POST /socket.io/?EIO=4&transport=polling&t=Q8OHiWW&sid=Xf4FTdIts4dy_EGwAAAp HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 11:33:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8OHiWW.0&sid=Xf4FTdIts4dy_EGwAAAp HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [26/Nov/2026 12:17:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 12:17:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8ORl6v HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 12:17:34] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 12:17:34] "POST /socket.io/?EIO=4&transport=polling&t=Q8ORlAq&sid=LOVvIxMi1nQ4-f6dAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 12:17:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8ORlAr&sid=LOVvIxMi1nQ4-f6dAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 12:17:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8ORlEq&sid=LOVvIxMi1nQ4-f6dAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 12:18:20] "GET /exportar_pdf?inicio=2026-11-26T11:15&fim=2026-11-26T12:17 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 13:46:29] "GET /socket.io/?EIO=4&transport=polling&t=Q8Om5n7 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 13:46:30] "POST /socket.io/?EIO=4&transport=polling&t=Q8Om5-5&sid=VKLR9cAK8hTe7emwAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 13:46:30] "GET /socket.io/?EIO=4&transport=polling&t=Q8Om5-7&sid=VKLR9cAK8hTe7emwAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 13:46:32] "GET /socket.io/?EIO=4&transport=polling&t=Q8Om61y&sid=VKLR9cAK8hTe7emwAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 14:45:40] "GET /exportar_pdf?inicio=2026-11-26T11:15&fim=2026-11-26T14:45 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:05:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:05:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8P2CLd HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:05:35] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [26/Nov/2026 15:05:35] "POST /socket.io/?EIO=4&transport=polling&t=Q8P2CPg&sid=kSJpeQGZBA7bwxjAAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:05:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8P2CPh&sid=kSJpeQGZBA7bwxjAAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:05:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8P2CTo&sid=kSJpeQGZBA7bwxjAAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:18:01] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:18:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8P52ca HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:18:01] "POST /socket.io/?EIO=4&transport=polling&t=Q8P52gG&sid=hloVMYnscxItcDaWAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:18:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8P52gH&sid=hloVMYnscxItcDaWAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 15:18:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8P52k8&sid=hloVMYnscxItcDaWAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 16:50:39] "GET /socket.io/?EIO=4&transport=polling&t=Q8PQFJ4 HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 16:50:39] "POST /socket.io/?EIO=4&transport=polling&t=Q8PQFXc&sid=L9W0Np9fuzhax6sQAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 16:50:39] "GET /socket.io/?EIO=4&transport=polling&t=Q8PQFXd&sid=L9W0Np9fuzhax6sQAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 16:50:39] "GET /socket.io/?EIO=4&transport=polling&t=Q8PQFcN&sid=L9W0Np9fuzhax6sQAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 17:25:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [26/Nov/2026 17:25:34] "GET /favicon.ico HTTP/1.1" 404 -
+Conectando ao broker MQTT...
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+Servidor web iniciado em http://0.0.0.0:5000
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [27/Nov/2026 07:42:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:42:24] "GET /socket.io/?EIO=4&transport=polling&t=Q8ScME- HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:42:24] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [27/Nov/2026 07:42:24] "POST /socket.io/?EIO=4&transport=polling&t=Q8ScMIg&sid=NhFq05yLj4DCr74KAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:42:24] "GET /socket.io/?EIO=4&transport=polling&t=Q8ScMIh&sid=NhFq05yLj4DCr74KAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:42:24] "GET /socket.io/?EIO=4&transport=polling&t=Q8ScMML&sid=NhFq05yLj4DCr74KAAAA HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.149:5000
+Press CTRL+C to quit
+127.0.0.1 - - [27/Nov/2026 07:54:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sf2ez HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:10] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [27/Nov/2026 07:54:10] "POST /socket.io/?EIO=4&transport=polling&t=Q8Sf2jO&sid=KM-YiRmmAYFWpRpQAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sf2jP&sid=KM-YiRmmAYFWpRpQAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sf2na&sid=KM-YiRmmAYFWpRpQAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sf5pW HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:23] "POST /socket.io/?EIO=4&transport=polling&t=Q8Sf5uA&sid=VwH2Lp3_9P9aZ4R4AAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sf5uB&sid=VwH2Lp3_9P9aZ4R4AAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:24] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sf5yk&sid=VwH2Lp3_9P9aZ4R4AAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfBnt HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:48] "POST /socket.io/?EIO=4&transport=polling&t=Q8SfBsR&sid=wtTcGsUI-gkdj6iXAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfBsS&sid=wtTcGsUI-gkdj6iXAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:54:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfBx7&sid=wtTcGsUI-gkdj6iXAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:55:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:55:28] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfLa6 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:55:28] "POST /socket.io/?EIO=4&transport=polling&t=Q8SfLeb&sid=ZoZLLELdwJ9B9LcBAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:55:28] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfLeb.0&sid=ZoZLLELdwJ9B9LcBAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:55:28] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfLig&sid=ZoZLLELdwJ9B9LcBAAAG HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.149:5000
+Press CTRL+C to quit
+127.0.0.1 - - [27/Nov/2026 07:56:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:28] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfaMR HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:28] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [27/Nov/2026 07:56:28] "POST /socket.io/?EIO=4&transport=polling&t=Q8SfaQa&sid=Djr61NnPScJcAabZAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:28] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfaQb&sid=Djr61NnPScJcAabZAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:29] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfaUN&sid=Djr61NnPScJcAabZAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:42] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfdd_ HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:42] "POST /socket.io/?EIO=4&transport=polling&t=Q8SfdjP&sid=qZEGZ6fG8BttKOROAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:42] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfdjP.0&sid=qZEGZ6fG8BttKOROAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:42] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfdna&sid=qZEGZ6fG8BttKOROAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:42] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfdse HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:43] "POST /socket.io/?EIO=4&transport=polling&t=Q8Sfdwx&sid=khqTrASoCGibc-9CAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfdwy&sid=khqTrASoCGibc-9CAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfd_L&sid=khqTrASoCGibc-9CAAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfe79 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:44] "POST /socket.io/?EIO=4&transport=polling&t=Q8SfeBi&sid=q3BA6o7-aiDOELGoAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfeBj&sid=q3BA6o7-aiDOELGoAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfeG4&sid=q3BA6o7-aiDOELGoAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:46] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfeoi HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:47] "POST /socket.io/?EIO=4&transport=polling&t=Q8Sfest&sid=fVa-gVPJbNgvfhkaAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfesu&sid=fVa-gVPJbNgvfhkaAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sfewl&sid=fVa-gVPJbNgvfhkaAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sff2y HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:48] "POST /socket.io/?EIO=4&transport=polling&t=Q8Sff79&sid=EMxQA0PiMKRyq6ooAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8Sff7A&sid=EMxQA0PiMKRyq6ooAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8SffBh&sid=EMxQA0PiMKRyq6ooAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfgDO HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:52] "POST /socket.io/?EIO=4&transport=polling&t=Q8SfgI8&sid=p9Ymj1iqx13WIPV2AAAM HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfgI9&sid=p9Ymj1iqx13WIPV2AAAM HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfgMm&sid=p9Ymj1iqx13WIPV2AAAM HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:56] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfhCk HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:56] "POST /socket.io/?EIO=4&transport=polling&t=Q8SfhGs&sid=UPZItI4knjnHASf4AAAO HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:56] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfhGt&sid=UPZItI4knjnHASf4AAAO HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 07:56:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8SfhKt&sid=UPZItI4knjnHASf4AAAO HTTP/1.1" 200 -
+Conectando ao broker MQTT...
+Servidor web iniciado em http://0.0.0.0:5000
+Conectado ao MQTT: Success
+Inscrito no topico: medidor/esp32/telemetria
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.1.55:5000
+Press CTRL+C to quit
+127.0.0.1 - - [27/Nov/2026 08:00:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 08:00:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8SgYeV HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 08:00:43] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [27/Nov/2026 08:00:43] "POST /socket.io/?EIO=4&transport=polling&t=Q8SgYia&sid=74yw1lDG3YtGCY1DAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 08:00:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8SgYib&sid=74yw1lDG3YtGCY1DAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 08:00:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8SgYmn&sid=74yw1lDG3YtGCY1DAAAA HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 09:47:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 09:47:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8T321J HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 09:47:43] "POST /socket.io/?EIO=4&transport=polling&t=Q8T3258&sid=DNILTi0qn34sl_6FAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 09:47:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8T3259&sid=DNILTi0qn34sl_6FAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 09:47:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8T328z&sid=DNILTi0qn34sl_6FAAAC HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 11:24:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 11:24:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8TPH7E HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 11:24:53] "POST /socket.io/?EIO=4&transport=polling&t=Q8TPHBG&sid=zfQoAjF8pkfHyxF-AAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 11:24:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8TPHBH&sid=zfQoAjF8pkfHyxF-AAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 11:24:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8TPHFT&sid=zfQoAjF8pkfHyxF-AAAE HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 11:59:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 11:59:15] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [27/Nov/2026 12:50:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8Titua HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 12:50:33] "POST /socket.io/?EIO=4&transport=polling&t=Q8TiuCe&sid=A7V0-xY8NjyZPZTcAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 12:50:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8TiuCf&sid=A7V0-xY8NjyZPZTcAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 12:50:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8TiuLR&sid=A7V0-xY8NjyZPZTcAAAG HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 15:28:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8UH2qo HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 15:28:35] "POST /socket.io/?EIO=4&transport=polling&t=Q8UH33C&sid=yAzD7HYVEHJBJU1lAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 15:28:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8UH33E&sid=yAzD7HYVEHJBJU1lAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 15:28:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8UH38V&sid=yAzD7HYVEHJBJU1lAAAI HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:16:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:16:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8UR-vF HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:16:22] "POST /socket.io/?EIO=4&transport=polling&t=Q8UR-za&sid=B0_mnSU9STSNdiWHAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:16:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8UR-zb&sid=B0_mnSU9STSNdiWHAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:16:22] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [27/Nov/2026 16:16:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8UR_2c&sid=B0_mnSU9STSNdiWHAAAK HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:53:05] "GET /socket.io/?EIO=4&transport=polling&t=Q8UaOdg HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:53:05] "POST /socket.io/?EIO=4&transport=polling&t=Q8UaOwu&sid=pg8LbPKd2e8uG5nwAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:53:05] "GET /socket.io/?EIO=4&transport=polling&t=Q8UaOww&sid=pg8LbPKd2e8uG5nwAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 16:53:05] "GET /socket.io/?EIO=4&transport=polling&t=Q8UaO_A&sid=pg8LbPKd2e8uG5nwAAAM HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 17:59:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8Upcbl HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 17:59:35] "POST /socket.io/?EIO=4&transport=polling&t=Q8UpcnS&sid=j8SxKfxFB6rqWsK0AAAO HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 17:59:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8UpcnS.0&sid=j8SxKfxFB6rqWsK0AAAO HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 17:59:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8UpcsC&sid=j8SxKfxFB6rqWsK0AAAO HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:27:40] "GET /socket.io/?EIO=4&transport=polling&t=Q8VLVxW HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:27:40] "POST /socket.io/?EIO=4&transport=polling&t=Q8VLWBw&sid=KRijYkm_TaVXo6VGAAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:27:40] "GET /socket.io/?EIO=4&transport=polling&t=Q8VLWBx&sid=KRijYkm_TaVXo6VGAAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 20:27:40] "GET /socket.io/?EIO=4&transport=polling&t=Q8VLWHB&sid=KRijYkm_TaVXo6VGAAAQ HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 22:19:13] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [27/Nov/2026 22:19:13] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 00:26:45] "GET /socket.io/?EIO=4&transport=polling&t=Q8WCE88 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 00:26:45] "POST /socket.io/?EIO=4&transport=polling&t=Q8WCEQ1&sid=iuIzCSCl3-qiiTPjAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 00:26:45] "GET /socket.io/?EIO=4&transport=polling&t=Q8WCEQ3&sid=iuIzCSCl3-qiiTPjAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 00:26:45] "GET /socket.io/?EIO=4&transport=polling&t=Q8WCEU7&sid=iuIzCSCl3-qiiTPjAAAS HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 01:57:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8WX2AA HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 01:57:41] "POST /socket.io/?EIO=4&transport=polling&t=Q8WX2Rc&sid=BPxbk7MUDqOLsVUMAAAU HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 01:57:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8WX2Re&sid=BPxbk7MUDqOLsVUMAAAU HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 01:57:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8WX2VW&sid=BPxbk7MUDqOLsVUMAAAU HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 07:46:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8XmzPC HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 07:46:55] "POST /socket.io/?EIO=4&transport=polling&t=Q8Xmzld&sid=zaqf-IyOertn-TUeAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 07:46:55] "GET /socket.io/?EIO=4&transport=polling&t=Q8Xmzlf&sid=zaqf-IyOertn-TUeAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 07:46:55] "GET /socket.io/?EIO=4&transport=polling&t=Q8Xm-CQ&sid=zaqf-IyOertn-TUeAAAW HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 07:51:09] "GET /socket.io/?EIO=4&transport=polling&t=Q8Xny8e HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 07:51:10] "POST /socket.io/?EIO=4&transport=polling&t=Q8XnyKF&sid=nP7UI2sSzCGHiwNPAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 07:51:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8XnyKG&sid=nP7UI2sSzCGHiwNPAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 07:51:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8XnyPE&sid=nP7UI2sSzCGHiwNPAAAY HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:06:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:06:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8XrQqu HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:06:23] "POST /socket.io/?EIO=4&transport=polling&t=Q8XrQuY&sid=7eKq8-aYEYTRRQMyAAAa HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:06:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8XrQua&sid=7eKq8-aYEYTRRQMyAAAa HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:06:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8XrQyQ&sid=7eKq8-aYEYTRRQMyAAAa HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:28:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8XwTcf HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:28:25] "POST /socket.io/?EIO=4&transport=polling&t=Q8XwTp6&sid=LZl_JMCXZzhV_WV3AAAc HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:28:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8XwTp8&sid=LZl_JMCXZzhV_WV3AAAc HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 08:28:26] "GET /socket.io/?EIO=4&transport=polling&t=Q8XwTtI&sid=LZl_JMCXZzhV_WV3AAAc HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 09:04:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 09:04:40] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y2mlP HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 09:04:40] "POST /socket.io/?EIO=4&transport=polling&t=Q8Y2mow&sid=ZFv3no9p5sbVPUuKAAAe HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 09:04:40] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y2mox&sid=ZFv3no9p5sbVPUuKAAAe HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 09:04:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y2mte&sid=ZFv3no9p5sbVPUuKAAAe HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:29:45] "GET /socket.io/?EIO=4&transport=polling&t=Q8YMEyr HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:29:45] "POST /socket.io/?EIO=4&transport=polling&t=Q8YMFAT&sid=HuskONR4FWI9gmzcAAAg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:29:46] "GET /socket.io/?EIO=4&transport=polling&t=Q8YMFAV&sid=HuskONR4FWI9gmzcAAAg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:29:46] "GET /socket.io/?EIO=4&transport=polling&t=Q8YMFEh&sid=HuskONR4FWI9gmzcAAAg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:09] "GET /socket.io/?EIO=4&transport=polling&t=Q8YOrxa HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:10] "POST /socket.io/?EIO=4&transport=polling&t=Q8YOsC5&sid=FNcrRztURsz9zGnFAAAi HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8YOsC7&sid=FNcrRztURsz9zGnFAAAi HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:12] "GET /socket.io/?EIO=4&transport=polling&t=Q8YOshX HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:13] "POST /socket.io/?EIO=4&transport=polling&t=Q8YOt3Q&sid=UrWmW2TqPwHy4LnSAAAk HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8YOt3R&sid=UrWmW2TqPwHy4LnSAAAk HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8YOt8x&sid=UrWmW2TqPwHy4LnSAAAk HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:41:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8YOtFH&sid=UrWmW2TqPwHy4LnSAAAk HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:42:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8YP7rY HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:42:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "POST /socket.io/?EIO=4&transport=polling&t=Q8YP80A&sid=3QVFMLtfkx9xWjc4AAAm HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8YP80A.0&sid=3QVFMLtfkx9xWjc4AAAm HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET /apple-touch-icon-240x240-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8YP84W&sid=3QVFMLtfkx9xWjc4AAAm HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET /apple-touch-icon-240x240.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:23] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:24] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:24] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:24] "GET /apple-touch-icon-240x240-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:24] "GET /apple-touch-icon-240x240.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:24] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:24] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:42:24] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:57:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:57:55] "GET /socket.io/?EIO=4&transport=polling&t=Q8YShcS HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:57:55] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:57:55] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:57:55] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 10:57:55] "POST /socket.io/?EIO=4&transport=polling&t=Q8YShgs&sid=sa14yvR8QGTHacDcAAAo HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:57:55] "GET /socket.io/?EIO=4&transport=polling&t=Q8YShgt&sid=sa14yvR8QGTHacDcAAAo HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 10:57:55] "GET /socket.io/?EIO=4&transport=polling&t=Q8YShl7&sid=sa14yvR8QGTHacDcAAAo HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 11:51:29] "GET /socket.io/?EIO=4&transport=polling&t=Q8YeyD_ HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 11:51:30] "POST /socket.io/?EIO=4&transport=polling&t=Q8YeyRv&sid=tSp-vGsMO-xdGhl_AAAq HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 11:51:30] "GET /socket.io/?EIO=4&transport=polling&t=Q8YeyRx&sid=tSp-vGsMO-xdGhl_AAAq HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 11:51:30] "GET /socket.io/?EIO=4&transport=polling&t=Q8YeyWE&sid=tSp-vGsMO-xdGhl_AAAq HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:26:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:26:46] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y-lzN HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:26:46] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 13:26:46] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 13:26:46] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 13:26:46] "POST /socket.io/?EIO=4&transport=polling&t=Q8Y-m1A&sid=QcthVynyspFowIVRAAAs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:26:46] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y-m1B&sid=QcthVynyspFowIVRAAAs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:26:46] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y-m5V&sid=QcthVynyspFowIVRAAAs HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:30:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y_XmU HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:30:11] "POST /socket.io/?EIO=4&transport=polling&t=Q8Y_X-A&sid=YTBhNKqJg-VjYwh9AAAu HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:30:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y_X-C&sid=YTBhNKqJg-VjYwh9AAAu HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:30:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8Y_Y2C&sid=YTBhNKqJg-VjYwh9AAAu HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 17:51:43] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 17:51:43] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 17:51:43] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 17:51:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8ZxPIG HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 17:51:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 17:51:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8ZxPXH HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 17:51:43] "POST /socket.io/?EIO=4&transport=polling&t=Q8ZxPc0&sid=kCDO_kGEELnJwSluAAAx HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 17:51:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8ZxPc2&sid=kCDO_kGEELnJwSluAAAx HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 17:51:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8ZxPgu&sid=kCDO_kGEELnJwSluAAAx HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 22:24:22] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 22:24:22] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:31:32] "GET /socket.io/?EIO=4&transport=polling&t=Q8bMv-5 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:31:32] "POST /socket.io/?EIO=4&transport=polling&t=Q8bMwKR&sid=aslRbAe91edVHcOxAAAz HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:31:32] "GET /socket.io/?EIO=4&transport=polling&t=Q8bMwKS&sid=aslRbAe91edVHcOxAAAz HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 00:31:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8bMwOL&sid=aslRbAe91edVHcOxAAAz HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 01:41:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8bcpZ0 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 01:41:00] "POST /socket.io/?EIO=4&transport=polling&t=Q8bcpql&sid=SlHOtrHwq0gYd-zvAAA1 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 01:41:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8bcpqn&sid=SlHOtrHwq0gYd-zvAAA1 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 01:41:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8bcpuP&sid=SlHOtrHwq0gYd-zvAAA1 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 01:57:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8bgcEE HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 01:57:34] "POST /socket.io/?EIO=4&transport=polling&t=Q8bgcRW&sid=JAq5PYNdxM95Nup2AAA3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 01:57:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8bgcRY&sid=JAq5PYNdxM95Nup2AAA3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 01:57:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8bgcVA&sid=JAq5PYNdxM95Nup2AAA3 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 05:41:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8cTlgN HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 05:41:02] "POST /socket.io/?EIO=4&transport=polling&t=Q8cTlvl&sid=hWwB4aq0U6IdEnsLAAA5 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 05:41:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8cTlvm&sid=hWwB4aq0U6IdEnsLAAA5 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 05:41:02] "GET /socket.io/?EIO=4&transport=polling&t=Q8cTlze&sid=hWwB4aq0U6IdEnsLAAA5 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8fl483 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:33] "POST /socket.io/?EIO=4&transport=polling&t=Q8fl4Cq&sid=2zgnKvKSwV3aDQhgAAA7 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8fl4Cs&sid=2zgnKvKSwV3aDQhgAAA7 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8fl4Gy&sid=2zgnKvKSwV3aDQhgAAA7 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:41] "GET /socket.io/?EIO=4&transport=polling&t=Q8fl694 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:42] "POST /socket.io/?EIO=4&transport=polling&t=Q8fl6FB&sid=x3wdHOPQjrdwYBpQAAA9 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:42] "GET /socket.io/?EIO=4&transport=polling&t=Q8fl6FD&sid=x3wdHOPQjrdwYBpQAAA9 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:42] "GET /socket.io/?EIO=4&transport=polling&t=Q8fl6Jp&sid=x3wdHOPQjrdwYBpQAAA9 HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8fl9wg HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:57] "POST /socket.io/?EIO=4&transport=polling&t=Q8fl9_D&sid=TQqaAkgtVR3ThCG3AAA_ HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8fl9_F&sid=TQqaAkgtVR3ThCG3AAA_ HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 20:55:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8flA4A&sid=TQqaAkgtVR3ThCG3AAA_ HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 22:19:03] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 22:19:03] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 01:56:56] "GET /socket.io/?EIO=4&transport=polling&t=Q8gq34j HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 01:56:57] "POST /socket.io/?EIO=4&transport=polling&t=Q8gq38j&sid=7j2-1oqvZyseR2sIAABB HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 01:56:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8gq38k&sid=7j2-1oqvZyseR2sIAABB HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 01:56:57] "GET /socket.io/?EIO=4&transport=polling&t=Q8gq3C8&sid=7j2-1oqvZyseR2sIAABB HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 04:54:37] "GET /socket.io/?EIO=4&transport=polling&t=Q8hSjd4 HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 04:54:37] "POST /socket.io/?EIO=4&transport=polling&t=Q8hSjt5&sid=8qf7PpimCoIQlL1_AABD HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 04:54:37] "GET /socket.io/?EIO=4&transport=polling&t=Q8hSjt7&sid=8qf7PpimCoIQlL1_AABD HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 04:54:38] "GET /socket.io/?EIO=4&transport=polling&t=Q8hSjxo&sid=8qf7PpimCoIQlL1_AABD HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8hzEzY HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:43] "POST /socket.io/?EIO=4&transport=polling&t=Q8hzFA7&sid=fZStvEP4SSTBmb2YAABF HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8hzFA8&sid=fZStvEP4SSTBmb2YAABF HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8hzFF5&sid=fZStvEP4SSTBmb2YAABF HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8hzF__ HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:47] "POST /socket.io/?EIO=4&transport=polling&t=Q8hzG59&sid=gc2TgiaQX40NhVNHAABH HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8hzG5A&sid=gc2TgiaQX40NhVNHAABH HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 07:16:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8hzG9B&sid=gc2TgiaQX40NhVNHAABH HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 08:35:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8iFF6b HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 08:35:23] "POST /socket.io/?EIO=4&transport=polling&t=Q8iFFIX&sid=SAr8hfihnxUch0U4AABJ HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 08:35:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8iFFIY&sid=SAr8hfihnxUch0U4AABJ HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 08:35:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8iFFNA&sid=SAr8hfihnxUch0U4AABJ HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:41:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:41:32] "GET /socket.io/?EIO=4&transport=polling&t=Q8ivsRd HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:41:32] "POST /socket.io/?EIO=4&transport=polling&t=Q8ivsWX&sid=9dI2kJ6qRfuhogfuAABL HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:41:32] "GET /socket.io/?EIO=4&transport=polling&t=Q8ivsWY&sid=9dI2kJ6qRfuhogfuAABL HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:41:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8ivsbC&sid=9dI2kJ6qRfuhogfuAABL HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:51:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:51:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8iyDno HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:51:52] "POST /socket.io/?EIO=4&transport=polling&t=Q8iyDsy&sid=uBHjZo7L8-aJKR_qAABN HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:51:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8iyDsz&sid=uBHjZo7L8-aJKR_qAABN HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:51:52] "GET /socket.io/?EIO=4&transport=polling&t=Q8iyDxK&sid=uBHjZo7L8-aJKR_qAABN HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:52:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:52:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8iyO6j HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:52:34] "POST /socket.io/?EIO=4&transport=polling&t=Q8iyOB3&sid=NCGzmBKffOJwBtdBAABP HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:52:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8iyOB4&sid=NCGzmBKffOJwBtdBAABP HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 11:52:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8iyOGb&sid=NCGzmBKffOJwBtdBAABP HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 13:17:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8jFrIU HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 13:17:35] "POST /socket.io/?EIO=4&transport=polling&t=Q8jFrUI&sid=D30L-e8klb3TLmwNAABR HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 13:17:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8jFrUK&sid=D30L-e8klb3TLmwNAABR HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 13:17:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8jFrYs&sid=D30L-e8klb3TLmwNAABR HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:24:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:24:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8jVFKF HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:24:53] "POST /socket.io/?EIO=4&transport=polling&t=Q8jVFOU&sid=OtitdGGCuMHhvQAVAABT HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:24:53] "GET /socket.io/?EIO=4&transport=polling&t=Q8jVFOW&sid=OtitdGGCuMHhvQAVAABT HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:24:54] "GET /socket.io/?EIO=4&transport=polling&t=Q8jVFSw&sid=OtitdGGCuMHhvQAVAABT HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:38:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:38:45] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYQKx HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:38:45] "POST /socket.io/?EIO=4&transport=polling&t=Q8jYQRW&sid=wkc5S0ghhNbtEyMtAABV HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:38:45] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYQRX&sid=wkc5S0ghhNbtEyMtAABV HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:38:45] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYQW6&sid=wkc5S0ghhNbtEyMtAABV HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:40:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:40:18] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYn2Y HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:40:18] "POST /socket.io/?EIO=4&transport=polling&t=Q8jYn6r&sid=evvKJczAXLgxQSJVAABX HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:40:18] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYn6s&sid=evvKJczAXLgxQSJVAABX HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:40:18] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYnBC&sid=evvKJczAXLgxQSJVAABX HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:04] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYyJI HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:04] "POST /socket.io/?EIO=4&transport=polling&t=Q8jYyPe&sid=N7Ilx6jCRlw-qBPcAABZ HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:04] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYyPg&sid=N7Ilx6jCRlw-qBPcAABZ HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:05] "GET /socket.io/?EIO=4&transport=polling&t=Q8jYyW3&sid=N7Ilx6jCRlw-qBPcAABZ HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8jZ5la HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:43] "POST /socket.io/?EIO=4&transport=polling&t=Q8jZ5r2&sid=fNQYf0Q2GeJ7BXV4AABb HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8jZ5r3&sid=fNQYf0Q2GeJ7BXV4AABb HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 14:41:43] "GET /socket.io/?EIO=4&transport=polling&t=Q8jZ5xM&sid=fNQYf0Q2GeJ7BXV4AABb HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:04:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:04:00] "GET /socket.io/?EIO=4&transport=polling&t=Q8jeCI- HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:04:01] "POST /socket.io/?EIO=4&transport=polling&t=Q8jeCOp&sid=UF3PrPAgWhpXaf9HAABd HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:04:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8jeCOt&sid=UF3PrPAgWhpXaf9HAABd HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:04:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8jeCUw&sid=UF3PrPAgWhpXaf9HAABd HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:11:32] "GET /socket.io/?EIO=4&transport=polling&t=Q8jfwXz HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:11:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:11:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8jfwus HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:11:33] "POST /socket.io/?EIO=4&transport=polling&t=Q8jfwzy&sid=HFnCPRvf6DPxBU7MAABg HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:11:33] "GET /socket.io/?EIO=4&transport=polling&t=Q8jfwz-&sid=HFnCPRvf6DPxBU7MAABg HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:11:34] "GET /socket.io/?EIO=4&transport=polling&t=Q8jfx2M&sid=HFnCPRvf6DPxBU7MAABg HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:16] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmVHf HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:16] "POST /socket.io/?EIO=4&transport=polling&t=Q8jmVVD&sid=91kgrRltoLSbjP1mAABi HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:16] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmVVF&sid=91kgrRltoLSbjP1mAABi HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:16] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmVcQ&sid=91kgrRltoLSbjP1mAABi HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmZAi HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:31] "POST /socket.io/?EIO=4&transport=polling&t=Q8jmZGl&sid=beWkjvOehyOR3-uDAABk HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmZGm&sid=beWkjvOehyOR3-uDAABk HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:40:32] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmZKz&sid=beWkjvOehyOR3-uDAABk HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:41:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmjLP HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:41:13] "POST /socket.io/?EIO=4&transport=polling&t=Q8jmjUn&sid=hIlQSxG-yyio2EvIAABm HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:41:13] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmjUp&sid=hIlQSxG-yyio2EvIAABm HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:41:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8jmjZy&sid=hIlQSxG-yyio2EvIAABm HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:48:35] "GET /socket.io/?EIO=4&transport=polling&t=Q8joPGD HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:48:36] "POST /socket.io/?EIO=4&transport=polling&t=Q8joPV-&sid=hKay6ZePzElY10G2AABo HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:48:36] "GET /socket.io/?EIO=4&transport=polling&t=Q8joPW0&sid=hKay6ZePzElY10G2AABo HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 15:48:36] "GET /socket.io/?EIO=4&transport=polling&t=Q8joPbS&sid=hKay6ZePzElY10G2AABo HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 17:00:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 17:00:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8k2xdf HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 17:00:50] "POST /socket.io/?EIO=4&transport=polling&t=Q8k2xiE&sid=GeuDlAhD3q9ik0i9AABq HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 17:00:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8k2xiE.0&sid=GeuDlAhD3q9ik0i9AABq HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 17:00:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8k2xn1&sid=GeuDlAhD3q9ik0i9AABq HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 19:29:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8kawmI HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 19:29:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 19:29:20] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 19:29:20] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 19:29:20] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 19:29:20] "POST /socket.io/?EIO=4&transport=polling&t=Q8kawxp&sid=hxsqbKvCcyy428twAABs HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 19:29:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8kawxq&sid=hxsqbKvCcyy428twAABs HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 19:29:20] "GET /socket.io/?EIO=4&transport=polling&t=Q8kax0f&sid=hxsqbKvCcyy428twAABs HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 19:29:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8kb1oS HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 19:29:48] "GET /apple-touch-icon-precomposed.png HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 19:29:48] "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 19:29:48] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [30/Nov/2026 19:29:48] "POST /socket.io/?EIO=4&transport=polling&t=Q8kb1t0&sid=LzNvI1gxknkErOtFAABu HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 19:29:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8kb1t1&sid=LzNvI1gxknkErOtFAABu HTTP/1.1" 200 -
+127.0.0.1 - - [30/Nov/2026 22:29:26] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 01:57:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8lzlY_ HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 01:57:25] "POST /socket.io/?EIO=4&transport=polling&t=Q8lzlmz&sid=g0fzZfZ3oF47oJ2NAABw HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 01:57:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8lzlm_&sid=g0fzZfZ3oF47oJ2NAABw HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 01:57:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8lzlqy&sid=g0fzZfZ3oF47oJ2NAABw HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 06:43:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8m_CHA HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 06:43:22] "POST /socket.io/?EIO=4&transport=polling&t=Q8m_CTp&sid=ZshLbZborfXgPSJIAABy HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 06:43:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8m_CTr&sid=ZshLbZborfXgPSJIAABy HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 06:43:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8m_CXx&sid=ZshLbZborfXgPSJIAABy HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:19:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:19:49] "GET /socket.io/?EIO=4&transport=polling&t=Q8n7YKc HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:19:50] "POST /socket.io/?EIO=4&transport=polling&t=Q8n7YPd&sid=HUYcTaajLFo8nwRWAAB0 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:19:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8n7YPe&sid=HUYcTaajLFo8nwRWAAB0 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:19:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8n7YT-&sid=HUYcTaajLFo8nwRWAAB0 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:19:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8n7YXv&sid=HUYcTaajLFo8nwRWAAB0 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:41:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:41:22] "GET /socket.io/?EIO=4&transport=polling&t=Q8nCUD7 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:41:23] "POST /socket.io/?EIO=4&transport=polling&t=Q8nCUGX&sid=uWX8Q4FnRTWKX03aAAB2 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:41:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8nCUGY&sid=uWX8Q4FnRTWKX03aAAB2 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 07:41:23] "GET /socket.io/?EIO=4&transport=polling&t=Q8nCUKK&sid=uWX8Q4FnRTWKX03aAAB2 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 08:15:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8nKAgS HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 08:15:01] "POST /socket.io/?EIO=4&transport=polling&t=Q8nKAt7&sid=HIaTwJew_apmANjKAAB4 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 08:15:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8nKAt8&sid=HIaTwJew_apmANjKAAB4 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 08:15:01] "GET /socket.io/?EIO=4&transport=polling&t=Q8nKAxY&sid=HIaTwJew_apmANjKAAB4 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 08:39:47] "GET /socket.io/?EIO=4&transport=polling&t=Q8nPrbq HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 08:39:48] "POST /socket.io/?EIO=4&transport=polling&t=Q8nPr-i&sid=gCmWGY1_9gKysTLaAAB6 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 08:39:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8nPr-k&sid=gCmWGY1_9gKysTLaAAB6 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 08:39:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8nPs3L&sid=gCmWGY1_9gKysTLaAAB6 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:55:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:55:16] "GET /socket.io/?EIO=4&transport=polling&t=Q8o6b9K HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:55:17] "POST /socket.io/?EIO=4&transport=polling&t=Q8o6bDa&sid=R67F2jEb4XpKQVHVAAB8 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:55:17] "GET /socket.io/?EIO=4&transport=polling&t=Q8o6bDb&sid=R67F2jEb4XpKQVHVAAB8 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:55:17] "GET /socket.io/?EIO=4&transport=polling&t=Q8o6bHw&sid=R67F2jEb4XpKQVHVAAB8 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 14:05:18] "GET /socket.io/?EIO=4&transport=polling&t=Q8oaLai HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 14:05:18] "POST /socket.io/?EIO=4&transport=polling&t=Q8oaLqc&sid=ITtC4FijD7OuoTg2AAB- HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 14:05:18] "GET /socket.io/?EIO=4&transport=polling&t=Q8oaLqe&sid=ITtC4FijD7OuoTg2AAB- HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 14:05:18] "GET /socket.io/?EIO=4&transport=polling&t=Q8oaLvq&sid=ITtC4FijD7OuoTg2AAB- HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 14:05:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8oaNX_ HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 14:05:25] "POST /socket.io/?EIO=4&transport=polling&t=Q8oaNeK&sid=WFhu9Ln7RRYZ0VDpAACA HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 14:05:25] "GET /socket.io/?EIO=4&transport=polling&t=Q8oaNeL&sid=WFhu9Ln7RRYZ0VDpAACA HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 14:05:26] "GET /socket.io/?EIO=4&transport=polling&t=Q8oaNjd&sid=WFhu9Ln7RRYZ0VDpAACA HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 15:04:28] "GET /socket.io/?EIO=4&transport=polling&t=Q8onulx HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 15:04:29] "POST /socket.io/?EIO=4&transport=polling&t=Q8onv23&sid=Y2ac7HfTfX9ETJPtAACC HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 15:04:29] "GET /socket.io/?EIO=4&transport=polling&t=Q8onv25&sid=Y2ac7HfTfX9ETJPtAACC HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 15:04:29] "GET /socket.io/?EIO=4&transport=polling&t=Q8onv63&sid=Y2ac7HfTfX9ETJPtAACC HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 17:11:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8pEunR HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 17:11:11] "POST /socket.io/?EIO=4&transport=polling&t=Q8pEuys&sid=fHURp4AIdE3pDpVIAACE HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 17:11:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8pEuyt&sid=fHURp4AIdE3pDpVIAACE HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 17:11:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8pEv12&sid=fHURp4AIdE3pDpVIAACE HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:37:26] "GET /socket.io/?EIO=4&transport=polling&t=Q8pmNJO HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:37:27] "POST /socket.io/?EIO=4&transport=polling&t=Q8pmNXB&sid=uJAI2whXoOLpStUzAACG HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:37:27] "GET /socket.io/?EIO=4&transport=polling&t=Q8pmNXD&sid=uJAI2whXoOLpStUzAACG HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 19:37:27] "GET /socket.io/?EIO=4&transport=polling&t=Q8pmNbU&sid=uJAI2whXoOLpStUzAACG HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 22:21:11] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 22:42:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8qQfG4 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 22:42:10] "POST /socket.io/?EIO=4&transport=polling&t=Q8qQfTG&sid=10IB54AmZVXeMHwbAACI HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 22:42:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8qQfTI&sid=10IB54AmZVXeMHwbAACI HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 22:42:10] "GET /socket.io/?EIO=4&transport=polling&t=Q8qQfXO&sid=10IB54AmZVXeMHwbAACI HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 23:19:45] "GET /socket.io/?EIO=4&transport=polling&t=Q8qZFy6 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 23:19:46] "POST /socket.io/?EIO=4&transport=polling&t=Q8qZG9D&sid=8p6fsQTuNpQh6KvpAACK HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 23:19:46] "GET /socket.io/?EIO=4&transport=polling&t=Q8qZG9E&sid=8p6fsQTuNpQh6KvpAACK HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 23:19:46] "GET /socket.io/?EIO=4&transport=polling&t=Q8qZGDM&sid=8p6fsQTuNpQh6KvpAACK HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 00:34:55] "GET /socket.io/?EIO=4&transport=polling&t=Q8qqSyw HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 00:34:55] "POST /socket.io/?EIO=4&transport=polling&t=Q8qqT9j&sid=caSAv0wJ4NLxyyGSAACM HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 00:34:55] "GET /socket.io/?EIO=4&transport=polling&t=Q8qqT9k&sid=caSAv0wJ4NLxyyGSAACM HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 00:34:56] "GET /socket.io/?EIO=4&transport=polling&t=Q8qqTDg&sid=caSAv0wJ4NLxyyGSAACM HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:02:56] "GET /socket.io/?EIO=4&transport=polling&t=Q8qwtEU HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:02:56] "POST /socket.io/?EIO=4&transport=polling&t=Q8qwtRh&sid=t4HlJyjjtIjdox2uAACO HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:02:56] "GET /socket.io/?EIO=4&transport=polling&t=Q8qwtRi&sid=t4HlJyjjtIjdox2uAACO HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:02:56] "GET /socket.io/?EIO=4&transport=polling&t=Q8qwtVt&sid=t4HlJyjjtIjdox2uAACO HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:10:06] "GET /socket.io/?EIO=4&transport=polling&t=Q8qyWWX HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:10:07] "POST /socket.io/?EIO=4&transport=polling&t=Q8qyWaN&sid=Iz41F66Pfmc4VJpeAACQ HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:10:07] "GET /socket.io/?EIO=4&transport=polling&t=Q8qyWaP&sid=Iz41F66Pfmc4VJpeAACQ HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:10:07] "GET /socket.io/?EIO=4&transport=polling&t=Q8qyWeX&sid=Iz41F66Pfmc4VJpeAACQ HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:38:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8r2vmA HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:38:03] "POST /socket.io/?EIO=4&transport=polling&t=Q8r2vr6&sid=d8iY-rimIphEbqqUAACS HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:38:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8r2vr7&sid=d8iY-rimIphEbqqUAACS HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:38:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8r2vv7&sid=d8iY-rimIphEbqqUAACS HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:56:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8r7CZg HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:56:48] "POST /socket.io/?EIO=4&transport=polling&t=Q8r7Cdx&sid=7GHDt6QAGF-NLHPGAACU HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:56:48] "GET /socket.io/?EIO=4&transport=polling&t=Q8r7Cdz&sid=7GHDt6QAGF-NLHPGAACU HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 01:56:49] "GET /socket.io/?EIO=4&transport=polling&t=Q8r7Chy&sid=7GHDt6QAGF-NLHPGAACU HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 04:04:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8raN2p HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 04:04:14] "POST /socket.io/?EIO=4&transport=polling&t=Q8raNEi&sid=f57LttJNyqdl3S08AACW HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 04:04:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8raNEj&sid=f57LttJNyqdl3S08AACW HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 04:04:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8raNIH&sid=f57LttJNyqdl3S08AACW HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 04:25:59] "GET /socket.io/?EIO=4&transport=polling&t=Q8rfLet HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 04:25:59] "POST /socket.io/?EIO=4&transport=polling&t=Q8rfLqz&sid=QdUyDxat6uiIu5pwAACY HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 04:25:59] "GET /socket.io/?EIO=4&transport=polling&t=Q8rfLq-&sid=QdUyDxat6uiIu5pwAACY HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 04:25:59] "GET /socket.io/?EIO=4&transport=polling&t=Q8rfLv9&sid=QdUyDxat6uiIu5pwAACY HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 05:50:54] "GET /socket.io/?EIO=4&transport=polling&t=Q8rynVe HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 05:50:54] "POST /socket.io/?EIO=4&transport=polling&t=Q8rynhc&sid=eF3wNx7xxvUPvwMCAACa HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 05:50:54] "GET /socket.io/?EIO=4&transport=polling&t=Q8rynhd&sid=eF3wNx7xxvUPvwMCAACa HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 05:50:54] "GET /socket.io/?EIO=4&transport=polling&t=Q8rynlb&sid=eF3wNx7xxvUPvwMCAACa HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 07:20:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 07:20:30] "GET /socket.io/?EIO=4&transport=polling&t=Q8sHIIE HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 07:20:31] "POST /socket.io/?EIO=4&transport=polling&t=Q8sHIM7&sid=xux1w3lkCUNSlxjUAACc HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 07:20:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8sHIM9&sid=xux1w3lkCUNSlxjUAACc HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 07:20:31] "GET /socket.io/?EIO=4&transport=polling&t=Q8sHIQF&sid=xux1w3lkCUNSlxjUAACc HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:10:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8suHEm HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:10:50] "POST /socket.io/?EIO=4&transport=polling&t=Q8suHPv&sid=uDRa3enB6fi2VNh_AACe HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:10:50] "GET /socket.io/?EIO=4&transport=polling&t=Q8suHPx&sid=uDRa3enB6fi2VNh_AACe HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:10:51] "GET /socket.io/?EIO=4&transport=polling&t=Q8suHU4&sid=uDRa3enB6fi2VNh_AACe HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:41:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:41:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8s_Dt6 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:41:11] "POST /socket.io/?EIO=4&transport=polling&t=Q8s_Dxy&sid=N1Xjh8kHmxHdn7K3AACg HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:41:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8s_Dxz&sid=N1Xjh8kHmxHdn7K3AACg HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 10:41:11] "GET /socket.io/?EIO=4&transport=polling&t=Q8s_E0K&sid=N1Xjh8kHmxHdn7K3AACg HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 12:19:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8tLdPw HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 12:19:03] "POST /socket.io/?EIO=4&transport=polling&t=Q8tLdd9&sid=APKVrARLbP4j2r7mAACi HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 12:19:03] "GET /socket.io/?EIO=4&transport=polling&t=Q8tLddB&sid=APKVrARLbP4j2r7mAACi HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 13:40:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8teCdJ HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 13:40:14] "POST /socket.io/?EIO=4&transport=polling&t=Q8teCqC&sid=2aBiMYqb4CpobSuwAACk HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 13:40:14] "GET /socket.io/?EIO=4&transport=polling&t=Q8teCqD&sid=2aBiMYqb4CpobSuwAACk HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 13:40:15] "GET /socket.io/?EIO=4&transport=polling&t=Q8teCuG&sid=2aBiMYqb4CpobSuwAACk HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 15:23:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8t_ueJ HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 15:23:44] "POST /socket.io/?EIO=4&transport=polling&t=Q8t_urx&sid=b8foGkE7H1iI-lmOAACm HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 15:23:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8t_ury&sid=b8foGkE7H1iI-lmOAACm HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 15:23:44] "GET /socket.io/?EIO=4&transport=polling&t=Q8t_uw7&sid=b8foGkE7H1iI-lmOAACm HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 22:06:51] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [02/Dec/2026 22:06:51] "HEAD / HTTP/1.1" 200 -

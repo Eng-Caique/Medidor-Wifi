@@ -1,0 +1,109 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f06ch (127084) map[0m
+[0;32mI (116) esp_image: segment 1: paddr=0002f094 vaddr=3ffb0000 size=00f84h (  3972) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=975f0h (620016) map[0m
+[0;32mI (341) esp_image: segment 3: paddr=000c7618 vaddr=3ffb0f84 size=03720h ( 14112) load[0m
+[0;32mI (347) esp_image: segment 4: paddr=000cad40 vaddr=40080000 size=15c90h ( 89232) load[0m
+[0;32mI (383) esp_image: segment 5: paddr=000e09d8 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (395) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (395) boot: Disabling RNG early entropy source...[0m
+[0;32mI (405) cpu_start: Multicore app[0m
+[0;32mI (413) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (414) cpu_start: Pro cpu start user code[0m
+[0;32mI (414) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (416) app_init: Application information:[0m
+[0;32mI (419) app_init: Project name:     app-template[0m
+[0;32mI (424) app_init: App version:      1[0m
+[0;32mI (427) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (432) app_init: ELF file SHA256:  14c44bf1c...[0m
+[0;32mI (437) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (440) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (444) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (448) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (452) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (458) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (463) heap_init: At 3FFB9310 len 00026CF0 (155 KiB): DRAM[0m
+[0;32mI (468) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (474) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (479) heap_init: At 40095C90 len 0000A370 (40 KiB): IRAM[0m
+[0;32mI (486) spi_flash: detected chip: generic[0m
+[0;32mI (488) spi_flash: flash io: dio[0m
+[0;33mW (491) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (505) main_task: Started on CPU0[0m
+[0;32mI (505) main_task: Calling app_main()[0m
+[0;32mI (505) MAIN: ================================[0m
+[0;32mI (505) MAIN: INICIANDO SISTEMA[0m
+[0;32mI (515) MAIN: ================================[0m
+[0;32mI (515) MAIN: ADC inicializado![0m
+[0;32mI (515) MAIN: Barramento I2C iniciado![0m
+[0;32mI (525) MAIN: SDA: GPIO21[0m
+[0;32mI (525) MAIN: SCL: GPIO22[0m
+[0;32mI (525) MAIN: I2C inicializado![0m
+[1;31mE (535) MAIN: SHT30 nao encontrado: ESP_ERR_NOT_FOUND[0m
+[0;32mI (535) MAIN: Iniciando Wi-Fi...[0m
+[0;32mI (575) wifi:wifi driver task: 3ffc1464, prio:23, stack:6656, core=0[0m
+[0;32mI (585) wifi:wifi firmware version: e12a754[0m
+[0;32mI (585) wifi:wifi certification version: v7.0[0m
+[0;32mI (585) wifi:config NVS flash: enabled[0m
+[0;32mI (585) wifi:config nano formatting: disabled[0m
+[0;32mI (595) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (595) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (595) wifi:Init management short buffer num: 32[0m
+[0;32mI (605) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (605) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (615) wifi:Init static rx buffer num: 10[0m
+[0;32mI (615) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (625) wifi_init: rx ba win: 6[0m
+[0;32mI (625) wifi_init: accept mbox: 6[0m
+[0;32mI (625) wifi_init: tcpip mbox: 32[0m
+[0;32mI (625) wifi_init: udp mbox: 6[0m
+[0;32mI (635) wifi_init: tcp mbox: 6[0m
+[0;32mI (635) wifi_init: tcp tx win: 5760[0m
+[0;32mI (635) wifi_init: tcp rx win: 5760[0m
+[0;32mI (645) wifi_init: tcp mss: 1440[0m
+[0;32mI (645) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (645) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (655) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (665) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (745) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (765) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (765) wifi:enable tsf[0m
+[0;32mI (785) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (785) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1445) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1475) wifi:Association refused temporarily time 999, comeback time 1099 (TUs)[0m
+[0;32mI (2595) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3315) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3335) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3425) wifi:connected with CLIP-2.4GHZ, aid = 10, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3425) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -63, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3435) wifi:pm start, type: 1[0m
+
+[0;32mI (3435) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3465) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3495) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (4435) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4495) esp_netif_handlers: sta ip: 172.16.1.157, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4495) WIFI: Conectado! IP: 172.16.1.157[0m
+[0;32mI (4495) WIFI: Wi-Fi conectado com sucesso![0m
+[0;32mI (4495) MAIN: Wi-Fi inicializado![0m
+[0;32mI (4505) WEBSERVER: Servidor HTTP iniciado![0m
+[0;32mI (4505) WEBSERVER: Pagina principal: /[0m
+[0;32mI (4505) WEBSERVER: Dados dos sensores: /dados[0m
+[0;32mI (4515) MAIN: Servidor web iniciado![0m
+[0;32mI (4515) MAIN: Sistema inicializado![0m
+[0;32mI (4515) main_task: Returned from app_main()[0m

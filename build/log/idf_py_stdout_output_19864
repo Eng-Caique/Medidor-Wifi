@@ -1,0 +1,471 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+ets Jul 29 2019 12:2�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a4bch ( 42172) map[0m
+[0;32mI (101) esp_image: segment 1: paddr=0001a4e4 vaddr=3ffb0000 size=02b78h ( 11128) load[0m
+[0;32mI (106) esp_image: segment 2: paddr=0001d064 vaddr=40080000 size=02fb4h ( 12212) load[0m
+[0;32mI (111) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=10bech ( 68588) map[0m
+[0;32mI (137) esp_image: segment 4: paddr=00030c14 vaddr=40082fb4 size=083f8h ( 33784) load[0m
+[0;32mI (151) esp_image: segment 5: paddr=00039014 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (157) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (157) boot: Disabling RNG early entropy source...[0m
+[0;32mI (169) cpu_start: Multicore app[0m
+[0;32mI (177) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (178) cpu_start: Pro cpu start user code[0m
+[0;32mI (178) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (180) app_init: Application information:[0m
+[0;32mI (183) app_init: Project name:     app-template[0m
+[0;32mI (188) app_init: App version:      1[0m
+[0;32mI (191) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (196) app_init: ELF file SHA256:  4767c0282...[0m
+[0;32mI (200) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (204) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (208) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (212) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (216) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (222) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (227) heap_init: At 3FFB3600 len 0002CA00 (178 KiB): DRAM[0m
+[0;32mI (232) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (238) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (243) heap_init: At 4008B3AC len 00014C54 (83 KiB): IRAM[0m
+[0;32mI (250) spi_flash: detected chip: generic[0m
+[0;32mI (252) spi_flash: flash io: dio[0m
+[0;33mW (255) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (269) main_task: Started on CPU0[0m
+[0;32mI (269) main_task: Calling app_main()[0m
+[0;32mI (269) MAIN: ================================[0m
+[0;32mI (269) MAIN: TESTE DE TEMPERATURA E UMIDADE[0m
+[0;32mI (279) MAIN: SHT30 - ENDERECO 0x44[0m
+[0;32mI (279) MAIN: ================================[0m
+[0;32mI (289) MAIN: Barramento I2C iniciado[0m
+[0;32mI (289) MAIN: SDA: GPIO25[0m
+[0;32mI (289) MAIN: SCL: GPIO26[0m
+[0;32mI (289) MAIN: SHT30 configurado no endereco 0x44[0m
+[0;32mI (299) MAIN: Iniciando leituras...[0m
+[1;31mE (1309) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (1309) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (1309) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (1309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (1319) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (3319) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (3319) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (3319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (3319) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (5329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (5329) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (8339) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (8339) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (8339) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (8339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (8349) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (10349) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (10349) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (10349) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (10349) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (12359) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (12359) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (14359) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (14359) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (16359) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (16359) MAIN: Falha na leitura do SHT30![0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a4bch ( 42172) map[0m
+[0;32mI (101) esp_image: segment 1: paddr=0001a4e4 vaddr=3ffb0000 size=02b78h ( 11128) load[0m
+[0;32mI (106) esp_image: segment 2: paddr=0001d064 vaddr=40080000 size=02fb4h ( 12212) load[0m
+[0;32mI (111) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=10bech ( 68588) map[0m
+[0;32mI (137) esp_image: segment 4: paddr=00030c14 vaddr=40082fb4 size=083f8h ( 33784) load[0m
+[0;32mI (151) esp_image: segment 5: paddr=00039014 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (157) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (157) boot: Disabling RNG early entropy source...[0m
+[0;32mI (169) cpu_start: Multicore app[0m
+[0;32mI (177) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (178) cpu_start: Pro cpu start user code[0m
+[0;32mI (178) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (180) app_init: Application information:[0m
+[0;32mI (183) app_init: Project name:     app-template[0m
+[0;32mI (188) app_init: App version:      1[0m
+[0;32mI (191) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (196) app_init: ELF file SHA256:  4767c0282...[0m
+[0;32mI (200) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (204) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (208) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (212) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (216) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (222) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (227) heap_init: At 3FFB3600 len 0002CA00 (178 KiB): DRAM[0m
+[0;32mI (232) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (238) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (243) heap_init: At 4008B3AC len 00014C54 (83 KiB): IRAM[0m
+[0;32mI (250) spi_flash: detected chip: generic[0m
+[0;32mI (252) spi_flash: flash io: dio[0m
+[0;33mW (255) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (269) main_task: Started on CPU0[0m
+[0;32mI (269) main_task: Calling app_main()[0m
+[0;32mI (269) MAIN: ================================[0m
+[0;32mI (269) MAIN: TESTE DE TEMPERATURA E UMIDADE[0m
+[0;32mI (279) MAIN: SHT30 - ENDERECO 0x44[0m
+[0;32mI (279) MAIN: ================================[0m
+[0;32mI (289) MAIN: Barramento I2C iniciado[0m
+[0;32mI (289) MAIN: SDA: GPIO25[0m
+[0;32mI (289) MAIN: SCL: GPIO26[0m
+[0;32mI (289) MAIN: SHT30 configurado no endereco 0x44[0m
+[0;32mI (299) MAIN: Iniciando leituras...[0m
+[1;31mE (299) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (2309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (2309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (5319) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (5319) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (5319) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (5319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (5329) MAIN: Falha na leitura do SHT30![0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a4bch ( 42172) map[0m
+[0;32mI (101) esp_image: segment 1: paddr=0001a4e4 vaddr=3ffb0000 size=02b78h ( 11128) load[0m
+[0;32mI (106) esp_image: segment 2: paddr=0001d064 vaddr=40080000 size=02fb4h ( 12212) load[0m
+[0;32mI (111) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=10bech ( 68588) map[0m
+[0;32mI (137) esp_image: segment 4: paddr=00030c14 vaddr=40082fb4 size=083f8h ( 33784) load[0m
+[0;32mI (151) esp_image: segment 5: paddr=00039014 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (157) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (157) boot: Disabling RNG early entropy source...[0m
+[0;32mI (169) cpu_start: Multicore app[0m
+[0;32mI (177) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (178) cpu_start: Pro cpu start user code[0m
+[0;32mI (178) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (180) app_init: Application information:[0m
+[0;32mI (183) app_init: Project name:     app-template[0m
+[0;32mI (188) app_init: App version:      1[0m
+[0;32mI (191) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (196) app_init: ELF file SHA256:  4767c0282...[0m
+[0;32mI (200) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (204) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (208) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (212) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (216) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (222) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (227) heap_init: At 3FFB3600 len 0002CA00 (178 KiB): DRAM[0m
+[0;32mI (232) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (238) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (243) heap_init: At 4008B3AC len 00014C54 (83 KiB): IRAM[0m
+[0;32mI (250) spi_flash: detected chip: generic[0m
+[0;32mI (252) spi_flash: flash io: dio[0m
+[0;33mW (255) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (269) main_task: Started on CPU0[0m
+[0;32mI (269) main_task: Calling app_main()[0m
+[0;32mI (269) MAIN: ================================[0m
+[0;32mI (269) MAIN: TESTE DE TEMPERATURA E UMIDADE[0m
+[0;32mI (279) MAIN: SHT30 - ENDERECO 0x44[0m
+[0;32mI (279) MAIN: ================================[0m
+[0;32mI (289) MAIN: Barramento I2C iniciado[0m
+[0;32mI (289) MAIN: SDA: GPIO25[0m
+[0;32mI (289) MAIN: SCL: GPIO26[0m
+[0;32mI (289) MAIN: SHT30 configurado no endereco 0x44[0m
+[0;32mI (299) MAIN: Iniciando leituras...[0m
+[1;31mE (299) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (2309) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (2309) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (5319) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (5319) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (5319) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (5319) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (5329) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (7329) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (7329) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (7329) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (7329) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (9339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (9339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (11339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (11339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (13339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (13339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (15339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (15339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (17339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (17339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (19339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (19339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (21339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (21339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (23339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (23339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (25339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (25339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (27339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (27339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (29339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (29339) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (31339) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (31339) MAIN: Falha na leitura do SHT30![0m
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x1b (SPI_F�I (13) boot: ESP-IDF v6.1 2nd stage bootloader
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (24) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a4bch ( 42172) map[0m
+[0;32mI (86) esp_image: segment 1: paddr=0001a4e4 vaddr=3ffb0000 size=02b78h ( 11128) load[0m
+[0;32mI (91) esp_image: segment 2: paddr=0001d064 vaddr=40080000 size=02fb4h ( 12212) load[0m
+[0;32mI (96) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=10bech ( 68588) map[0m
+[0;32mI (122) esp_image: segment 4: paddr=00030c14 vaddr=40082fb4 size=083f8h ( 33784) load[0m
+[0;32mI (136) esp_image: segment 5: paddr=00039014 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (142) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (142) boot: Disabling RNG early entropy source...[0m
+[0;32mI (154) cpu_start: Multicore app[0m
+[0;32mI (162) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (162) cpu_start: Pro cpu start user code[0m
+[0;32mI (162) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (164) app_init: Application information:[0m
+[0;32mI (168) app_init: Project name:     app-template[0m
+[0;32mI (172) app_init: App version:      1[0m
+[0;32mI (176) app_init: Compile time:     Nov 23 2026 11:16:24[0m
+[0;32mI (181) app_init: ELF file SHA256:  4767c0282...[0m
+[0;32mI (185) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (189) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (193) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (197) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (201) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (207) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (212) heap_init: At 3FFB3600 len 0002CA00 (178 KiB): DRAM[0m
+[0;32mI (217) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (222) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (228) heap_init: At 4008B3AC len 00014C54 (83 KiB): IRAM[0m
+[0;32mI (235) spi_flash: detected chip: generic[0m
+[0;32mI (237) spi_flash: flash io: dio[0m
+[0;33mW (240) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (253) main_task: Calling app_main()[0m
+[0;32mI (253) MAIN: ================================[0m
+[0;32mI (253) MAIN: TESTE DE TEMPERATURA E UMIDADE[0m
+[0;32mI (263) MAIN: SHT30 - ENDERECO 0x44[0m
+[0;32mI (263) MAIN: ================================[0m
+[0;32mI (273) MAIN: Barramento I2C iniciado[0m
+[0;32mI (273) MAIN: SDA: GPIO25[0m
+[0;32mI (273) MAIN: SCL: GPIO26[0m
+[0;32mI (273) MAIN: SHT30 configurado no endereco 0x44[0m
+[0;32mI (283) MAIN: Iniciando leituras...[0m
+[1;31mE (283) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (293) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (2293) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (2293) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (4293) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (4293) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (6293) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (6293) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (9303) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (9303) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (9303) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (9303) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (9313) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (11313) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (11313) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (11313) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (11313) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (13323) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (13323) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (15323) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (15323) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (18333) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (18333) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (18333) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (18333) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (18343) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (20343) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (20343) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (20343) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (20343) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (22353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (22353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (24353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (24353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (26353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (26353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (28353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (28353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (30353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (30353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (32353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (32353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (34353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (34353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (36353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (36353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (38353) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (38353) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (41363) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (41363) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (41363) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (41363) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (41373) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (43373) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (43373) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (43373) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (43373) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (45383) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (45383) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (45383) i2c.master: I2C hardware timeout detected[0m
+[1;31mE (45383) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (45393) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (47393) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (47393) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (47393) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (47393) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (49403) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (49403) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (51403) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (51403) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (53403) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (53403) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (55403) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (55403) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (57403) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (57403) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (60413) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (60413) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (60413) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (60413) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (60423) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (62423) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (62423) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (62423) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (62423) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (65433) i2c.master: I2C software timeout[0m
+[1;31mE (65433) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (65433) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (67433) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (67433) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (68443) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (68443) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (68443) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (68443) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (68453) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (70453) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (70453) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (70453) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (70453) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (72463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (72463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (74463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (74463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (76463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (76463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (78463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (78463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (80463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (80463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (82463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (82463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (84463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (84463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (86463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (86463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (88463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (88463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (90463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (90463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (92463) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (92463) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (95473) i2c.master: I2C bus is still busy but software timeout detected[0m
+[0;33mW (95473) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (95473) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (95473) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (95483) MAIN: Falha na leitura do SHT30![0m
+[0;33mW (97483) i2c.common: GPIO 25 is not usable, maybe conflict with others[0m
+[0;33mW (97483) i2c.common: GPIO 26 is not usable, maybe conflict with others[0m
+[1;31mE (97483) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (97483) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (99493) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (99493) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (101493) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (101493) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (103493) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (103493) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (105493) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (105493) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (107493) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (107493) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (109493) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (109493) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (111493) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (111493) MAIN: Falha na leitura do SHT30![0m
+[1;31mE (113493) MAIN: Erro ao enviar comando: ESP_ERR_INVALID_RESPONSE[0m
+[1;31mE (113493) MAIN: Falha na leitura do SHT30![0m

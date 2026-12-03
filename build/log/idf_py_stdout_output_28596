@@ -1,0 +1,435 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6272
+load:0x40078000,len:15824
+load:0x40080400,len:3988
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=20a3ch (133692) map[0m
+[0;32mI (134) esp_image: segment 1: paddr=00030a64 vaddr=3ffb0000 size=04658h ( 18008) load[0m
+[0;32mI (141) esp_image: segment 2: paddr=000350c4 vaddr=40080000 size=0af54h ( 44884) load[0m
+[0;32mI (160) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a4f7ch (675708) map[0m
+[0;32mI (401) esp_image: segment 4: paddr=000e4fa4 vaddr=4008af54 size=0a810h ( 43024) load[0m
+[0;32mI (418) esp_image: segment 5: paddr=000ef7bc vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (430) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (430) boot: Disabling RNG early entropy source...[0m
+[0;32mI (440) cpu_start: Multicore app[0m
+[0;32mI (449) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (449) cpu_start: Pro cpu start user code[0m
+[0;32mI (449) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (451) app_init: Application information:[0m
+[0;32mI (455) app_init: Project name:     app-template[0m
+[0;32mI (459) app_init: App version:      1[0m
+[0;32mI (462) app_init: Compile time:     Nov 25 2026 08:28:47[0m
+[0;32mI (467) app_init: ELF file SHA256:  07aa3d45c...[0m
+[0;32mI (472) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (475) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (479) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (483) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (487) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (493) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (498) heap_init: At 3FFB97B8 len 00026848 (154 KiB): DRAM[0m
+[0;32mI (504) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (509) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (514) heap_init: At 40095764 len 0000A89C (42 KiB): IRAM[0m
+[0;32mI (521) spi_flash: detected chip: generic[0m
+[0;32mI (523) spi_flash: flash io: dio[0m
+[0;33mW (526) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (540) main_task: Started on CPU0[0m
+[0;32mI (540) main_task: Calling app_main()[0m
+[0;32mI (540) MEDIDOR_WIFI: ==================================[0m
+[0;32mI (540) MEDIDOR_WIFI:        MEDIDOR 4-20 mA[0m
+[0;32mI (550) MEDIDOR_WIFI:        SEIS CANAIS[0m
+[0;32mI (550) MEDIDOR_WIFI: ==================================[0m
+[0;32mI (580) MEDIDOR_WIFI: Inicializando ADC...[0m
+[0;32mI (590) ADC: Calibracao ADC ativada.[0m
+[0;32mI (590) ADC: ADC configurado para 6 canais. Filtro: mediana de 7 blocos x 64 amostras + EMA adaptativo.[0m
+[0;33mW (590) ADC: O mapeamento atual ainda utiliza GPIO36 e GPIO39; confirme a disponibilidade fisica na placa.[0m
+[0;32mI (600) MEDIDOR_WIFI: ADC pronto![0m
+[0;32mI (600) MEDIDOR_WIFI: Inicializando Wi-Fi...[0m
+[0;32mI (620) wifi:wifi driver task: 3ffc12e4, prio:23, stack:6656, core=0[0m
+[0;32mI (630) wifi:wifi firmware version: e12a754[0m
+[0;32mI (630) wifi:wifi certification version: v7.0[0m
+[0;32mI (630) wifi:config NVS flash: enabled[0m
+[0;32mI (630) wifi:config nano formatting: disabled[0m
+[0;32mI (630) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (640) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (640) wifi:Init management short buffer num: 32[0m
+[0;32mI (650) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (650) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (660) wifi:Init static rx buffer num: 10[0m
+[0;32mI (660) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (670) wifi_init: rx ba win: 6[0m
+[0;32mI (670) wifi_init: accept mbox: 6[0m
+[0;32mI (670) wifi_init: tcpip mbox: 32[0m
+[0;32mI (670) wifi_init: udp mbox: 6[0m
+[0;32mI (680) wifi_init: tcp mbox: 6[0m
+[0;32mI (680) wifi_init: tcp tx win: 5760[0m
+[0;32mI (680) wifi_init: tcp rx win: 5760[0m
+[0;32mI (680) wifi_init: tcp mss: 1440[0m
+[0;32mI (690) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (690) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (700) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (770) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (800) wifi:mode : sta (e0:8c:fe:6e:f4:70)[0m
+[0;32mI (800) wifi:enable tsf[0m
+[0;32mI (800) MEDIDOR_WIFI: Wi-Fi inicializado![0m
+[0;32mI (800) MEDIDOR_WIFI: Conectando ao Wi-Fi...[0m
+[0;32mI (810) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (810) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1460) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1480) wifi:Association refused temporarily time 1000, comeback time 1100 (TUs)[0m
+[0;32mI (1500) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (1510) MEDIDOR_WIFI: UMIDADE: 95.27 %[0m
+[0;32mI (1510) MEDIDOR_WIFI: Umidade - Tensao: 2.274 V[0m
+[0;32mI (1510) MEDIDOR_WIFI: Umidade - Corrente: 19.244 mA[0m
+[0;32mI (1510) MEDIDOR_WIFI: TEMPERATURA: 23.60 C[0m
+[0;32mI (1520) MEDIDOR_WIFI: Temperatura - Tensao: 1.356 V[0m
+[0;32mI (1520) MEDIDOR_WIFI: Temperatura - Corrente: 11.269 mA[0m
+[0;32mI (1520) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (1530) MEDIDOR_WIFI: UMIDADE: 94.05 %[0m
+[0;32mI (1530) MEDIDOR_WIFI: Umidade - Tensao: 2.236 V[0m
+[0;32mI (1540) MEDIDOR_WIFI: Umidade - Corrente: 19.049 mA[0m
+[0;32mI (1540) MEDIDOR_WIFI: TEMPERATURA: 23.38 C[0m
+[0;32mI (1550) MEDIDOR_WIFI: Temperatura - Tensao: 1.334 V[0m
+[0;32mI (1550) MEDIDOR_WIFI: Temperatura - Corrente: 11.244 mA[0m
+[0;32mI (1560) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (1560) MEDIDOR_WIFI: UMIDADE: 87.11 % | 2.135 V | 17.937 mA[0m
+[0;32mI (1570) MEDIDOR_WIFI: TEMPERATURA: 22.88 C | 1.192 V | 10.098 mA[0m
+[0;32mI (2600) wifi:state: assoc -> auth (0xb0)[0m
+[0;32mI (3250) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (3260) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (3260) MEDIDOR_WIFI: UMIDADE: 95.27 %[0m
+[0;32mI (3260) MEDIDOR_WIFI: Umidade - Tensao: 2.274 V[0m
+[0;32mI (3260) MEDIDOR_WIFI: Umidade - Corrente: 19.244 mA[0m
+[0;32mI (3270) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (3270) MEDIDOR_WIFI: TEMPERATURA: 23.60 C[0m
+[0;32mI (3280) MEDIDOR_WIFI: Temperatura - Tensao: 1.356 V[0m
+[0;32mI (3280) MEDIDOR_WIFI: Temperatura - Corrente: 11.269 mA[0m
+[0;32mI (3280) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (3290) MEDIDOR_WIFI: UMIDADE: 94.05 %[0m
+[0;32mI (3300) wifi:connected with CLIP-2.4GHZ, aid = 8, channel 1, 40U, bssid = 6c:63:f8:9b:e6:2c[0m
+[0;32mI (3300) wifi:security: WPA3-SAE HUNT_AND_PECK, phy: bgn, rssi: -55, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (3310) wifi:pm start, type: 1[0m
+
+[0;32mI (3310) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3320) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (3330) MEDIDOR_WIFI: Umidade - Tensao: 2.236 V[0m
+[0;32mI (3330) MEDIDOR_WIFI: Umidade - Corrente: 19.049 mA[0m
+[0;32mI (3340) MEDIDOR_WIFI: TEMPERATURA: 23.38 C[0m
+[0;32mI (3340) wifi:<ba-add>idx:0 (ifx:0, 6c:63:f8:9b:e6:2c), tid:0, ssn:0, winSize:64[0m
+[0;32mI (3340) MEDIDOR_WIFI: Temperatura - Tensao: 1.334 V[0m
+[0;32mI (3350) MEDIDOR_WIFI: Temperatura - Corrente: 11.244 mA[0m
+[0;32mI (3360) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (3360) MEDIDOR_WIFI: UMIDADE: 87.11 % | 2.135 V | 17.937 mA[0m
+[0;32mI (3370) MEDIDOR_WIFI: TEMPERATURA: 22.88 C | 1.192 V | 10.098 mA[0m
+[0;32mI (4250) wifi:<ba-add>idx:1 (ifx:0, 6c:63:f8:9b:e6:2c), tid:6, ssn:2, winSize:64[0m
+[0;32mI (4360) esp_netif_handlers: sta ip: 172.16.1.96, mask: 255.255.255.0, gw: 172.16.1.1[0m
+[0;32mI (4360) MEDIDOR_WIFI: Wi-Fi conectado! IP: 172.16.1.96[0m
+[0;32mI (4360) MEDIDOR_WIFI: Cliente MQTT iniciado![0m
+[0;32mI (4490) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (4490) MEDIDOR_WIFI: UMIDADE: 95.27 %[0m
+[0;32mI (4490) MEDIDOR_WIFI: Umidade - Tensao: 2.274 V[0m
+[0;32mI (4500) MEDIDOR_WIFI: Umidade - Corrente: 19.244 mA[0m
+[0;32mI (4500) MEDIDOR_WIFI: TEMPERATURA: 23.53 C[0m
+[0;32mI (4500) MEDIDOR_WIFI: Temperatura - Tensao: 1.355 V[0m
+[0;32mI (4510) MEDIDOR_WIFI: Temperatura - Corrente: 11.260 mA[0m
+[0;32mI (4510) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (4520) MEDIDOR_WIFI: UMIDADE: 94.00 %[0m
+[0;32mI (4520) MEDIDOR_WIFI: Umidade - Tensao: 2.235 V[0m
+[0;32mI (4530) MEDIDOR_WIFI: Umidade - Corrente: 19.040 mA[0m
+[0;32mI (4530) MEDIDOR_WIFI: TEMPERATURA: 23.38 C[0m
+[0;32mI (4530) MEDIDOR_WIFI: Temperatura - Tensao: 1.334 V[0m
+[0;32mI (4540) MEDIDOR_WIFI: Temperatura - Corrente: 11.244 mA[0m
+[0;32mI (4540) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (4550) MEDIDOR_WIFI: UMIDADE: 87.84 % | 2.149 V | 18.055 mA[0m
+[0;32mI (4550) MEDIDOR_WIFI: TEMPERATURA: 24.11 C | 1.206 V | 10.217 mA[0m
+[0;32mI (4750) MEDIDOR_WIFI: MQTT conectado![0m
+[0;32mI (5690) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (5690) MEDIDOR_WIFI: UMIDADE: 95.91 %[0m
+[0;32mI (5690) MEDIDOR_WIFI: Umidade - Tensao: 2.286 V[0m
+[0;32mI (5690) MEDIDOR_WIFI: Umidade - Corrente: 19.345 mA[0m
+[0;32mI (5690) MEDIDOR_WIFI: TEMPERATURA: 24.40 C[0m
+[0;32mI (5700) MEDIDOR_WIFI: Temperatura - Tensao: 1.367 V[0m
+[0;32mI (5700) MEDIDOR_WIFI: Temperatura - Corrente: 11.360 mA[0m
+[0;32mI (5710) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (5710) MEDIDOR_WIFI: UMIDADE: 94.00 %[0m
+[0;32mI (5710) MEDIDOR_WIFI: Umidade - Tensao: 2.235 V[0m
+[0;32mI (5720) MEDIDOR_WIFI: Umidade - Corrente: 19.040 mA[0m
+[0;32mI (5720) MEDIDOR_WIFI: TEMPERATURA: 23.38 C[0m
+[0;32mI (5730) MEDIDOR_WIFI: Temperatura - Tensao: 1.334 V[0m
+[0;32mI (5730) MEDIDOR_WIFI: Temperatura - Corrente: 11.244 mA[0m
+[0;32mI (5740) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (5740) MEDIDOR_WIFI: UMIDADE: 87.79 % | 2.148 V | 18.047 mA[0m
+[0;32mI (5750) MEDIDOR_WIFI: TEMPERATURA: 24.98 C | 1.216 V | 10.301 mA[0m
+[0;32mI (5760) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (6880) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (6880) MEDIDOR_WIFI: UMIDADE: 96.38 %[0m
+[0;32mI (6890) MEDIDOR_WIFI: Umidade - Tensao: 2.295 V[0m
+[0;32mI (6890) MEDIDOR_WIFI: Umidade - Corrente: 19.421 mA[0m
+[0;32mI (6890) MEDIDOR_WIFI: TEMPERATURA: 24.98 C[0m
+[0;32mI (6900) MEDIDOR_WIFI: Temperatura - Tensao: 1.375 V[0m
+[0;32mI (6900) MEDIDOR_WIFI: Temperatura - Corrente: 11.427 mA[0m
+[0;32mI (6900) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (6910) MEDIDOR_WIFI: UMIDADE: 94.64 %[0m
+[0;32mI (6910) MEDIDOR_WIFI: Umidade - Tensao: 2.247 V[0m
+[0;32mI (6920) MEDIDOR_WIFI: Umidade - Corrente: 19.142 mA[0m
+[0;32mI (6920) MEDIDOR_WIFI: TEMPERATURA: 24.26 C[0m
+[0;32mI (6930) MEDIDOR_WIFI: Temperatura - Tensao: 1.346 V[0m
+[0;32mI (6930) MEDIDOR_WIFI: Temperatura - Corrente: 11.344 mA[0m
+[0;32mI (6940) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (6940) MEDIDOR_WIFI: UMIDADE: 88.32 % | 2.158 V | 18.131 mA[0m
+[0;32mI (6950) MEDIDOR_WIFI: TEMPERATURA: 25.25 C | 1.219 V | 10.327 mA[0m
+[0;32mI (6960) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (8080) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (8080) MEDIDOR_WIFI: UMIDADE: 96.54 %[0m
+[0;32mI (8080) MEDIDOR_WIFI: Umidade - Tensao: 2.298 V[0m
+[0;32mI (8080) MEDIDOR_WIFI: Umidade - Corrente: 19.446 mA[0m
+[0;32mI (8090) MEDIDOR_WIFI: TEMPERATURA: 25.13 C[0m
+[0;32mI (8090) MEDIDOR_WIFI: Temperatura - Tensao: 1.377 V[0m
+[0;32mI (8100) MEDIDOR_WIFI: Temperatura - Corrente: 11.443 mA[0m
+[0;32mI (8100) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (8110) MEDIDOR_WIFI: UMIDADE: 94.80 %[0m
+[0;32mI (8110) MEDIDOR_WIFI: Umidade - Tensao: 2.250 V[0m
+[0;32mI (8110) MEDIDOR_WIFI: Umidade - Corrente: 19.168 mA[0m
+[0;32mI (8120) MEDIDOR_WIFI: TEMPERATURA: 24.93 C[0m
+[0;32mI (8120) MEDIDOR_WIFI: Temperatura - Tensao: 1.355 V[0m
+[0;32mI (8130) MEDIDOR_WIFI: Temperatura - Corrente: 11.420 mA[0m
+[0;32mI (8130) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (8140) MEDIDOR_WIFI: UMIDADE: 88.42 % | 2.160 V | 18.147 mA[0m
+[0;32mI (8140) MEDIDOR_WIFI: TEMPERATURA: 25.42 C | 1.221 V | 10.344 mA[0m
+[0;32mI (8160) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (9280) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (9280) MEDIDOR_WIFI: UMIDADE: 96.65 %[0m
+[0;32mI (9280) MEDIDOR_WIFI: Umidade - Tensao: 2.300 V[0m
+[0;32mI (9280) MEDIDOR_WIFI: Umidade - Corrente: 19.463 mA[0m
+[0;32mI (9290) MEDIDOR_WIFI: TEMPERATURA: 25.27 C[0m
+[0;32mI (9290) MEDIDOR_WIFI: Temperatura - Tensao: 1.379 V[0m
+[0;32mI (9300) MEDIDOR_WIFI: Temperatura - Corrente: 11.460 mA[0m
+[0;32mI (9300) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (9310) MEDIDOR_WIFI: UMIDADE: 95.22 %[0m
+[0;32mI (9310) MEDIDOR_WIFI: Umidade - Tensao: 2.258 V[0m
+[0;32mI (9320) MEDIDOR_WIFI: Umidade - Corrente: 19.236 mA[0m
+[0;32mI (9320) MEDIDOR_WIFI: TEMPERATURA: 25.15 C[0m
+[0;32mI (9320) MEDIDOR_WIFI: Temperatura - Tensao: 1.358 V[0m
+[0;32mI (9330) MEDIDOR_WIFI: Temperatura - Corrente: 11.445 mA[0m
+[0;32mI (9330) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (9340) MEDIDOR_WIFI: UMIDADE: 88.63 % | 2.164 V | 18.181 mA[0m
+[0;32mI (9340) MEDIDOR_WIFI: TEMPERATURA: 25.60 C | 1.223 V | 10.361 mA[0m
+[0;32mI (9360) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (10490) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (10490) MEDIDOR_WIFI: UMIDADE: 96.49 %[0m
+[0;32mI (10490) MEDIDOR_WIFI: Umidade - Tensao: 2.297 V[0m
+[0;32mI (10490) MEDIDOR_WIFI: Umidade - Corrente: 19.438 mA[0m
+[0;32mI (10490) MEDIDOR_WIFI: TEMPERATURA: 25.42 C[0m
+[0;32mI (10500) MEDIDOR_WIFI: Temperatura - Tensao: 1.381 V[0m
+[0;32mI (10500) MEDIDOR_WIFI: Temperatura - Corrente: 11.476 mA[0m
+[0;32mI (10510) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (10510) MEDIDOR_WIFI: UMIDADE: 95.28 %[0m
+[0;32mI (10520) MEDIDOR_WIFI: Umidade - Tensao: 2.259 V[0m
+[0;32mI (10520) MEDIDOR_WIFI: Umidade - Corrente: 19.244 mA[0m
+[0;32mI (10530) MEDIDOR_WIFI: TEMPERATURA: 25.29 C[0m
+[0;32mI (10530) MEDIDOR_WIFI: Temperatura - Tensao: 1.360 V[0m
+[0;32mI (10530) MEDIDOR_WIFI: Temperatura - Corrente: 11.462 mA[0m
+[0;32mI (10540) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (10540) MEDIDOR_WIFI: UMIDADE: 88.68 % | 2.165 V | 18.189 mA[0m
+[0;32mI (10550) MEDIDOR_WIFI: TEMPERATURA: 25.77 C | 1.225 V | 10.378 mA[0m
+[0;32mI (10560) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (11680) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (11680) MEDIDOR_WIFI: UMIDADE: 96.59 %[0m
+[0;32mI (11680) MEDIDOR_WIFI: Umidade - Tensao: 2.299 V[0m
+[0;32mI (11690) MEDIDOR_WIFI: Umidade - Corrente: 19.455 mA[0m
+[0;32mI (11690) MEDIDOR_WIFI: TEMPERATURA: 25.49 C[0m
+[0;32mI (11690) MEDIDOR_WIFI: Temperatura - Tensao: 1.382 V[0m
+[0;32mI (11700) MEDIDOR_WIFI: Temperatura - Corrente: 11.485 mA[0m
+[0;32mI (11700) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (11710) MEDIDOR_WIFI: UMIDADE: 95.28 %[0m
+[0;32mI (11710) MEDIDOR_WIFI: Umidade - Tensao: 2.259 V[0m
+[0;32mI (11720) MEDIDOR_WIFI: Umidade - Corrente: 19.244 mA[0m
+[0;32mI (11720) MEDIDOR_WIFI: TEMPERATURA: 25.44 C[0m
+[0;32mI (11730) MEDIDOR_WIFI: Temperatura - Tensao: 1.362 V[0m
+[0;32mI (11730) MEDIDOR_WIFI: Temperatura - Corrente: 11.479 mA[0m
+[0;32mI (11740) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (11740) MEDIDOR_WIFI: UMIDADE: 88.79 % | 2.167 V | 18.206 mA[0m
+[0;32mI (11750) MEDIDOR_WIFI: TEMPERATURA: 25.95 C | 1.227 V | 10.395 mA[0m
+[0;32mI (11760) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (12880) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (12880) MEDIDOR_WIFI: UMIDADE: 96.70 %[0m
+[0;32mI (12880) MEDIDOR_WIFI: Umidade - Tensao: 2.301 V[0m
+[0;32mI (12890) MEDIDOR_WIFI: Umidade - Corrente: 19.472 mA[0m
+[0;32mI (12890) MEDIDOR_WIFI: TEMPERATURA: 25.64 C[0m
+[0;32mI (12890) MEDIDOR_WIFI: Temperatura - Tensao: 1.384 V[0m
+[0;32mI (12900) MEDIDOR_WIFI: Temperatura - Corrente: 11.501 mA[0m
+[0;32mI (12900) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (12910) MEDIDOR_WIFI: UMIDADE: 95.38 %[0m
+[0;32mI (12910) MEDIDOR_WIFI: Umidade - Tensao: 2.261 V[0m
+[0;32mI (12920) MEDIDOR_WIFI: Umidade - Corrente: 19.261 mA[0m
+[0;32mI (12920) MEDIDOR_WIFI: TEMPERATURA: 25.51 C[0m
+[0;32mI (12930) MEDIDOR_WIFI: Temperatura - Tensao: 1.363 V[0m
+[0;32mI (12930) MEDIDOR_WIFI: Temperatura - Corrente: 11.487 mA[0m
+[0;32mI (12940) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (12940) MEDIDOR_WIFI: UMIDADE: 88.89 % | 2.169 V | 18.223 mA[0m
+[0;32mI (12950) MEDIDOR_WIFI: TEMPERATURA: 26.03 C | 1.228 V | 10.403 mA[0m
+[0;32mI (12960) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (14080) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (14080) MEDIDOR_WIFI: UMIDADE: 96.80 %[0m
+[0;32mI (14080) MEDIDOR_WIFI: Umidade - Tensao: 2.303 V[0m
+[0;32mI (14080) MEDIDOR_WIFI: Umidade - Corrente: 19.489 mA[0m
+[0;32mI (14090) MEDIDOR_WIFI: TEMPERATURA: 25.71 C[0m
+[0;32mI (14090) MEDIDOR_WIFI: Temperatura - Tensao: 1.385 V[0m
+[0;32mI (14100) MEDIDOR_WIFI: Temperatura - Corrente: 11.510 mA[0m
+[0;32mI (14100) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (14110) MEDIDOR_WIFI: UMIDADE: 95.49 %[0m
+[0;32mI (14110) MEDIDOR_WIFI: Umidade - Tensao: 2.263 V[0m
+[0;32mI (14110) MEDIDOR_WIFI: Umidade - Corrente: 19.278 mA[0m
+[0;32mI (14120) MEDIDOR_WIFI: TEMPERATURA: 25.66 C[0m
+[0;32mI (14120) MEDIDOR_WIFI: Temperatura - Tensao: 1.365 V[0m
+[0;32mI (14130) MEDIDOR_WIFI: Temperatura - Corrente: 11.504 mA[0m
+[0;32mI (14130) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (14140) MEDIDOR_WIFI: UMIDADE: 88.89 % | 2.169 V | 18.223 mA[0m
+[0;32mI (14140) MEDIDOR_WIFI: TEMPERATURA: 26.12 C | 1.229 V | 10.412 mA[0m
+[0;32mI (14160) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (15280) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (15280) MEDIDOR_WIFI: UMIDADE: 96.91 %[0m
+[0;32mI (15280) MEDIDOR_WIFI: Umidade - Tensao: 2.305 V[0m
+[0;32mI (15290) MEDIDOR_WIFI: Umidade - Corrente: 19.506 mA[0m
+[0;32mI (15290) MEDIDOR_WIFI: TEMPERATURA: 25.05 C[0m
+[0;32mI (15290) MEDIDOR_WIFI: Temperatura - Tensao: 1.376 V[0m
+[0;32mI (15300) MEDIDOR_WIFI: Temperatura - Corrente: 11.435 mA[0m
+[0;32mI (15300) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (15310) MEDIDOR_WIFI: UMIDADE: 95.59 %[0m
+[0;32mI (15310) MEDIDOR_WIFI: Umidade - Tensao: 2.265 V[0m
+[0;32mI (15320) MEDIDOR_WIFI: Umidade - Corrente: 19.295 mA[0m
+[0;32mI (15320) MEDIDOR_WIFI: TEMPERATURA: 25.73 C[0m
+[0;32mI (15330) MEDIDOR_WIFI: Temperatura - Tensao: 1.366 V[0m
+[0;32mI (15330) MEDIDOR_WIFI: Temperatura - Corrente: 11.512 mA[0m
+[0;32mI (15340) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (15340) MEDIDOR_WIFI: UMIDADE: 89.00 % | 2.171 V | 18.240 mA[0m
+[0;32mI (15350) MEDIDOR_WIFI: TEMPERATURA: 26.21 C | 1.230 V | 10.420 mA[0m
+[0;32mI (15360) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (16480) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (16480) MEDIDOR_WIFI: UMIDADE: 97.02 %[0m
+[0;32mI (16480) MEDIDOR_WIFI: Umidade - Tensao: 2.307 V[0m
+[0;32mI (16490) MEDIDOR_WIFI: Umidade - Corrente: 19.523 mA[0m
+[0;32mI (16490) MEDIDOR_WIFI: TEMPERATURA: 25.13 C[0m
+[0;32mI (16490) MEDIDOR_WIFI: Temperatura - Tensao: 1.377 V[0m
+[0;32mI (16500) MEDIDOR_WIFI: Temperatura - Corrente: 11.443 mA[0m
+[0;32mI (16500) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (16510) MEDIDOR_WIFI: UMIDADE: 95.59 %[0m
+[0;32mI (16510) MEDIDOR_WIFI: Umidade - Tensao: 2.265 V[0m
+[0;32mI (16520) MEDIDOR_WIFI: Umidade - Corrente: 19.295 mA[0m
+[0;32mI (16520) MEDIDOR_WIFI: TEMPERATURA: 25.81 C[0m
+[0;32mI (16530) MEDIDOR_WIFI: Temperatura - Tensao: 1.367 V[0m
+[0;32mI (16530) MEDIDOR_WIFI: Temperatura - Corrente: 11.521 mA[0m
+[0;32mI (16540) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (16540) MEDIDOR_WIFI: UMIDADE: 89.05 % | 2.172 V | 18.248 mA[0m
+[0;32mI (16550) MEDIDOR_WIFI: TEMPERATURA: 26.38 C | 1.232 V | 10.437 mA[0m
+[0;32mI (16560) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (17680) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (17680) MEDIDOR_WIFI: UMIDADE: 97.07 %[0m
+[0;32mI (17680) MEDIDOR_WIFI: Umidade - Tensao: 2.308 V[0m
+[0;32mI (17680) MEDIDOR_WIFI: Umidade - Corrente: 19.531 mA[0m
+[0;32mI (17690) MEDIDOR_WIFI: TEMPERATURA: 25.35 C[0m
+[0;32mI (17690) MEDIDOR_WIFI: Temperatura - Tensao: 1.380 V[0m
+[0;32mI (17700) MEDIDOR_WIFI: Temperatura - Corrente: 11.468 mA[0m
+[0;32mI (17700) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (17710) MEDIDOR_WIFI: UMIDADE: 95.65 %[0m
+[0;32mI (17710) MEDIDOR_WIFI: Umidade - Tensao: 2.266 V[0m
+[0;32mI (17720) MEDIDOR_WIFI: Umidade - Corrente: 19.304 mA[0m
+[0;32mI (17720) MEDIDOR_WIFI: TEMPERATURA: 25.88 C[0m
+[0;32mI (17720) MEDIDOR_WIFI: Temperatura - Tensao: 1.368 V[0m
+[0;32mI (17730) MEDIDOR_WIFI: Temperatura - Corrente: 11.529 mA[0m
+[0;32mI (17730) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (17740) MEDIDOR_WIFI: UMIDADE: 88.63 % | 2.164 V | 18.181 mA[0m
+[0;32mI (17740) MEDIDOR_WIFI: TEMPERATURA: 26.38 C | 1.232 V | 10.437 mA[0m
+[0;32mI (17760) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (18890) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (18890) MEDIDOR_WIFI: UMIDADE: 97.07 %[0m
+[0;32mI (18890) MEDIDOR_WIFI: Umidade - Tensao: 2.308 V[0m
+[0;32mI (18890) MEDIDOR_WIFI: Umidade - Corrente: 19.531 mA[0m
+[0;32mI (18890) MEDIDOR_WIFI: TEMPERATURA: 25.42 C[0m
+[0;32mI (18900) MEDIDOR_WIFI: Temperatura - Tensao: 1.381 V[0m
+[0;32mI (18900) MEDIDOR_WIFI: Temperatura - Corrente: 11.476 mA[0m
+[0;32mI (18910) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (18910) MEDIDOR_WIFI: UMIDADE: 95.75 %[0m
+[0;32mI (18920) MEDIDOR_WIFI: Umidade - Tensao: 2.268 V[0m
+[0;32mI (18920) MEDIDOR_WIFI: Umidade - Corrente: 19.320 mA[0m
+[0;32mI (18920) MEDIDOR_WIFI: TEMPERATURA: 25.95 C[0m
+[0;32mI (18930) MEDIDOR_WIFI: Temperatura - Tensao: 1.369 V[0m
+[0;32mI (18930) MEDIDOR_WIFI: Temperatura - Corrente: 11.538 mA[0m
+[0;32mI (18940) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (18940) MEDIDOR_WIFI: UMIDADE: 88.68 % | 2.165 V | 18.189 mA[0m
+[0;32mI (18950) MEDIDOR_WIFI: TEMPERATURA: 26.47 C | 1.233 V | 10.446 mA[0m
+[0;32mI (18960) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (20080) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (20080) MEDIDOR_WIFI: UMIDADE: 97.12 %[0m
+[0;32mI (20080) MEDIDOR_WIFI: Umidade - Tensao: 2.309 V[0m
+[0;32mI (20080) MEDIDOR_WIFI: Umidade - Corrente: 19.539 mA[0m
+[0;32mI (20090) MEDIDOR_WIFI: TEMPERATURA: 25.56 C[0m
+[0;32mI (20090) MEDIDOR_WIFI: Temperatura - Tensao: 1.383 V[0m
+[0;32mI (20100) MEDIDOR_WIFI: Temperatura - Corrente: 11.493 mA[0m
+[0;32mI (20100) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (20110) MEDIDOR_WIFI: UMIDADE: 95.75 %[0m
+[0;32mI (20110) MEDIDOR_WIFI: Umidade - Tensao: 2.268 V[0m
+[0;32mI (20110) MEDIDOR_WIFI: Umidade - Corrente: 19.320 mA[0m
+[0;32mI (20120) MEDIDOR_WIFI: TEMPERATURA: 26.03 C[0m
+[0;32mI (20120) MEDIDOR_WIFI: Temperatura - Tensao: 1.370 V[0m
+[0;32mI (20130) MEDIDOR_WIFI: Temperatura - Corrente: 11.546 mA[0m
+[0;32mI (20130) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (20140) MEDIDOR_WIFI: UMIDADE: 88.84 % | 2.168 V | 18.214 mA[0m
+[0;32mI (20140) MEDIDOR_WIFI: TEMPERATURA: 26.47 C | 1.233 V | 10.446 mA[0m
+[0;32mI (20160) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (21280) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (21280) MEDIDOR_WIFI: UMIDADE: 97.12 %[0m
+[0;32mI (21280) MEDIDOR_WIFI: Umidade - Tensao: 2.309 V[0m
+[0;32mI (21290) MEDIDOR_WIFI: Umidade - Corrente: 19.539 mA[0m
+[0;32mI (21290) MEDIDOR_WIFI: TEMPERATURA: 25.64 C[0m
+[0;32mI (21290) MEDIDOR_WIFI: Temperatura - Tensao: 1.384 V[0m
+[0;32mI (21300) MEDIDOR_WIFI: Temperatura - Corrente: 11.501 mA[0m
+[0;32mI (21300) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (21310) MEDIDOR_WIFI: UMIDADE: 95.75 %[0m
+[0;32mI (21310) MEDIDOR_WIFI: Umidade - Tensao: 2.268 V[0m
+[0;32mI (21320) MEDIDOR_WIFI: Umidade - Corrente: 19.320 mA[0m
+[0;32mI (21320) MEDIDOR_WIFI: TEMPERATURA: 26.03 C[0m
+[0;32mI (21330) MEDIDOR_WIFI: Temperatura - Tensao: 1.370 V[0m
+[0;32mI (21330) MEDIDOR_WIFI: Temperatura - Corrente: 11.546 mA[0m
+[0;32mI (21340) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (21340) MEDIDOR_WIFI: UMIDADE: 88.95 % | 2.170 V | 18.231 mA[0m
+[0;32mI (21350) MEDIDOR_WIFI: TEMPERATURA: 26.47 C | 1.233 V | 10.446 mA[0m
+[0;32mI (21360) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m
+[0;32mI (22480) MEDIDOR_WIFI: ========== SENSOR 01 ==========[0m
+[0;32mI (22480) MEDIDOR_WIFI: UMIDADE: 97.12 %[0m
+[0;32mI (22480) MEDIDOR_WIFI: Umidade - Tensao: 2.309 V[0m
+[0;32mI (22480) MEDIDOR_WIFI: Umidade - Corrente: 19.539 mA[0m
+[0;32mI (22490) MEDIDOR_WIFI: TEMPERATURA: 25.78 C[0m
+[0;32mI (22490) MEDIDOR_WIFI: Temperatura - Tensao: 1.386 V[0m
+[0;32mI (22500) MEDIDOR_WIFI: Temperatura - Corrente: 11.518 mA[0m
+[0;32mI (22500) MEDIDOR_WIFI: ========== SENSOR 02 ==========[0m
+[0;32mI (22510) MEDIDOR_WIFI: UMIDADE: 95.81 %[0m
+[0;32mI (22510) MEDIDOR_WIFI: Umidade - Tensao: 2.269 V[0m
+[0;32mI (22520) MEDIDOR_WIFI: Umidade - Corrente: 19.329 mA[0m
+[0;32mI (22520) MEDIDOR_WIFI: TEMPERATURA: 26.03 C[0m
+[0;32mI (22520) MEDIDOR_WIFI: Temperatura - Tensao: 1.370 V[0m
+[0;32mI (22530) MEDIDOR_WIFI: Temperatura - Corrente: 11.546 mA[0m
+[0;32mI (22530) MEDIDOR_WIFI: ========== SENSOR 03 ==========[0m
+[0;32mI (22540) MEDIDOR_WIFI: UMIDADE: 89.00 % | 2.171 V | 18.240 mA[0m
+[0;32mI (22540) MEDIDOR_WIFI: TEMPERATURA: 26.56 C | 1.234 V | 10.454 mA[0m
+[0;32mI (22560) MEDIDOR_WIFI: Seis medicoes publicadas via MQTT![0m

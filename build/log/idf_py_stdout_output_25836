@@ -1,0 +1,798 @@
+Command: C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe C:\esp\v6.1\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\Marcelo Junior\workspace\MedidorWifi\build\app-template.elf C:\Users\Marcelo Junior\workspace\MedidorWifi\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.1\venv\Scripts\python.exe' 'C:\esp\v6.1\esp-idf\tools\idf.py' '-p' 'COM4'
+[0;32mI (13) boot: ESP-IDF v6.1 2nd stage bootloader[0m
+[0;32mI (13) boot: compile time Nov 17 2026 10:16:49[0m
+[0;32mI (13) boot: Multicore bootloader[0m
+[0;32mI (14) boot: chip revision: v3.1[0m
+[0;32mI (16) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (20) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (23) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (27) boot: Enabling RNG early entropy source...[0m
+[0;32mI (32) boot: Partition Table:[0m
+[0;32mI (34) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (41) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (47) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (54) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (60) boot: End of partition table[0m
+[0;32mI (63) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=206ech (132844) map[0m
+[0;32mI (118) esp_image: segment 1: paddr=00030714 vaddr=3ffb0000 size=04658h ( 18008) load[0m
+[0;32mI (125) esp_image: segment 2: paddr=00034d74 vaddr=40080000 size=0b2a4h ( 45732) load[0m
+[0;32mI (144) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=a49d0h (674256) map[0m
+[0;32mI (385) esp_image: segment 4: paddr=000e49f8 vaddr=4008b2a4 size=0a4c0h ( 42176) load[0m
+[0;32mI (402) esp_image: segment 5: paddr=000eeec0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (414) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (414) boot: Disabling RNG early entropy source...[0m
+[0;32mI (424) cpu_start: Multicore app[0m
+[0;32mI (432) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (433) cpu_start: Pro cpu start user code[0m
+[0;32mI (433) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (435) app_init: Application information:[0m
+[0;32mI (438) app_init: Project name:     app-template[0m
+[0;32mI (443) app_init: App version:      1[0m
+[0;32mI (446) app_init: Compile time:     Nov 25 2026 08:28:47[0m
+[0;32mI (451) app_init: ELF file SHA256:  006236910...[0m
+[0;32mI (455) app_init: ESP-IDF:          v6.1[0m
+[0;32mI (459) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (463) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (467) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (471) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (477) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (482) heap_init: At 3FFB97A0 len 00026860 (154 KiB): DRAM[0m
+[0;32mI (487) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (493) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (498) heap_init: At 40095764 len 0000A89C (42 KiB): IRAM[0m
+[0;32mI (505) spi_flash: detected chip: generic[0m
+[0;32mI (507) spi_flash: flash io: dio[0m
+[0;33mW (510) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (524) main_task: Started on CPU0[0m
+[0;32mI (524) main_task: Calling app_main()[0m
+[0;32mI (524) MEDIDOR_WIFI: ==================================[0m
+[0;32mI (524) MEDIDOR_WIFI:        MEDIDOR 4-20 mA[0m
+[0;32mI (534) MEDIDOR_WIFI:        SHUNT: 150 OHMS[0m
+[0;32mI (534) MEDIDOR_WIFI: ==================================[0m
+[0;32mI (564) MEDIDOR_WIFI: Inicializando ADC...[0m
+[0;32mI (564) ADC: Calibracao ADC ativada![0m
+[0;32mI (564) ADC: ADC inicializado nos GPIO34 e GPIO35![0m
+[0;32mI (564) MEDIDOR_WIFI: ADC pronto![0m
+[0;32mI (574) MEDIDOR_WIFI: Inicializando Wi-Fi...[0m
+[0;32mI (584) wifi:wifi driver task: 3ffc1350, prio:23, stack:6656, core=0[0m
+[0;32mI (594) wifi:wifi firmware version: e12a754[0m
+[0;32mI (594) wifi:wifi certification version: v7.0[0m
+[0;32mI (594) wifi:config NVS flash: enabled[0m
+[0;32mI (594) wifi:config nano formatting: disabled[0m
+[0;32mI (604) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (604) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (604) wifi:Init management short buffer num: 32[0m
+[0;32mI (614) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (614) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (624) wifi:Init static rx buffer num: 10[0m
+[0;32mI (624) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (634) wifi_init: rx ba win: 6[0m
+[0;32mI (634) wifi_init: accept mbox: 6[0m
+[0;32mI (634) wifi_init: tcpip mbox: 32[0m
+[0;32mI (634) wifi_init: udp mbox: 6[0m
+[0;32mI (644) wifi_init: tcp mbox: 6[0m
+[0;32mI (644) wifi_init: tcp tx win: 5760[0m
+[0;32mI (644) wifi_init: tcp rx win: 5760[0m
+[0;32mI (654) wifi_init: tcp mss: 1440[0m
+[0;32mI (654) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (654) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (684) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (764) wifi:mode : sta (e0:8c:fe:70:10:f0)[0m
+[0;32mI (764) wifi:enable tsf[0m
+[0;32mI (764) MEDIDOR_WIFI: Wi-Fi inicializado![0m
+[0;32mI (774) MEDIDOR_WIFI: Conectando ao Wi-Fi...[0m
+[0;32mI (784) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (784) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (784) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (784) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1084) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (1094) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (1094) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (1094) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (1094) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (1094) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (1104) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (1104) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (1454) wifi:state: auth -> init (0x600)[0m
+[0;32mI (1464) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (1474) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (2104) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (2104) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (2104) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (2104) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (2114) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (2114) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (2114) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (2124) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (2124) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (2124) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (3134) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (3134) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (3134) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (3134) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (3144) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (3144) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (3144) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (3154) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (3154) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (3154) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (3774) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (3784) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (4364) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (4364) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (4364) wifi:state: auth -> init (0x600)[0m
+[0;32mI (4364) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (4364) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (4374) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (4384) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (4384) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (4384) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (4394) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (4394) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (4394) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (4404) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (5404) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (5404) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (5404) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (5404) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (5414) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (5414) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (5414) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (5424) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (5424) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (5424) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (6434) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (6434) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (6434) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (6434) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (6444) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (6444) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (6444) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (6454) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (6454) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (6454) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (6694) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (6694) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (7274) wifi:state: auth -> init (0x600)[0m
+[0;32mI (7284) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (7284) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (7464) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (7464) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (7464) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (7464) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (7474) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (7474) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (7474) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (7484) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (7484) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (7484) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (8494) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (8494) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (8494) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (8494) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (8504) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (8504) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (8504) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (8514) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (8514) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (8514) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (9524) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (9524) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (9524) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (9524) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (9524) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (9534) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (9534) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (9544) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (9544) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (9544) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (9594) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (9594) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10184) wifi:state: auth -> init (0x600)[0m
+[0;32mI (10194) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (10194) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (10554) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (10554) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (10554) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (10554) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (10564) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (10564) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (10564) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (10574) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (10574) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (10574) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (11584) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (11584) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (11584) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (11584) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (11594) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (11594) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (11594) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (11604) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (11604) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (11604) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (12504) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (12504) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (12814) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (12814) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (12814) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (12814) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (12814) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (13084) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (13084) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (13084) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (13084) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (13084) wifi:state: auth -> init (0x600)[0m
+[0;32mI (13094) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (13104) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (13104) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (14094) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (14094) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (14094) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (14104) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (14104) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (14104) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (14114) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (14114) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (14114) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (14124) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (15124) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (15124) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (15124) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (15124) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (15134) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (15134) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (15134) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (15144) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (15144) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (15144) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (15414) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (15424) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (16004) wifi:state: auth -> init (0x600)[0m
+[0;32mI (16014) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (16014) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (16154) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (16154) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (16154) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (16154) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (16164) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (16164) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (16174) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (16174) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (16174) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (16184) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (17184) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (17184) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (17184) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (17184) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (17194) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (17194) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (17194) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (17204) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (17204) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (17204) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (18214) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (18214) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (18214) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (18214) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (18224) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (18224) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (18224) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (18234) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (18234) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (18234) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (18324) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (18324) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (18904) wifi:state: auth -> init (0x600)[0m
+[0;32mI (18914) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (18914) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (19244) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (19244) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (19244) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (19244) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (19254) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (19254) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (19254) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (19264) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (19264) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (19264) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (20274) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (20274) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (20274) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (20274) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (20284) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (20284) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (20284) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (20294) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (20294) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (20294) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (21224) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (21224) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (21804) wifi:state: auth -> init (0x600)[0m
+[0;32mI (21804) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (21804) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (21804) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (21804) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (21814) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (21824) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (21824) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (21824) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (21834) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (21834) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (21844) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (21844) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (22844) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (22844) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (22844) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (22844) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (22854) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (22854) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (22854) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (22864) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (22864) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (22864) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (23874) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (23874) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (23874) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (23874) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (23884) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (23884) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (23884) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (23894) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (23894) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (23894) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (24134) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (24134) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (24704) wifi:state: auth -> init (0x600)[0m
+[0;32mI (24724) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (24724) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (24904) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (24904) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (24904) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (24904) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (24914) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (24914) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (24914) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (24924) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (24924) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (24924) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (25934) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (25934) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (25934) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (25934) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (25944) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (25944) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (25944) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (25954) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (25954) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (25954) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (26964) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (26964) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (26964) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (26964) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (26974) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (26974) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (26974) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (26984) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (26984) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (26984) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (27044) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (27054) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (27624) wifi:state: auth -> init (0x600)[0m
+[0;32mI (27644) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (27644) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (27994) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (27994) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (27994) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (27994) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (28004) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (28004) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (28004) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (28014) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (28014) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (28014) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (29024) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (29024) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (29024) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (29024) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (29034) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (29034) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (29034) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (29044) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (29044) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (29044) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (29954) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (29954) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (30264) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (30264) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (30264) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (30524) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (30524) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (30524) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (30534) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (30534) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (30534) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (30544) wifi:state: auth -> init (0x600)[0m
+[0;32mI (30544) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (30554) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (30564) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (31564) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (31564) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (31564) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (31564) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (31574) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (31574) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (31574) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (31584) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (31584) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (31584) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (32594) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (32594) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (32594) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (32594) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (32604) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (32604) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (32604) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (32614) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (32614) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (32614) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (32864) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (32874) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (33444) wifi:state: auth -> init (0x600)[0m
+[0;32mI (33464) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (33464) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (33624) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (33624) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (33624) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (33624) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (33634) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (33634) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (33634) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (33644) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (33644) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (33644) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (34654) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (34654) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (34654) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (34654) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (34664) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (34664) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (34664) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (34674) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (34674) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (34674) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (35684) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (35684) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (35684) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (35684) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (35694) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (35694) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (35694) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (35704) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (35704) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (35704) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (35774) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (35774) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (36354) wifi:state: auth -> init (0x600)[0m
+[0;32mI (36364) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (36364) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (36714) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (36714) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (36714) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (36714) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (36724) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (36724) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (36724) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (36734) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (36734) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (36734) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (37744) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (37744) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (37744) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (37744) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (37754) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (37754) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (37754) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (37764) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (37764) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (37764) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (38674) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (38674) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (38994) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (38994) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (38994) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (38994) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (38994) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+I (39004) MEDIDOR_WIFI: ========== SENSOR 2 ==========
+[0;32mI (39264) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (39264) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (39264) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (39264) wifi:state: auth -> init (0x600)[0m
+[0;32mI (39274) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (39284) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (39284) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (40274) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (40274) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (40274) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (40274) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (40284) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (40284) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (40294) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (40294) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (40294) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (40304) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (41304) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (41304) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (41304) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (41304) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (41314) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (41314) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (41314) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (41324) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (41324) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (41324) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (41594) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (41594) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (42174) wifi:state: auth -> init (0x600)[0m
+[0;32mI (42184) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (42184) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (42334) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (42334) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (42334) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (42334) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (42344) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (42344) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (42344) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (42354) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (42354) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (42354) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (43364) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (43364) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (43364) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (43364) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (43374) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (43374) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (43374) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (43384) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (43384) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (43384) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (44394) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (44394) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (44394) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (44394) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (44404) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (44404) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (44404) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (44414) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (44414) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (44414) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (44494) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (44494) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (45064) wifi:state: auth -> init (0x600)[0m
+[0;32mI (45074) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (45074) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (45424) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (45424) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (45424) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (45424) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (45434) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (45434) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (45434) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (45444) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (45444) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (45444) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (46454) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (46454) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (46454) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (46454) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (46464) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (46464) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (46464) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (46474) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (46474) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (46474) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (47384) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (47384) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (47704) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (47704) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (47704) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (47964) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (47964) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (47964) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (47974) wifi:state: auth -> init (0x600)[0m
+[0;32mI (47974) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (47974) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (47984) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (47994) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (47994) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (47994) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (49004) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (49004) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (49004) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (49004) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (49014) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (49014) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (49014) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (49024) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (49024) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (49034) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (50034) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (50034) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (50034) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (50034) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (50044) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (50044) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (50044) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (50054) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (50054) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (50054) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (50304) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (50304) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (50884) wifi:state: auth -> init (0x600)[0m
+[0;32mI (50894) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (50894) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (51064) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (51064) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (51064) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (51064) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (51074) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (51074) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (51074) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (51084) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (51084) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (51084) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (52094) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (52094) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (52094) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (52094) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (52104) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (52104) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (52104) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (52114) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (52114) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (52124) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (53124) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (53124) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (53124) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (53124) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (53134) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (53134) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (53134) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (53144) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (53144) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (53144) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (53204) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (53204) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (53794) wifi:state: auth -> init (0x600)[0m
+[0;32mI (53804) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (53804) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (54154) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (54154) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (54154) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (54154) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (54164) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (54164) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (54164) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (54174) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (54174) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (54174) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (55184) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (55184) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (55184) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (55184) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (55194) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (55194) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (55194) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (55204) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (55204) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (55204) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (56114) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (56114) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (56684) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (56684) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (56684) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (56684) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (56694) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (56694) wifi:state: auth -> init (0x600)[0m
+[0;32mI (56704) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (56704) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (56704) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (56704) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (56714) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (56724) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (56724) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (57724) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (57724) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (57724) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (57724) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (57734) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (57734) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (57734) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (57744) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (57744) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (57754) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (58754) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (58754) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (58754) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (58754) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (58764) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (58764) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (58764) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (58774) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (58774) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (58774) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (59034) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (59034) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (59604) wifi:state: auth -> init (0x600)[0m
+[0;32mI (59614) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (59614) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (59784) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (59784) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (59784) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (59784) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (59794) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (59794) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (59794) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (59804) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (59804) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (59804) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (60814) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (60814) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (60814) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (60814) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (60824) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (60824) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (60824) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (60834) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (60834) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (60834) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (61844) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (61844) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (61844) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (61844) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (61854) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (61854) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (61854) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (61864) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (61864) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (61864) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (61924) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (61924) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (62514) wifi:state: auth -> init (0x600)[0m
+[0;32mI (62524) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (62524) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (62874) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (62874) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (62874) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (62874) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (62884) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (62884) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (62884) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (62894) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (62894) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (62894) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (63904) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (63904) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (63904) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (63904) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (63914) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (63914) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (63914) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (63924) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (63924) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (63924) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (64834) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (64834) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (65154) MEDIDOR_WIFI: ========== SENSOR 1 ==========[0m
+[0;32mI (65154) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (65154) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (65414) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (65424) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
+[0;32mI (65424) MEDIDOR_WIFI: ========== SENSOR 2 ==========[0m
+[0;32mI (65424) wifi:state: auth -> init (0x600)[0m
+[0;32mI (65424) MEDIDOR_WIFI: RAW: 0[0m
+[0;32mI (65434) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;33mW (65444) MEDIDOR_WIFI: Wi-Fi desconectado![0m
+[0;32mI (65444) MEDIDOR_WIFI: Tensao: 0.142 V[0m
+[0;32mI (65444) MEDIDOR_WIFI: Corrente: 0.947 mA[0m
+[0;32mI (65454) MEDIDOR_WIFI: Porcentagem: 0.00 %[0m
